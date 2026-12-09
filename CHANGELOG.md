@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.1 — 2026-12-09
+
+- Add the Morse mark from CodexBar. The native font includes it and preserves
+  existing codepoints.
+- Kimi's colour icon now uses LobeHub's artwork, which draws the K in
+  `currentColor` instead of fixed white, so it stays visible on light backgrounds.
+
 ## 1.2.0 — 2026-11-25
 
 - Add 16 provider and product marks: Lobot from the updated LobeHub catalogue,

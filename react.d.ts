@@ -287,6 +287,7 @@ export const ModelScope: IconComponent & ProviderIconTheme & {Color: IconCompone
 export const Monica: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const MoonshotAI: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const Morph: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
+export const Morse: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; };
 export const Moxt: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const Munito: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; };
 export const Muse: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };

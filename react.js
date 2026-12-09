@@ -278,6 +278,7 @@ export {ModelScope} from './react/modelscope.js';
 export {Monica} from './react/monica.js';
 export {MoonshotAI} from './react/moonshot.js';
 export {Morph} from './react/morph.js';
+export {Morse} from './react/morse.js';
 export {Moxt} from './react/moxt.js';
 export {Munito} from './react/munito.js';
 export {Muse} from './react/muse.js';

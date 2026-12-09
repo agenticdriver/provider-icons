@@ -36,6 +36,12 @@
       "commit": "a26ca57b518667a659d69524c473af2735069612",
       "license": "licenses/CodexBar-MIT.txt",
       "licenseSha256": "14293556b79940745123d0160c71d27ed0e9fe9b8a848093f3ed78f4853caafe"
+    },
+    "CodexBar@c1bde71": {
+      "url": "https://github.com/steipete/CodexBar",
+      "commit": "c1bde710638c3a66ebdcc8a0e5173f8b2d510dfb",
+      "license": "licenses/CodexBar-MIT.txt",
+      "licenseSha256": "14293556b79940745123d0160c71d27ed0e9fe9b8a848093f3ed78f4853caafe"
     }
   },
   "icons": {
@@ -349,6 +355,18 @@
         "gitBlob": "812831dcacca8d1de2c6df04b673de0cebad32b2",
         "sha256": "a6325d79506a71b115bf9f47028e3e71704d3da51c905011d455a2bbeb2797c0",
         "content": "<svg viewBox=\"0 0 32 32\" fill=\"currentColor\" xmlns=\"http://www.w3.org/2000/svg\">\n  <path d=\"M7 8.5A5.5 5.5 0 0 1 12.5 3H18v4h-5.5A1.5 1.5 0 0 0 11 8.5V12H7V8.5Z\"/>\n  <path d=\"M25 23.5A5.5 5.5 0 0 1 19.5 29H14v-4h5.5a1.5 1.5 0 0 0 1.5-1.5V20h4v3.5Z\"/>\n  <path d=\"M12 21H8.5A5.5 5.5 0 0 1 3 15.5v-3A5.5 5.5 0 0 1 8.5 7H12v4H8.5A1.5 1.5 0 0 0 7 12.5v3A1.5 1.5 0 0 0 8.5 17H12v4Z\"/>\n  <path d=\"M20 11h3.5A1.5 1.5 0 0 1 25 12.5v3a1.5 1.5 0 0 1-1.5 1.5H20v4h3.5a5.5 5.5 0 0 0 5.5-5.5v-3A5.5 5.5 0 0 0 23.5 7H20v4Z\"/>\n  <path d=\"M10 14h12v4H10v-4Z\"/>\n</svg>\n"
+      }
+    },
+    "morse": {
+      "name": "Morse",
+      "componentName": "Morse",
+      "repository": "CodexBar@c1bde71",
+      "monochrome": "ink",
+      "source": {
+        "path": "Sources/CodexBar/Resources/ProviderIcon-morse.svg",
+        "gitBlob": "93bb5ac0ccd3d5179651dfb32a65859fe7e70218",
+        "sha256": "86fb3b640b5ff9ad1fc170fd0d95237c1f7f0b5b8d15b19057203de4b4ca480f",
+        "content": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-12 -12 24 24\">\n  <path fill=\"currentColor\" d=\"M-0.8 -12C-0.8 -7 -5.8 -2 -10.8 -2C-5.8 -2 -0.8 3 -0.8 8Z\"/>\n  <path fill=\"currentColor\" d=\"M0.8 -8C0.8 -3 5.8 2 10.8 2C5.8 2 0.8 7 0.8 12Z\"/>\n</svg>\n"
       }
     },
     "munito": {

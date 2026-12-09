@@ -1,7 +1,7 @@
 {
-  "manifest.json": "6fa4ebdc456ce784f763cc664f932918c01848a06d1d6017b066f20198566591",
-  "fonts/glyphs.json": "b1c5f25405b429d7b451a180297840e21f4d40814f7dcbf3b1b798e03e88c277",
-  "fonts/UsageStatProviderIcons.ttf": "24c0b177ed26e68abe88d5df058752b1e619b2414081c89d1030893ef41546ad",
+  "manifest.json": "d561c1ce1e9e40f43b1e053cfbe6bdfcc45952accc221b9ba241ef9cf495882a",
+  "fonts/glyphs.json": "c743242635a7757d19323280de32ec988c10145f87615206e93486e71d99f18f",
+  "fonts/UsageStatProviderIcons.ttf": "599c89212e972b74c7171d127ac7ba511f3bba86f9c0b3d820e6ecab11b727b0",
   "scripts/build_font.py": "6968276d79b89486b0c5f713f88eb62316b7a71dd8ca330b76c63e1aeb200d13",
   "fonts/requirements-build.txt": "eefa9908733f16c279dc985f1fc9c1694bd407a506aa465d9c697c9bea197257",
   "assets/abacus.svg": "b1432e0fdda04716dfaa3a7858f30f74fcd11a56bc2bd7b6f2656f65bc4ba853",
@@ -281,6 +281,7 @@
   "assets/monica.svg": "4ca60fa89229f066b292f6b2b9975022a31af39b181a90f019053c9b29d308b3",
   "assets/moonshot.svg": "435f41b74e6a87639b6bf860e9628f20cbe7d6229bece412d548f4cea3081852",
   "assets/morph.svg": "0ea3a68085c7eeec7869aba92cc61a85ba1a84b68fe8bb1ee4dedc62c8ee231c",
+  "assets/morse.svg": "f696da4778b66e8d746e876e64afe2af83a23c28333aed2750991b4138a419d2",
   "assets/moxt.svg": "e77b6fb51f575311c2e4eae15c69edbd61d598feac6278e2724d57c7d03c182a",
   "assets/munito.svg": "258882d30f3c5fc302643b571c99b45779d6b81cf4e843368449c3b5d3f6ca2a",
   "assets/muse.svg": "313cdfd22d49e43572a35a39faef92b5ee656dafbc9f753438b05350d6140a20",

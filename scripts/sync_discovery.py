@@ -29,8 +29,20 @@ def sync():
     if base['sha256'] != artwork['tocSha256']:
         raise ValueError('Discovery catalogue differs from the reviewed artwork catalogue')
     prs = json.loads((ROOT / 'sources/lobehub-prs.json').read_text())['pullRequests']
+    previous = json.loads(SOURCE.read_text()).get('pullRequests', {}) if SOURCE.exists() else {}
 
     def read_pr(pr):
+        try:
+            return read_live_pr(pr)
+        except subprocess.CalledProcessError:
+            # A deleted fork cannot be re-read; keep its verified snapshot, if any.
+            kept = previous.get(str(pr['number']))
+            if kept is None or kept['commit'] != pr['commit']:
+                raise
+            print(f'PR {pr["number"]}: source unavailable; retained its reviewed snapshot')
+            return str(pr['number']), kept
+
+    def read_live_pr(pr):
         files, missing = {}, []
         for id, entry in pr['icons'].items():
             if entry.get('metadataOnly'):

@@ -2,10 +2,16 @@
 
 ## 1.2.1 — 2026-12-09
 
-- Add the Morse mark from CodexBar. The native font includes it and preserves
-  existing codepoints.
+- Add LobeBase from the LobeHub catalogue, and import six reviewed LobeHub
+  contributions: SubQ (#493), Vora Compute (#491), Amux AI (#488),
+  HopBase (#487), MartLLM (#483) and Morse (#486). The native font includes
+  the new marks and preserves existing codepoints.
+- TrustedRouter takes its artwork from LobeHub #484, adding a colour icon and
+  a wordmark. Its monochrome mark keeps the same file name.
 - Kimi's colour icon now uses LobeHub's artwork, which draws the K in
   `currentColor` instead of fixed white, so it stays visible on light backgrounds.
+- Discovery sync keeps the reviewed snapshot of a contribution whose fork was
+  deleted (OrcaRouter #397) instead of failing.
 
 ## 1.2.0 — 2026-11-25
 

@@ -1,9 +1,13 @@
 export type IconStyle = 'monochrome' | 'color';
 export type IconArtwork = 'icon' | 'brand' | 'text' | 'text-cn';
 export type IconCategory = 'model' | 'provider' | 'application';
+/** `black` for light backgrounds, `white` for dark ones. */
+export type IconInk = 'black' | 'white';
+/** A brand's published single-colour black and white, as #RRGGBB. */
+export interface MonochromeColours { readonly black: string; readonly white: string }
 export interface IconOptions { style?: IconStyle; variant?: string; artwork?: IconArtwork }
 export interface IconArtworkFiles { readonly monochrome: string; readonly color?: string }
-export interface ProviderIconTheme { readonly primaryColour: string | undefined; readonly colourTheme: readonly string[]; readonly colorPrimary: string | undefined; readonly colorTheme: readonly string[] }
+export interface ProviderIconTheme { readonly primaryColour: string | undefined; readonly colourTheme: readonly string[]; readonly colorPrimary: string | undefined; readonly colorTheme: readonly string[]; readonly monochromeColours?: MonochromeColours }
 export interface ProviderIconEntry extends IconArtworkFiles, ProviderIconTheme { readonly name: string; readonly fullName?: string; readonly category?: IconCategory; readonly searchTerms: readonly string[]; readonly upstreamUrl?: string; readonly alternatives: readonly string[]; readonly artworks?: Readonly<Partial<Record<Exclude<IconArtwork, 'icon'>, IconArtworkFiles>>> }
 export interface ResolvedIcon { id: string; name: string; file: string; style: IconStyle; requestedStyle: IconStyle; artwork: IconArtwork; alternatives: string[] }
 export const providerIconVersion: string;

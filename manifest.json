@@ -4477,6 +4477,10 @@
       "colourTheme": [
         "#FFFFFF"
       ],
+      "monochromeColours": {
+        "black": "#232425",
+        "white": "#FFF9F4"
+      },
       "artworks": {
         "text": {
           "monochrome": "ideogram-text.svg"

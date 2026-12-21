@@ -30,15 +30,21 @@ function sizeSvg(svg, size) {
 
 const root = (width, height) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}" fill="currentColor" aria-hidden="true" focusable="false">`;
 
-export function renderArtwork(artworks, options = {}) {
+const DEFAULT_INK = Object.freeze({black: '#000000', white: '#FFFFFF'});
+
+export function renderArtwork(artworks, options = {}, monochromeColours = undefined) {
   const artwork = options.artwork ?? 'icon';
   const style = options.style ?? 'monochrome';
   const prefix = options.prefix ?? nextPrefix();
+  const ink = options.ink;
   if (!['monochrome', 'color'].includes(style) || typeof prefix !== 'string' || !/^[A-Za-z][A-Za-z0-9_-]{0,100}$/.test(prefix)) return undefined;
+  if (ink !== undefined && ink !== 'black' && ink !== 'white') return undefined;
   const get = (key, suffix = '') => {
     const entry = Object.hasOwn(artworks, key) ? artworks[key] : undefined;
-    const svg = entry && (style === 'color' ? entry.color ?? entry.monochrome : entry.monochrome);
-    return svg?.replaceAll('__AD_ICON__', `${prefix}${suffix}-`);
+    const colour = style === 'color' && entry?.color;
+    const svg = entry && (colour ? entry.color : entry.monochrome)?.replaceAll('__AD_ICON__', `${prefix}${suffix}-`);
+    // Brand ink scopes to the mark itself; layout chrome keeps currentColor.
+    return svg && ink && !colour ? svg.replace(/<svg\b/, `<svg color="${(monochromeColours ?? DEFAULT_INK)[ink]}"`) : svg;
   };
   let svg;
   if (artwork === 'combine') {

@@ -43,7 +43,9 @@ unexpected variants and changed local imports require review.
 
 When a brand owner publishes its own asset kit, record it in
 `sources/official.json`: the kit page, retrieval date, archive hash, the original
-SVG contents and the guidelines. Then release those file names from their
+SVG contents and the guidelines. Add the kit's white files as `whiteFiles`
+for the same artwork; their single fill and the black files' fill become the
+brand's `monochromeColours`. Then release those file names from their
 previous provenance owner and replay:
 
 ```sh

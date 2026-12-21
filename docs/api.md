@@ -40,6 +40,21 @@ text colour without a theme provider or a JavaScript media-query listener.
 Original colour artwork keeps its fixed brand colours. Set the surrounding
 text colour or pass a normal `style={{color: ...}}` to override monochrome ink.
 
+Some brands publish their own black and white for single-colour use, such as
+Ideogram's off-black `#232425` and off-white `#FFF9F4`. Pass `ink="black"` on
+light backgrounds or `ink="white"` on dark ones to use them. Marks without a
+published pair use `#000000` and `#FFFFFF`. Ink applies to monochrome artwork,
+including the monochrome fallback of `mode="color"`, and colours only the logo
+and wordmark of Combine and Avatar. Without `ink`, output is unchanged and
+follows `currentColor`. A static file or font glyph cannot know its background,
+so apps choose the ink; native apps read `monochromeColours` from the manifest.
+
+```tsx
+<Ideogram ink="white" />;          // #FFF9F4 on a dark surface
+Ideogram.monochromeColours;        // {black: '#232425', white: '#FFF9F4'}
+providerIconSvg('ideogram', {ink: 'black'});
+```
+
 ## Brand colours
 
 ```tsx
@@ -54,6 +69,7 @@ import { providerIconTheme } from '@agenticdriver/provider-icons';
 const theme = providerIconTheme('claude');
 theme.primaryColour;
 theme.colourTheme;
+theme.monochromeColours; // brand black/white, or undefined
 ```
 
 These are immutable, normalised hex values from the source's `COLOR_PRIMARY`

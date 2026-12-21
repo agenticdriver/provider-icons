@@ -1,4 +1,4 @@
-import type {IconOptions, IconArtwork} from './index.js';
+import type {IconOptions, IconArtwork, IconInk} from './index.js';
 export type IconLayout = IconArtwork | 'combine' | 'avatar';
 export interface SvgOptions extends Omit<IconOptions, 'artwork'> {
   artwork?: IconLayout;
@@ -6,6 +6,8 @@ export interface SvgOptions extends Omit<IconOptions, 'artwork'> {
   size?: number;
   /** Automatically unique unless supplied. Pass a stable prefix for manually hydrated markup. */
   prefix?: string;
+  /** Brand black or white for monochrome artwork; omit to inherit currentColor. */
+  ink?: IconInk;
 }
 /** Reviewed static SVG. Missing artwork returns undefined. Combine needs a vector wordmark. */
 export function providerIconSvg(provider: string, options?: SvgOptions): string | undefined;

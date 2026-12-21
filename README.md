@@ -50,7 +50,8 @@ export default function Example() {
 
 Use `Claude`, `Claude.Color`, `Claude.Text`, `Claude.Combine`, or `Claude.Avatar`.
 Available layouts follow the real artwork. React 18.3.1 and 19 are supported;
-monochrome icons inherit `currentColor`.
+monochrome icons inherit `currentColor`, or take a brand's own black or white
+with `ink="black"` or `ink="white"`.
 
 ## JavaScript
 

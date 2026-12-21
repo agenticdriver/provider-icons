@@ -7,6 +7,12 @@
   (ideogram.ai/branding). File names, the `Ideogram` export and the native
   font codepoint are unchanged. The catalogue's source link now points to the
   brand kit.
+- Add brand black and white for monochrome artwork. Pass `ink: 'black'` (light
+  backgrounds) or `ink: 'white'` (dark backgrounds) to `providerIconSvg`, the DOM
+  helpers or any React icon. Brands that publish their own pair use it, starting
+  with Ideogram's `#232425` and `#FFF9F4`. Other marks use `#000000` and `#FFFFFF`.
+  Without `ink`, output is unchanged. The pair is exposed as `monochromeColours`
+  in the manifest, catalogue entries, `providerIconTheme` and React components.
 
 ## 1.2.1 — 2026-12-09
 

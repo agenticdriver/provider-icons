@@ -6,7 +6,7 @@ import json
 import re
 import xml.etree.ElementTree as ET
 
-from build import ROOT, inline, verified_content
+from build import ROOT, inline, kit_fill, monochrome_colours, verified_content
 
 SOURCE = ROOT / 'sources/official.json'
 NS = '{http://www.w3.org/2000/svg}'
@@ -19,10 +19,7 @@ def monochrome(source, name):
     Anything beyond that single class rule and plain paths stops the import.
     """
     root = ET.fromstring(re.sub(r'<\?xml [^?]*\?>', '', source))
-    style = ''.join(node.text or '' for node in root.iter(NS + 'style'))
-    rules = re.findall(r'\.([\w-]+)\s*\{\s*fill:\s*(#[0-9a-fA-F]{3,6})\s*;?\s*\}', style)
-    if len(rules) != 1 or re.sub(r'\.[\w-]+\s*\{[^}]*\}', '', style).strip():
-        raise ValueError('Expected one fill rule in the kit stylesheet')
+    ink_class = kit_fill(source)[0]
     output = ET.Element(NS + 'svg', {'viewBox': root.attrib['viewBox'], 'fill': 'currentColor'})
     ET.SubElement(output, NS + 'title').text = name
     for node in root.iter():
@@ -31,7 +28,7 @@ def monochrome(source, name):
             if tag == 'g' and set(node.attrib) - {'id', 'data-name'}:
                 raise ValueError('Unexpected group attributes')
             continue
-        if tag != 'path' or set(node.attrib) != {'class', 'd'} or node.get('class') != rules[0][0]:
+        if tag != 'path' or set(node.attrib) != {'class', 'd'} or node.get('class') != ink_class:
             raise ValueError(f'Unexpected kit element: {tag}')
         ET.SubElement(output, NS + 'path', {'d': node.get('d')})
     return (ET.tostring(output, encoding='unicode') + '\n').encode()
@@ -40,6 +37,7 @@ def monochrome(source, name):
 def generate(snapshot):
     assets = {}
     for brand in snapshot['brands'].values():
+        monochrome_colours(brand)  # White kit files are evidence for the brand white only.
         for file, entry in brand['files'].items():
             assets[file] = monochrome(verified_content(entry), brand['name'])
     for data in assets.values():

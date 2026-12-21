@@ -8,6 +8,7 @@ export const providerIcons = Object.freeze(Object.fromEntries(Object.entries(cat
     return [id, Object.freeze({...entry,
         alternatives: Object.freeze([...entry.alternatives]),
         ...(artworks && {artworks}),
+        ...(entry.monochromeColours && {monochromeColours: Object.freeze({...entry.monochromeColours})}),
         searchTerms: Object.freeze([...entry.searchTerms]), colourTheme: palette, colorTheme: palette, colorPrimary: entry.primaryColour})];
 })));
 export const providerAliases = Object.freeze(catalog.aliases);
@@ -69,6 +70,6 @@ export {providerIconComponentNames} from './react-names.js';
 export function providerIconTheme(provider) {
     const resolved = resolveProviderIcon(provider);
     if (!resolved) return undefined;
-    const {primaryColour, colorPrimary, colourTheme, colorTheme} = providerIcons[resolved.id];
-    return Object.freeze({primaryColour, colorPrimary, colourTheme, colorTheme});
+    const {primaryColour, colorPrimary, colourTheme, colorTheme, monochromeColours} = providerIcons[resolved.id];
+    return Object.freeze({primaryColour, colorPrimary, colourTheme, colorTheme, monochromeColours});
 }

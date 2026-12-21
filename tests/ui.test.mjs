@@ -62,6 +62,39 @@ test('sized layouts retain real wordmark proportions and reject unavailable/inva
   assertReferences(first + second);
 });
 
+test('brand ink colours monochrome marks only when asked', () => {
+  const inks = node => [...node.querySelectorAll('svg')].concat(node.matches('svg') ? [node] : [])
+    .map(svg => svg.getAttribute('color')).filter(Boolean);
+  for (const [id, artwork] of [['ideogram', 'icon'], ['ideogram', 'text'], ['claude', 'combine']]) {
+    assert.doesNotMatch(providerIconSvg(id, {artwork, prefix: 'p'}), /\scolor="/, 'No ink keeps currentColor output');
+  }
+  assert.deepEqual(providerIconTheme('ideogram').monochromeColours, {black: '#232425', white: '#FFF9F4'});
+  assert.equal(providerIconTheme('claude').monochromeColours, undefined);
+  for (const [ink, colour] of [['black', '#232425'], ['white', '#FFF9F4']]) {
+    for (const artwork of ['icon', 'text']) {
+      assert.deepEqual(inks(parse(providerIconSvg('ideogram', {artwork, ink})).documentElement), [colour], artwork);
+    }
+    // Combine colours logo and wordmark; Avatar keeps its currentColor disc.
+    assert.deepEqual(inks(parse(providerIconSvg('ideogram', {artwork: 'combine', ink})).documentElement), [colour, colour]);
+    const avatar = parse(providerIconSvg('ideogram', {artwork: 'avatar', ink})).documentElement;
+    assert.deepEqual(inks(avatar), [colour]);
+    assert.equal(avatar.querySelector('circle').getAttribute('fill'), 'currentColor');
+    // No colour artwork: mode colour falls back to the inked monochrome mark.
+    assert.deepEqual(inks(parse(providerIconSvg('ideogram', {style: 'color', ink})).documentElement), [colour]);
+  }
+  assert.deepEqual(inks(parse(providerIconSvg('claude', {ink: 'white'})).documentElement), ['#FFFFFF']);
+  assert.deepEqual(inks(parse(providerIconSvg('claude', {ink: 'black'})).documentElement), ['#000000']);
+  assert.deepEqual(inks(parse(providerIconSvg('claude', {style: 'color', ink: 'black'})).documentElement), [], 'Colour artwork keeps its own colours');
+  for (const ink of ['grey', '#232425', '" onload="bad', null]) assert.equal(providerIconSvg('ideogram', {ink}), undefined);
+  const named = renderToStaticMarkup(React.createElement(components.Ideogram, {ink: 'white'}));
+  assert.match(named, /color="#FFF9F4"/);
+  assert.equal(renderToStaticMarkup(React.createElement(components.Ideogram, {ink: 'white', style: {color: 'red'}})).match(/style="([^"]*)"/)[1].includes('color:red'), true);
+  assert.match(renderToStaticMarkup(React.createElement(components.ProviderIcon, {provider: 'ideogram', artwork: 'text', ink: 'black'})), /color="#232425"/);
+  assert.deepEqual(components.Ideogram.monochromeColours, {black: '#232425', white: '#FFF9F4'});
+  assert.ok(Object.isFrozen(components.Ideogram.monochromeColours));
+  assert.equal(components.Claude.monochromeColours, undefined);
+});
+
 test('DOM helpers mount complete, accessible SVGs with no user stylesheet or ID management', () => {
   const icon = mountProviderIcon('#icon', 'ppio', {document, artwork: 'combine', style: 'color', size: 56, label: 'PPIO'});
   assert.equal(icon, document.querySelector('#icon > svg'));
@@ -133,7 +166,7 @@ test('named imports bundle only their selected artwork', async () => {
 
 test('copyable public API examples pass strict TypeScript', () => {
   const filename = path.join(root, 'work/example.tsx');
-  const source = `import {PPIO, Claude, OpenAI, ProviderIcon} from '@agenticdriver/provider-icons/react';
+  const source = `import {PPIO, Claude, OpenAI, Ideogram, ProviderIcon} from '@agenticdriver/provider-icons/react';
 import {mountProviderIcon, createProviderIcon} from '@agenticdriver/provider-icons/dom';
 import {providerIconSvg} from '@agenticdriver/provider-icons/svg';
 import {providerIconTheme, providerIcons, searchProviderIcons, resolveProviderIcon} from '@agenticdriver/provider-icons';
@@ -145,6 +178,11 @@ const primary: string | undefined = Claude.primaryColour;
 const palette: readonly string[] = Claude.colourTheme;
 const alias: string | undefined = Claude.colorPrimary;
 const theme = providerIconTheme('claude');
+export const Inked = () => <><Ideogram ink="white" /><ProviderIcon provider="ideogram" artwork="text" ink="black" /></>;
+const brandBlack: string | undefined = Ideogram.monochromeColours?.black;
+const inkedSvg: string | undefined = providerIconSvg('ideogram', {ink: 'white'});
+// @ts-expect-error ink is black or white
+export const BadInk = () => <Ideogram ink="grey" />;
 const entry = providerIcons.openai;
 const alternatives: readonly string[] = entry.alternatives;
 // @ts-expect-error catalogue alternatives are immutable

@@ -7,7 +7,7 @@ import unittest
 import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from build import ROOT, inline
+from build import ROOT, inline, kit_fill, monochrome_colours
 from sync_lobehub import plan
 from sync_lobehub_prs import sync, verified_files, adjust_geometry
 from discovery import discovery_metadata, documentation_metadata
@@ -80,6 +80,16 @@ class CatalogueTests(unittest.TestCase):
         manifest = json.loads((ROOT / 'manifest.json').read_text())
         self.assertEqual(manifest['icons']['ideogram']['upstreamUrl'], 'https://ideogram.ai/branding/')
         self.assertEqual(manifest['icons']['ideogram']['artworks']['text'], {'monochrome': 'ideogram-text.svg'})
+        self.assertEqual(monochrome_colours(snapshot['brands']['ideogram']), {'black': '#232425', 'white': '#FFF9F4'})
+        self.assertEqual(manifest['icons']['ideogram']['monochromeColours'], {'black': '#232425', 'white': '#FFF9F4'})
+        unpaired = copy.deepcopy(snapshot['brands']['ideogram'])
+        del unpaired['whiteFiles']['ideogram-text.svg']
+        with self.assertRaisesRegex(ValueError, 'same artwork'):
+            monochrome_colours(unpaired)
+        self.assertEqual(kit_fill('<svg><style>.a{fill:#fff9f4;}</style></svg>'), ('a', '#FFF9F4'))
+        for style in ['.a{fill:#fff}', '.a{fill:#111111}.b{fill:#222222}', '.a{fill:#111111} path{opacity:.5}']:
+            with self.assertRaises(ValueError):
+                kit_fill(f'<svg><style>{style}</style></svg>')
         files['ideogram.svg']['content'] += '\n'
         with self.assertRaisesRegex(ValueError, 'digest mismatch'):
             official_assets(snapshot)

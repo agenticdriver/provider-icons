@@ -64,6 +64,10 @@ test('manifest v1 retains the documented field shapes for native consumers', () 
     for (const field of ['fullName', 'primaryColour', 'upstreamUrl']) {
       if (field in entry) assert.equal(typeof entry[field], 'string', field);
     }
+    if ('monochromeColours' in entry) {
+      assert.deepEqual(Object.keys(entry.monochromeColours).sort(), ['black', 'white']);
+      for (const colour of Object.values(entry.monochromeColours)) assert.match(colour, /^#[0-9A-F]{6}$/);
+    }
     if ('category' in entry) assert.ok(['model', 'provider', 'application'].includes(entry.category));
     files({monochrome: entry.monochrome, ...('color' in entry && {color: entry.color})});
     for (const [artwork, variants] of Object.entries(entry.artworks ?? {})) {

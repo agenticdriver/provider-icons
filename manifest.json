@@ -708,6 +708,10 @@
       "colourTheme": [
         "#F1F0E8"
       ],
+      "monochromeColours": {
+        "black": "#141413",
+        "white": "#FAF9F5"
+      },
       "artworks": {
         "text": {
           "monochrome": "anthropic-text.svg"
@@ -2226,6 +2230,9 @@
       "colourTheme": [
         "#F0FF41"
       ],
+      "monochromeColours": {
+        "black": "#201926"
+      },
       "color": "comfyui-color.svg",
       "artworks": {
         "text": {
@@ -2821,6 +2828,9 @@
         "#8FB4FF",
         "#9FD2FF"
       ],
+      "monochromeColours": {
+        "black": "#1C1B19"
+      },
       "color": "deyin-color.svg",
       "artworks": {
         "text": {
@@ -3334,6 +3344,9 @@
       "colourTheme": [
         "#FF4D00"
       ],
+      "monochromeColours": {
+        "black": "#262626"
+      },
       "color": "firecrawl-color.svg",
       "artworks": {
         "text": {
@@ -3733,7 +3746,10 @@
         "GitKraken AI"
       ],
       "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-gitkraken.svg",
-      "colourTheme": []
+      "colourTheme": [],
+      "monochromeColours": {
+        "black": "#1C1C1C"
+      }
     },
     "glama": {
       "name": "Glama",
@@ -4591,6 +4607,10 @@
       "colourTheme": [
         "#000000"
       ],
+      "monochromeColours": {
+        "black": "#0D121C",
+        "white": "#F8FAFC"
+      },
       "artworks": {
         "text": {
           "monochrome": "inference-text.svg"
@@ -6609,6 +6629,9 @@
       "colourTheme": [
         "#E1E4FF"
       ],
+      "monochromeColours": {
+        "black": "#191B31"
+      },
       "artworks": {
         "text": {
           "monochrome": "novelai-text.svg"
@@ -7063,7 +7086,11 @@
         "Parallel"
       ],
       "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-parallel.svg",
-      "colourTheme": []
+      "colourTheme": [],
+      "monochromeColours": {
+        "black": "#1D1C1A",
+        "white": "#FCFBFA"
+      }
     },
     "parasail": {
       "name": "Parasail",
@@ -7968,6 +7995,9 @@
       "colourTheme": [
         "#FFCE3F"
       ],
+      "monochromeColours": {
+        "black": "#0A0F12"
+      },
       "color": "saygm-color.svg",
       "artworks": {
         "text": {
@@ -9857,6 +9887,9 @@
       "colourTheme": [
         "#FF4F00"
       ],
+      "monochromeColours": {
+        "white": "#FFFEFB"
+      },
       "color": "zapier-color.svg",
       "artworks": {
         "text": {

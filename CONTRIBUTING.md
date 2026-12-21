@@ -43,9 +43,7 @@ unexpected variants and changed local imports require review.
 
 When a brand owner publishes its own asset kit, record it in
 `sources/official.json`: the kit page, retrieval date, archive hash, the original
-SVG contents and the guidelines. Add the kit's white files as `whiteFiles`
-for the same artwork; their single fill and the black files' fill become the
-brand's `monochromeColours`. Then release those file names from their
+SVG contents and the guidelines. Then release those file names from their
 previous provenance owner and replay:
 
 ```sh
@@ -58,6 +56,14 @@ npm test
 The replay never downloads. It keeps the kit's paths and viewBox, paints them
 with `currentColor`, and stops on markup beyond one fill rule and plain paths.
 Later LobeHub syncs leave those files alone because they no longer own them.
+
+A brand's own black and/or white goes under that brand's `inks` in the same
+file, with or without replacement artwork. Record one-ink logo files from the
+brand owner's kit, press page or official repository, never a third-party logo
+site or a UI palette. Each `black` or `white` file must paint exactly one colour
+other than pure black or white, and must show the mark the catalogue ships; a
+brand may publish both, one or neither. An absent ink stays pure. The build reads
+the colours from the files, so never type them by hand.
 
 ## Review an upstream pull request
 

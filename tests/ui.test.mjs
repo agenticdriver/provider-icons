@@ -82,6 +82,13 @@ test('brand ink colours monochrome marks only when asked', () => {
     // No colour artwork: mode colour falls back to the inked monochrome mark.
     assert.deepEqual(inks(parse(providerIconSvg('ideogram', {style: 'color', ink})).documentElement), [colour]);
   }
+  // A brand may publish one custom ink; the other stays pure.
+  assert.deepEqual(providerIconTheme('firecrawl').monochromeColours, {black: '#262626'});
+  assert.deepEqual(inks(parse(providerIconSvg('firecrawl', {ink: 'black'})).documentElement), ['#262626']);
+  assert.deepEqual(inks(parse(providerIconSvg('firecrawl', {ink: 'white'})).documentElement), ['#FFFFFF']);
+  assert.deepEqual(providerIconTheme('zapier').monochromeColours, {white: '#FFFEFB'});
+  assert.deepEqual(inks(parse(providerIconSvg('zapier', {ink: 'black'})).documentElement), ['#000000']);
+  assert.deepEqual(inks(parse(providerIconSvg('zapier', {ink: 'white'})).documentElement), ['#FFFEFB']);
   assert.deepEqual(inks(parse(providerIconSvg('claude', {ink: 'white'})).documentElement), ['#FFFFFF']);
   assert.deepEqual(inks(parse(providerIconSvg('claude', {ink: 'black'})).documentElement), ['#000000']);
   assert.deepEqual(inks(parse(providerIconSvg('claude', {style: 'color', ink: 'black'})).documentElement), [], 'Colour artwork keeps its own colours');

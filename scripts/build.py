@@ -90,15 +90,82 @@ def kit_fill(source):
         raise ValueError('Expected one #RRGGBB fill rule in the kit stylesheet')
     return rules[0][0], '#' + rules[0][1].upper()
 
+DEFAULT_INKS = {'black': '#000000', 'white': '#FFFFFF'}
+INK_SHAPES = {'path', 'rect', 'circle', 'ellipse', 'polygon', 'polyline', 'line', 'text', 'tspan'}
+INK_SKIPPED = {'defs', 'style', 'title', 'desc', 'metadata', 'clipPath', 'mask', 'linearGradient', 'radialGradient'}
+
+def paint_hex(value):
+    value = value.strip().lower()
+    if value in ('black', 'white'): return DEFAULT_INKS[value]
+    # Figma pairs an sRGB hex with display-p3; a neutral grey is identical in both.
+    if p3 := re.fullmatch(r'color\(display-p3\s+([\d.]+)\s+([\d.]+)\s+([\d.]+)\)', value):
+        if len(set(p3.groups())) != 1 or not 0 <= float(p3.group(1)) <= 1:
+            raise ValueError(f'Only neutral display-p3 greys are supported: {value}')
+        return '#' + f'{round(float(p3.group(1)) * 255):02X}' * 3
+    match = re.fullmatch(r'#([0-9a-f]{3}|[0-9a-f]{6})', value)
+    if not match: raise ValueError(f'Unsupported logo paint: {value}')
+    digits = match.group(1)
+    return '#' + (''.join(c * 2 for c in digits) if len(digits) == 3 else digits).upper()
+
+def single_ink(source):
+    """The one colour a one-ink logo file paints, resolving classes, inheritance and gradients.
+
+    Unpainted shapes count as SVG's default black. Clip paths and masks are geometry,
+    not paint. Anything unexpected stops rather than guessing.
+    """
+    source = re.sub(r'<!--.*?-->', '', re.sub(r'<\?xml [^?]*\?>', '', source), flags=re.S)
+    if '<!' in source: raise ValueError('SVG declarations are not supported')
+    root = ET.fromstring(source)
+    local = lambda node: node.tag.rsplit('}', 1)[-1]
+    declarations = lambda text: dict((k.strip(), v.strip()) for k, v in
+                                     (d.split(':', 1) for d in text.split(';') if ':' in d))
+    rules = {}
+    for style in (n for n in root.iter() if local(n) == 'style'):
+        for selectors, body in re.findall(r'([^{}]+)\{([^}]*)\}', style.text or ''):
+            for selector in selectors.split(','):
+                if not re.fullmatch(r'\s*\.[\w-]+\s*', selector): raise ValueError(f'Unsupported selector: {selector}')
+                rules.setdefault(selector.strip()[1:], {}).update(declarations(body))
+    ids = {n.get('id'): n for n in root.iter() if n.get('id')}
+    paints = set()
+
+    def add(value):
+        value = value.strip()
+        if value.lower() in ('none', 'transparent'): return
+        if match := re.fullmatch(r'url\(#([\w.-]+)\)', value):
+            gradient = ids.get(match.group(1))
+            if gradient is None or local(gradient) not in ('linearGradient', 'radialGradient'):
+                raise ValueError(f'Unsupported paint reference: {value}')
+            for stop in (n for n in gradient.iter() if local(n) == 'stop'):
+                add(declarations(stop.get('style', '')).get('stop-color', stop.get('stop-color', 'black')))
+            return
+        paints.add(paint_hex(value))
+
+    def visit(node, inherited):
+        tag = local(node)
+        if tag in INK_SKIPPED: return
+        if tag not in INK_SHAPES | {'svg', 'g'}: raise ValueError(f'Unsupported logo element: {tag}')
+        own = {k: node.get(k) for k in ('fill', 'stroke') if node.get(k)}
+        for name in node.get('class', '').split(): own.update(rules.get(name, {}))
+        own.update(declarations(node.get('style', '')))
+        current = {**inherited, **{k: v for k, v in own.items() if k in ('fill', 'stroke')}}
+        if tag in INK_SHAPES:
+            add(current.get('fill', 'black'))
+            add(current.get('stroke', 'none'))
+        for child in node: visit(child, current)
+
+    visit(root, {})
+    if len(paints) != 1: raise ValueError(f'Expected one ink, found {sorted(paints)}')
+    return paints.pop()
+
 def monochrome_colours(brand):
-    """Brand black and white, each declared identically by every kit file of that ink."""
+    """The custom black and/or white a brand publishes, each painted alone by every file of that ink."""
     inks = {}
-    for ink, files in (('black', brand['files']), ('white', brand.get('whiteFiles', {}))):
-        values = {kit_fill(verified_content(entry))[1] for entry in files.values()}
-        if len(values) > 1: raise ValueError(f'Inconsistent {ink} ink in {brand["name"]} kit')
-        if values: inks[ink] = values.pop()
-    if inks and (set(inks) != {'black', 'white'} or set(brand['files']) != set(brand['whiteFiles'])):
-        raise ValueError(f'{brand["name"]} needs black and white kit files for the same artwork')
+    for ink, files in brand.get('inks', {}).items():
+        if ink not in DEFAULT_INKS or not files: raise ValueError(f'Unknown or empty ink {ink} for {brand["name"]}')
+        values = {single_ink(verified_content(entry)) for entry in files.values()}
+        if len(values) != 1: raise ValueError(f'Inconsistent {ink} ink in {brand["name"]} kit: {sorted(values)}')
+        inks[ink] = values.pop()
+        if inks[ink] == DEFAULT_INKS[ink]: raise ValueError(f'{brand["name"]} {ink} is the default; omit it')
     return inks
 
 def colour_theme(content):
@@ -202,10 +269,13 @@ def outputs():
             if kind in upstream[id]['artworks']:
                 raise ValueError(f'Duplicate {kind} artwork for {id}; reconcile before importing')
             upstream[id]['artworks'][kind] = {'color': f'{id}-{kind}-color.svg', 'monochrome': f'{id}-{kind}.svg'}
-    # Brand-owner kits replace artwork files, not catalogue identity; link the kit.
+    # Brand-owner kits may replace artwork files (then link the kit) or only supply
+    # the brand's own monochrome inks; neither changes catalogue identity.
     for id, brand in json.loads((ROOT / 'sources/official.json').read_text())['brands'].items():
-        for entry in brand['files'].values(): verified_content(entry)
-        discovery[id] = {**discovery.get(id, {'searchTerms': []}), 'upstreamUrl': brand['page']}
+        if id not in upstream and id not in discovery: raise ValueError(f'Unknown brand kit id: {id}')
+        for entry in brand.get('files', {}).values(): verified_content(entry)
+        if brand.get('files'):
+            discovery[id] = {**discovery.get(id, {'searchTerms': []}), 'upstreamUrl': brand['page']}
         if colours := monochrome_colours(brand):
             themes[id] = {**themes.get(id, {'colourTheme': []}), 'monochromeColours': colours}
     extras = {file for entry in upstream.values()

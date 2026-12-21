@@ -44,7 +44,7 @@ export function renderArtwork(artworks, options = {}, monochromeColours = undefi
     const colour = style === 'color' && entry?.color;
     const svg = entry && (colour ? entry.color : entry.monochrome)?.replaceAll('__AD_ICON__', `${prefix}${suffix}-`);
     // Brand ink scopes to the mark itself; layout chrome keeps currentColor.
-    return svg && ink && !colour ? svg.replace(/<svg\b/, `<svg color="${(monochromeColours ?? DEFAULT_INK)[ink]}"`) : svg;
+    return svg && ink && !colour ? svg.replace(/<svg\b/, `<svg color="${monochromeColours?.[ink] ?? DEFAULT_INK[ink]}"`) : svg;
   };
   let svg;
   if (artwork === 'combine') {

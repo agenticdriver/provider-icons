@@ -37,8 +37,8 @@ def monochrome(source, name):
 def generate(snapshot):
     assets = {}
     for brand in snapshot['brands'].values():
-        monochrome_colours(brand)  # White kit files are evidence for the brand white only.
-        for file, entry in brand['files'].items():
+        monochrome_colours(brand)  # Ink files are colour evidence only, never artwork.
+        for file, entry in brand.get('files', {}).items():
             assets[file] = monochrome(verified_content(entry), brand['name'])
     for data in assets.values():
         inline(data.decode())

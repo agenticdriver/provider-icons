@@ -13,8 +13,11 @@
   with Ideogram's `#232425` and `#FFF9F4`. Other marks use `#000000` and `#FFFFFF`;
   the four monochrome sources drawn with fixed fills (CogVideo, CogView, CrewAI
   brand and Lobot) keep them.
-  Without `ink`, output is unchanged. The pair is exposed as `monochromeColours`
+  Without `ink`, output is unchanged. The inks are exposed as `monochromeColours`
   in the manifest, catalogue entries, `providerIconTheme` and React components.
+- Brands may publish both inks, only one or neither. Taken from each owner's
+  one-ink logo files: Anthropic, Inference and Parallel (black and white);
+  ComfyUI, Deyin, Firecrawl, GitKraken, NovelAI and SayGM (black); Zapier (white).
 
 ## 1.2.1 — 2026-12-09
 

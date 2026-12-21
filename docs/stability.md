@@ -45,7 +45,8 @@ object mapping aliases to IDs. These fields and their types remain available.
 Each icon has `name` and `monochrome` strings, and `alternatives`, `searchTerms`
 and `colourTheme` arrays of strings. Optional fields are `color`, `fullName`,
 `primaryColour`, `monochromeColours`, `category`, `upstreamUrl` and `artworks`.
-`monochromeColours` holds a brand's published `black` and `white` as `#RRGGBB`. Category values are
+`monochromeColours` holds a brand's published `black`, `white` or both as `#RRGGBB`;
+an absent ink means pure black or white. Category values are
 `model`, `provider` or `application`. Artwork keys are `brand`, `text` or
 `text-cn`, each with a required `monochrome` filename and optional `color` filename.
 File paths are relative to `assets/` in the package, or the target directory when

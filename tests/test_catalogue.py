@@ -7,7 +7,7 @@ import unittest
 import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from build import ROOT, inline, kit_fill, monochrome_colours
+from build import ROOT, inline, kit_fill, monochrome_colours, single_ink
 from sync_lobehub import plan
 from sync_lobehub_prs import sync, verified_files, adjust_geometry
 from discovery import discovery_metadata, documentation_metadata
@@ -82,10 +82,11 @@ class CatalogueTests(unittest.TestCase):
         self.assertEqual(manifest['icons']['ideogram']['artworks']['text'], {'monochrome': 'ideogram-text.svg'})
         self.assertEqual(monochrome_colours(snapshot['brands']['ideogram']), {'black': '#232425', 'white': '#FFF9F4'})
         self.assertEqual(manifest['icons']['ideogram']['monochromeColours'], {'black': '#232425', 'white': '#FFF9F4'})
-        unpaired = copy.deepcopy(snapshot['brands']['ideogram'])
-        del unpaired['whiteFiles']['ideogram-text.svg']
-        with self.assertRaisesRegex(ValueError, 'same artwork'):
-            monochrome_colours(unpaired)
+        black_only = copy.deepcopy(snapshot['brands']['ideogram'])
+        del black_only['inks']['white']
+        self.assertEqual(monochrome_colours(black_only), {'black': '#232425'})
+        del black_only['inks']['black']
+        self.assertEqual(monochrome_colours(black_only), {})
         self.assertEqual(kit_fill('<svg><style>.a{fill:#fff9f4;}</style></svg>'), ('a', '#FFF9F4'))
         for style in ['.a{fill:#fff}', '.a{fill:#111111}.b{fill:#222222}', '.a{fill:#111111} path{opacity:.5}']:
             with self.assertRaises(ValueError):
@@ -93,6 +94,34 @@ class CatalogueTests(unittest.TestCase):
         files['ideogram.svg']['content'] += '\n'
         with self.assertRaisesRegex(ValueError, 'digest mismatch'):
             official_assets(snapshot)
+
+    def test_single_ink_reads_only_the_logo_paint(self):
+        ns = 'xmlns="http://www.w3.org/2000/svg"'
+        cases = {
+            f'<svg {ns}><path fill="#0d121c" d="M0 0h1v1z"/></svg>': '#0D121C',
+            f'<svg {ns}><g fill="#FFFEFB"><path d="M0 0h1v1z"/><rect width="1" height="1"/></g></svg>': '#FFFEFB',
+            f'<svg {ns}><style>.a{{fill:#201926}}</style><path class="a" d="M0 0h1v1z"/></svg>': '#201926',
+            f'<svg {ns}><defs><clipPath id="c"><rect width="9" height="9" fill="white"/></clipPath></defs>'
+            f'<g clip-path="url(#c)"><path fill="#262626" d="M0 0h1v1z"/></g></svg>': '#262626',
+            f'<svg {ns}><defs><linearGradient id="g"><stop stop-color="#1A1D23"/><stop offset="1" stop-color="#1a1d23"/></linearGradient></defs>'
+            f'<path fill="url(#g)" d="M0 0h1v1z"/></svg>': '#1A1D23',
+            f'<svg {ns}><path style="fill:#262626;fill:color(display-p3 0.1500 0.1500 0.1500)" d="M0 0h1v1z"/></svg>': '#262626',
+        }
+        for svg, ink in cases.items():
+            self.assertEqual(single_ink(svg), ink)
+        for svg in [f'<svg {ns}><path d="M0 0h1v1z"/><path fill="#111111" d="M0 0h1v1z"/></svg>',  # default black + another ink
+                    f'<svg {ns}><path fill="#111" stroke="#222" d="M0 0h1v1z"/></svg>',
+                    f'<svg {ns}><image href="x.png"/></svg>',
+                    f'<svg {ns}><path fill="currentColor" d="M0 0h1v1z"/></svg>',
+                    f'<svg {ns}><style>path{{fill:#111}}</style><path d="M0 0h1v1z"/></svg>']:
+            with self.assertRaises(ValueError, msg=svg):
+                single_ink(svg)
+        pure = {'name': 'Pure', 'inks': {'white': {'logo': {'content': f'<svg {ns}><path fill="#fff" d="M0 0h1v1z"/></svg>'}}}}
+        data = pure['inks']['white']['logo']['content'].encode()
+        pure['inks']['white']['logo'].update(sha256=hashlib.sha256(data).hexdigest(),
+                                             gitBlob=hashlib.sha1(f'blob {len(data)}\0'.encode() + data).hexdigest())
+        with self.assertRaisesRegex(ValueError, 'default'):
+            monochrome_colours(pure)
 
     def test_reviewed_geometry_adjustments_preserve_paths(self):
         svg = b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 24"><path d="M18 5L29 9"/></svg>'

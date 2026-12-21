@@ -3,8 +3,8 @@ export type IconArtwork = 'icon' | 'brand' | 'text' | 'text-cn';
 export type IconCategory = 'model' | 'provider' | 'application';
 /** `black` for light backgrounds, `white` for dark ones. */
 export type IconInk = 'black' | 'white';
-/** A brand's published single-colour black and white, as #RRGGBB. */
-export interface MonochromeColours { readonly black: string; readonly white: string }
+/** The single-colour black and/or white a brand publishes, as #RRGGBB; an absent ink is pure. */
+export interface MonochromeColours { readonly black?: string; readonly white?: string }
 export interface IconOptions { style?: IconStyle; variant?: string; artwork?: IconArtwork }
 export interface IconArtworkFiles { readonly monochrome: string; readonly color?: string }
 export interface ProviderIconTheme { readonly primaryColour: string | undefined; readonly colourTheme: readonly string[]; readonly colorPrimary: string | undefined; readonly colorTheme: readonly string[]; readonly monochromeColours?: MonochromeColours }

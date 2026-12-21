@@ -150,6 +150,28 @@
         }
       }
     },
+    "agno": {
+      "name": "Agno",
+      "monochrome": "agno.svg",
+      "alternatives": [
+        "phidata",
+        "agno"
+      ],
+      "searchTerms": [
+        "Agno"
+      ],
+      "upstreamUrl": "https://docs.agno.com/",
+      "colourTheme": [],
+      "monochromeColours": {
+        "black": "#18181B"
+      },
+      "color": "agno-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "agno-text.svg"
+        }
+      }
+    },
     "agui": {
       "name": "AG-UI",
       "monochrome": "agui.svg",
@@ -4058,7 +4080,8 @@
       "monochrome": "grok.svg",
       "alternatives": [
         "xai",
-        "grok"
+        "grok",
+        "spacexsi"
       ],
       "fullName": "Grok (xAI)",
       "category": "model",
@@ -5246,11 +5269,8 @@
         "LangGraph (LangChain)",
         "LangGraph"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/lang-graph",
-      "primaryColour": "#1C3C3C",
-      "colourTheme": [
-        "#1C3C3C"
-      ],
+      "upstreamUrl": "https://www.langchain.com/brand-assets",
+      "colourTheme": [],
       "color": "langgraph-color.svg",
       "artworks": {
         "text": {
@@ -5270,11 +5290,11 @@
         "LangSmith (LangChain)",
         "LangSmith"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/lang-smith",
-      "primaryColour": "#1C3C3C",
-      "colourTheme": [
-        "#1C3C3C"
-      ],
+      "upstreamUrl": "https://www.langchain.com/brand-assets",
+      "colourTheme": [],
+      "monochromeColours": {
+        "black": "#030710"
+      },
       "color": "langsmith-color.svg",
       "artworks": {
         "text": {
@@ -7262,7 +7282,8 @@
       "name": "Phidata",
       "monochrome": "phidata.svg",
       "alternatives": [
-        "phidata"
+        "phidata",
+        "agno"
       ],
       "fullName": "Phidata",
       "category": "application",
@@ -8370,6 +8391,26 @@
       "artworks": {
         "text": {
           "monochrome": "sora-text.svg"
+        }
+      }
+    },
+    "spacexsi": {
+      "name": "SpaceXSI",
+      "monochrome": "spacexsi.svg",
+      "alternatives": [
+        "xai",
+        "grok",
+        "spacexsi"
+      ],
+      "fullName": "SpaceX Super Intelligence",
+      "searchTerms": [
+        "SpaceXSI"
+      ],
+      "upstreamUrl": "https://spacexsi.com/legal/brand-guidelines",
+      "colourTheme": [],
+      "artworks": {
+        "text": {
+          "monochrome": "spacexsi-text.svg"
         }
       }
     },
@@ -9692,7 +9733,8 @@
       "monochrome": "xai.svg",
       "alternatives": [
         "xai",
-        "grok"
+        "grok",
+        "spacexsi"
       ],
       "fullName": "xAI",
       "category": "provider",

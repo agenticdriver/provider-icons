@@ -637,12 +637,6 @@
       "langfuse-color.svg": "620f1d64b782c6f828024f7ff2aad9f3210c38b99d2f529f62e9d0da694686e8",
       "langfuse-text.svg": "5d01563b262896ec2d8544194a0890e1569d675ec8376f7261b317966c90b7b7",
       "langfuse.svg": "2fa9e719ce1ab72399aa0c86bcef1e27367a6887b792d4de4573f316d4189415",
-      "langgraph-color.svg": "63ae8f41f2b67a3ffac19797aff76e3bc64c3c88d62bd3afb962707c5fbf219b",
-      "langgraph-text.svg": "0355471972ec4c9ebb9929c4a35cd30014d98f7a637ad4becca745bf1eb6b997",
-      "langgraph.svg": "070db6c55deeae4f0dd7ae953a6b1536ad12c7758921b850b08636a6dcb3bef9",
-      "langsmith-color.svg": "7cb7852a25becfaf3b7bbe6179b379352be5efdd347546adc6b09059b1d35cfe",
-      "langsmith-text.svg": "004c8dc3abf72a01b459150e5c972b9844f37e69d4ff85a228560c52ccbe1e6c",
-      "langsmith.svg": "57271c021a68d01baade837874df068342a5ec0106c89a968f925a326d2f4caa",
       "leptonai-text.svg": "8f278d5ca2264eb9528cc4ec90b37aab7db01092c261ee2703ea96698a1a4040",
       "lg-text.svg": "aa66df7a934b4b92ac9373bc95e04aca7251c7f732c52d4db01621a8f6af5609",
       "lightricks-text.svg": "2327f51a196ebd234ec795aa67905ce40fd5ca45a621ce6a8cf0e5840211b3d9",
@@ -1162,6 +1156,9 @@
   "official": {
     "sourceSnapshot": "sources/official.json",
     "files": {
+      "agno-color.svg": "a93e8ae9e74cbefe20811f32255d64ab9a6dc4d02b41b980405c30bcbfdaeed9",
+      "agno-text.svg": "d9316c1be78a16224cb865db11a60091499e15379a9c9e0c41dcb493cc04cd9e",
+      "agno.svg": "3f95b9cefd69567a5ce3b1abcff657a6f4f61b631d8ae4f23d32f4b3bf90fd56",
       "apertis-color.svg": "e27533c924777b0fd4a9314c5082ba600707c394a7683184b21a86fa0c49519f",
       "apertis-text.svg": "63c6f4d708ce6d1254dcbcab932e97e454b59f96dae051e5c225667a508ed6c1",
       "apertis.svg": "55ae2aca654850f91bf24a270bfe96456e440090f5dfa24e0629ef8a400d2f88",
@@ -1183,6 +1180,12 @@
       "hopbase-color.svg": "f1aa0bfec1bb61db0d753c73dea615129ff1dc65095e7465962ba54d84ce175b",
       "ideogram-text.svg": "c13e9cd7ebcd4ef9086dae80df9092095e98408213587eeefaac44c77f9873b2",
       "ideogram.svg": "e45b904517d37faa4ab2070d936479c4a05d59fa534953fa309eeef568fc55f7",
+      "langgraph-color.svg": "12060bc33bbac4d7028ec41914b17328889e7070e8f7321260f4cbc378e19b33",
+      "langgraph-text.svg": "2cb2142b7333f4189a623edc71d611da08fcd585a010f8e3c9fa09b662639272",
+      "langgraph.svg": "c7a46b70c65833c48374bdece1c947e99f60f102e84bbe1dc73719f68f625e11",
+      "langsmith-color.svg": "3310d98611eda4d8d1eaf0a04ccddfe7353d3db5c2feb40496cdbdf3639671e3",
+      "langsmith-text.svg": "6adecf3833c64741d4e8d58da6fa0fdf9f095a2707e6605deb9e953d2e12707b",
+      "langsmith.svg": "cf269c49d0dc02049b14dce841476a6ff6bd24ebdb36a47603002b9383990424",
       "litellm.svg": "95fb68df1e8cafd410f761f098425251e6ae325c7fd8ad4602259212f3d01d2d",
       "mastra-text.svg": "88cbd750e8375b79e1a3be03169ffecf429114e1577b91ed1f0332a0f43c6d64",
       "mastra.svg": "b07c504055d6e7dff4bc113f6e2ea16a711cf7bc835fbc47020d9ca39ac3e3fd",
@@ -1197,7 +1200,9 @@
       "nagaai.svg": "c5a63d5b67c3c4f069ad08a2fd6db022de5595798c07d12bee35070fceab6731",
       "neuralwatt.svg": "87a0d0c8a2e9e7fe09e17f7773eb42b553354231738fd25bf89a26c86bae4040",
       "openrouter-text.svg": "8a61d4061ae5f1789649a6ec57a312a0614f499af8090533a4933c3826af879b",
-      "openrouter.svg": "4dc80b1fe0f6caa296616a477ce27c2e6d5ef1ef90aee7b0e53e1bd09fa13482"
+      "openrouter.svg": "4dc80b1fe0f6caa296616a477ce27c2e6d5ef1ef90aee7b0e53e1bd09fa13482",
+      "spacexsi-text.svg": "8d2abc7bb4e5e287577b5e7de891e5664d2a61473e00ea37b67fba7ceb822490",
+      "spacexsi.svg": "7c829851742e6d054508a1f63a3272003910b2ec1e2625792812787e6eb06ad9"
     }
   }
 }

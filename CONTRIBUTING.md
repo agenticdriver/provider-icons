@@ -45,11 +45,15 @@ When a brand owner publishes its own asset kit, record it in
 `sources/official.json`: the kit page, retrieval date, archive hash, the original
 SVG contents and the guidelines. Mark a full-colour file with `"style": "color"`.
 Two recorded operations cover files that cannot be used whole, each with a
-`reason`. A `crop` keeps only the listed shapes, unchanged, and sets the viewBox:
+`reason`. A `knockout` colour makes a two-colour mark monochrome by cutting
+shapes of that colour out of the ink beneath them. A `crop` keeps only the listed shapes, unchanged, and sets the viewBox:
 use it for a wordmark a brand publishes only inside a lockup, choosing the
 shapes and fitting the viewBox to their exact bounds. `remove` drops named
 effect elements from a colour file that is otherwise copied verbatim, such as a
-drop shadow the SVG allowlist does not support. Never redraw or retouch paths.
+drop shadow the SVG allowlist does not support; an empty list copies a file the
+conversion cannot rebuild, such as one with a mask. Never redraw or retouch paths.
+A renamed brand gets a new icon: mark it `"newIcon": true` with `renamedFrom` and
+the evidence, and link the two IDs in `GROUPS` in `scripts/build.py`.
 Where a brand publishes no colour version, list its monochrome file under the
 `-color` name too, so colour requests show the current mark. The build derives
 the brand colour metadata from the kit's colour file (its one fill, or none),

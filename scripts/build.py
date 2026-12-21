@@ -14,7 +14,8 @@ TAGS = set('svg path title stop linearGradient defs g feBlend filter feFlood feG
 ATTRS = set('d fill width height viewBox stop-color fill-rule offset id clip-rule x2 x1 y2 y1 gradientUnits result fill-opacity cx cy x y r in2 transform stroke stop-opacity in stroke-width stroke-dasharray stroke-opacity filter color-interpolation-filters filterUnits flood-opacity stdDeviation gradientTransform points rx stroke-linecap values fx fy vector-effect stroke-linejoin clip-path k2 k3 operator ry maskUnits mask opacity shape-rendering'.split())
 ALIASES = {'chatgpt':'openai', 'openai-api':'openai', 'claude-code':'claudecode', 'gemini-cli':'gemini', 'opencodego':'opencode-go', 'kimi-k2':'kimi', 'jetbrains':'jetbrains-ai-assistant', 'xai-responses':'xai', '5dive':'fivedive',
            'claudeplatform':'claude', 'googledeveloper':'google', 'siliconflow':'siliconcloud', 'traecn':'trae'}
-GROUPS = [('openai', 'codex'), ('anthropic', 'claude', 'claudecode'), ('copilot', 'githubcopilot'), ('xai', 'grok'), ('opencode-go', 'opencode'),
+GROUPS = [('openai', 'codex'), ('anthropic', 'claude', 'claudecode'), ('copilot', 'githubcopilot'), ('xai', 'grok', 'spacexsi'), ('opencode-go', 'opencode'),
+          ('phidata', 'agno'),  # Renamed brands stay linked to their successors.
           ('google', 'gemini', 'geminicli', 'vertexai', 'googlecloud', 'aistudio', 'gemma', 'colab', 'notebooklm', 'deepmind'),
           ('muse', 'meta', 'metaai'), ('qwen', 'qwencloud')]
 # Exact rendering declarations only; remove React's layout styles without losing
@@ -291,10 +292,17 @@ def outputs():
     # the brand's own monochrome inks; neither changes catalogue identity.
     for id, brand in json.loads((ROOT / 'sources/official.json').read_text())['brands'].items():
         if not (ROOT / 'assets' / f'{id}.svg').exists(): raise ValueError(f'Unknown brand kit id: {id}')
-        for entry in brand.get('files', {}).values(): verified_content(entry)
-        if brand.get('files'):
-            discovery[id] = {**discovery.get(id, {'searchTerms': []}), 'upstreamUrl': brand['page']}
         files = brand.get('files', {})
+        for entry in files.values(): verified_content(entry)
+        if brand.get('newIcon'):
+            # An icon only a brand owner's own files supply, such as a renamed brand's new ID.
+            if id in upstream or f'{id}.svg' not in files: raise ValueError(f'{id} is not a new kit-only icon')
+            upstream[id] = {'name': brand['name'], 'artworks': {}}
+            if f'{id}-text.svg' in files:
+                upstream[id]['artworks']['text'] = {'monochrome': f'{id}-text.svg'}
+            discovery[id] = {**({'fullName': brand['fullName']} if 'fullName' in brand else {}), 'searchTerms': [brand['name']]}
+        if files:
+            discovery[id] = {**discovery.get(id, {'searchTerms': []}), 'upstreamUrl': brand['page']}
         # A theme describes the colour artwork, so a kit that replaces it replaces the theme:
         # the kit colour file's one fill, or none. Never keep a retired logo's colours.
         if f'{id}-color.svg' in files or (f'{id}.svg' in files and not (ROOT / 'assets' / f'{id}-color.svg').exists()):

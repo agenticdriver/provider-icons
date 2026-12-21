@@ -41,6 +41,15 @@
 - Mastra and Hedra now use their rebranded symbols and wordmarks, from the
   brands' own files (Mastra's repository and site, Hedra's site and docs). Hedra
   uses its published dark ink.
+- LangGraph and LangSmith now use their rebranded artwork from LangChain's own
+  files. LangGraph publishes only a two-colour mark, so its monochrome icon is
+  that tile with its corner shapes cut out. LangSmith now uses LangChain's petal
+  mark with its own wordmark, as LangChain does.
+- Add `agno` (Agno, formerly Phidata) and `spacexsi` (SpaceX Super Intelligence,
+  formerly xAI), from the brands' own files. They are linked as alternatives of
+  `phidata` and of `xai`/`grok`. Both earlier icons remain unchanged. SpaceXSI's
+  brand page offers only SpaceX's symbol and wordmark, so `spacexsi` shows those.
+  New exports: `Agno` and `SpaceXSI`.
 - Brand colour metadata (`primaryColour`, `colourTheme`) now follows the
   artwork. Where a brand's own kit supplies the colour icon, they hold that
   icon's colour (Apertis, Greptile, n8n and NagaAI). Where the colour icon has

@@ -316,6 +316,84 @@
         "archivedFrom": "f38a77e87bd49d835bc121eb044a3960cbcf0e20"
       }
     ],
+    "langgraph": [
+      {
+        "retired": "2026-12-21",
+        "name": "LangGraph",
+        "reason": "Rebrand: LangGraph replaced this mark and wordmark with a navy tile with four corner shapes and a monospace wordmark (langchain.com/brand-assets).",
+        "files": {
+          "icon": {
+            "monochrome": "langgraph/2026-12-21/langgraph.svg",
+            "color": "langgraph/2026-12-21/langgraph-color.svg"
+          },
+          "text": {
+            "monochrome": "langgraph/2026-12-21/langgraph-text.svg"
+          }
+        },
+        "sources": {
+          "langgraph.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/langgraph.svg",
+            "sha256": "070db6c55deeae4f0dd7ae953a6b1536ad12c7758921b850b08636a6dcb3bef9"
+          },
+          "langgraph-color.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/langgraph-color.svg",
+            "sha256": "63ae8f41f2b67a3ffac19797aff76e3bc64c3c88d62bd3afb962707c5fbf219b"
+          },
+          "langgraph-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/langgraph-text.svg",
+            "sha256": "0355471972ec4c9ebb9929c4a35cd30014d98f7a637ad4becca745bf1eb6b997"
+          }
+        }
+      }
+    ],
+    "langsmith": [
+      {
+        "retired": "2026-12-21",
+        "name": "LangSmith",
+        "reason": "Rebrand: LangSmith retired its parrot mark for LangChain's petal mark and redrew its wordmark (LangChain design system, smith.langchain.com).",
+        "files": {
+          "icon": {
+            "monochrome": "langsmith/2026-12-21/langsmith.svg",
+            "color": "langsmith/2026-12-21/langsmith-color.svg"
+          },
+          "text": {
+            "monochrome": "langsmith/2026-12-21/langsmith-text.svg"
+          }
+        },
+        "sources": {
+          "langsmith.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/langsmith.svg",
+            "sha256": "57271c021a68d01baade837874df068342a5ec0106c89a968f925a326d2f4caa"
+          },
+          "langsmith-color.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/langsmith-color.svg",
+            "sha256": "7cb7852a25becfaf3b7bbe6179b379352be5efdd347546adc6b09059b1d35cfe"
+          },
+          "langsmith-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/langsmith-text.svg",
+            "sha256": "004c8dc3abf72a01b459150e5c972b9844f37e69d4ff85a228560c52ccbe1e6c"
+          }
+        }
+      }
+    ],
     "litellm": [
       {
         "retired": "2026-12-21",

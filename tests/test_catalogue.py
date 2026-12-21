@@ -148,6 +148,30 @@ class CatalogueTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Only colour files'):
             official_assets(snapshot)
 
+    def test_two_colour_kits_become_monochrome_by_cutting_out_a_colour(self):
+        tile = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><rect width="10" height="10" fill="#161F34"/>'
+                '<path d="M2 2H4V4H2Z" fill="#7FC8FF"/></svg>')
+        mono = convert_kit(tile, 'X', knockout='#7fc8ff').decode()
+        self.assertIn('<mask id="knockout" maskUnits="userSpaceOnUse" x="0" y="0" width="10" height="10">', mono)
+        self.assertIn('<path d="M2 2H4V4H2Z" fill="black" />', mono)
+        self.assertIn('<g mask="url(#knockout)"><rect width="10" height="10" /></g>', mono)
+        inline(mono)
+        with self.assertRaises(ValueError):
+            convert_kit(tile, 'X')  # Two inks without a knockout stop the import.
+        with self.assertRaises(ValueError):
+            convert_kit(tile, 'X', knockout='#123456')  # Nothing to cut out still leaves two inks.
+
+    def test_renamed_brands_get_new_linked_icons_from_their_own_files(self):
+        manifest = json.loads((ROOT / 'manifest.json').read_text())['icons']
+        self.assertEqual(manifest['agno']['alternatives'], ['phidata', 'agno'])
+        self.assertEqual(manifest['phidata']['monochrome'], 'phidata.svg')  # The old brand stays.
+        self.assertIn('spacexsi', manifest['xai']['alternatives'])
+        self.assertEqual(manifest['spacexsi']['artworks'], {'text': {'monochrome': 'spacexsi-text.svg'}})
+        self.assertEqual(manifest['spacexsi']['fullName'], 'SpaceX Super Intelligence')
+        names = (ROOT / 'react-names.js').read_text()
+        self.assertIn('"agno":"Agno"', names)
+        self.assertIn('"spacexsi":"SpaceXSI"', names)
+
     def test_kit_takeover_requires_the_retired_artwork_in_history(self):
         sync_official(check=True)
         import sync_official as module

@@ -5,7 +5,7 @@ import hashlib
 import json
 import xml.etree.ElementTree as ET
 
-from build import ROOT, inline, local_tag, logo_tree, monochrome_colours, paint_hex, single_ink, verified_content
+from build import ROOT, inline, local_tag, logo_tree, monochrome_colours, paint_hex, verified_content
 
 SOURCE = ROOT / 'sources/official.json'
 NS = '{http://www.w3.org/2000/svg}'
@@ -26,14 +26,14 @@ DROPPED = {'title', 'desc', 'style', 'metadata'}
 # Attributes that carry paint or labels, read through logo_tree or discarded.
 PAINT = {'fill', 'stroke', 'class', 'style', 'id', 'data-name', 'role', 'aria-labelledby', 'aria-hidden'}
 CARRIED = {'clip-path', 'opacity', 'fill-opacity'}  # Kept as declared, from attributes, classes or style.
-ROOT_ONLY = {'viewBox', 'width', 'height', 'version', 'xmlns', 'focusable'}
+ROOT_ONLY = {'viewBox', 'width', 'height', 'version', 'xmlns', 'focusable', 'preserveAspectRatio'}  # Layout only.
 
 
 def verbatim(source, name, remove):
     """Copy a colour file unchanged except for the named effect elements and build metadata."""
     root, _ = logo_tree(source)
     removed = {node.get('id') for node in root.iter() if local_tag(node) in remove}
-    if not remove or None in removed:
+    if None in removed:
         raise ValueError('Verbatim removals must name identified elements')
     for parent in list(root.iter()):
         for child in list(parent):
@@ -51,7 +51,7 @@ def verbatim(source, name, remove):
     return (ET.tostring(root, encoding='unicode') + '\n').encode()
 
 
-def convert(source, name, style='monochrome', crop=None):
+def convert(source, name, style='monochrome', crop=None, knockout=None):
     """Keep a kit file's geometry and viewBox exactly; only its paint changes.
 
     Monochrome paints the kit's one ink with currentColor. Colour keeps each
@@ -61,12 +61,20 @@ def convert(source, name, style='monochrome', crop=None):
     A recorded crop keeps only the listed shapes (counted in document order,
     outside clip paths) unchanged and sets the viewBox, such as a wordmark that
     a brand publishes only inside a lockup.
+
+    A knockout colour makes a two-colour logo monochrome: shapes in that colour
+    are cut out of the ink shapes beneath them through a mask, paths unchanged.
     """
     if style not in ('monochrome', 'color'):
         raise ValueError(f'Unknown kit style: {style}')
     if crop is not None and (not crop.get('reason', '').strip() or set(crop) - {'keep', 'viewBox', 'reason'}):
         raise ValueError('A crop needs a reason and only keep/viewBox')
-    ink = single_ink(source, current=True) if style == 'monochrome' else None
+    if knockout and style != 'monochrome':
+        raise ValueError('Only monochrome conversions cut out a colour')
+    # Monochrome needs exactly one ink among the shapes kept (a crop may leave others out).
+    ink = style == 'monochrome'
+    knockout = paint_hex(knockout) if knockout else None
+    inks, holes = set(), []
     root, own = logo_tree(source)
     output = ET.Element(NS + 'svg', {'viewBox': (crop or {}).get('viewBox', root.attrib['viewBox'])})
     keep = (crop or {}).get('keep')
@@ -109,10 +117,14 @@ def convert(source, name, style='monochrome', crop=None):
             fill = current.get('fill', 'black').strip()
             if fill.lower() in ('none', 'transparent'):
                 target.set('fill', 'none')
-            elif not ink:
+            elif knockout and paint_hex(fill) == knockout:
+                parent.remove(target)
+                target.set('fill', 'black')
+                holes.append(target)
+            elif ink:
+                inks.add(paint_hex(fill, current=True))
+            else:
                 target.set('fill', paint_hex(fill))
-            elif paint_hex(fill, current=True) != ink:
-                raise ValueError('Monochrome kit file paints more than one ink')
         for child in node:
             if tag == 'defs' and local_tag(child) not in DROPPED | {'clipPath'}:
                 raise ValueError('Kit defs may hold only clip paths')
@@ -123,6 +135,22 @@ def convert(source, name, style='monochrome', crop=None):
     copy(root, None, {}, False)
     if keep is not None and (not keep or max(keep) >= next(counter)):
         raise ValueError('A crop must keep shapes the file has')
+    if ink and len(inks) != 1:
+        raise ValueError(f'Monochrome kit file must paint one ink, found {sorted(inks)}')
+    if knockout:
+        if not holes:
+            raise ValueError('A knockout needs shapes to cut out')
+        x, y, width, height = output.get('viewBox').split()
+        defs = ET.Element(NS + 'defs')
+        mask = ET.SubElement(defs, NS + 'mask', {'id': 'knockout', 'maskUnits': 'userSpaceOnUse',
+                                                 'x': x, 'y': y, 'width': width, 'height': height})
+        ET.SubElement(mask, NS + 'rect', {'x': x, 'y': y, 'width': width, 'height': height, 'fill': 'white'})
+        mask.extend(holes)
+        group = ET.Element(NS + 'g', {'mask': 'url(#knockout)'})
+        group.extend([child for child in output if local_tag(child) != 'title'])
+        for child in list(group):
+            output.remove(child)
+        output.extend([defs, group])
     return (ET.tostring(output, encoding='unicode') + '\n').encode()
 
 
@@ -137,7 +165,7 @@ def generate(snapshot):
                 assets[file] = verbatim(verified_content(entry), brand['name'], set(entry['remove']))
             else:
                 assets[file] = convert(verified_content(entry), brand['name'], entry.get('style', 'monochrome'),
-                                       entry.get('crop'))
+                                       entry.get('crop'), entry.get('knockout'))
     for data in assets.values():
         inline(data.decode())
     return assets

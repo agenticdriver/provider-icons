@@ -1,6 +1,45 @@
 {
   "version": 1,
   "icons": {
+    "apertis": [
+      {
+        "retired": "2026-12-21",
+        "name": "Apertis",
+        "reason": "Rebrand: Apertis replaced this A mark with its control-aperture mark (apertis.ai/brand) and redrew its wordmark (apertis.ai header).",
+        "files": {
+          "icon": {
+            "monochrome": "apertis/2026-12-21/apertis.svg",
+            "color": "apertis/2026-12-21/apertis-color.svg"
+          },
+          "text": {
+            "monochrome": "apertis/2026-12-21/apertis-text.svg"
+          }
+        },
+        "sources": {
+          "apertis.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/apertis.svg",
+            "sha256": "7e98c1d7ff54bfa567d9a5577f68b10bbe933a62d23b8c742e9895a3a5cdd58b"
+          },
+          "apertis-color.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/apertis-color.svg",
+            "sha256": "9368f1adbcf3b3e18b96c35b085132232aa6c63bde9f72d5aa514739e1ae2e95"
+          },
+          "apertis-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/apertis-text.svg",
+            "sha256": "00d3ff2bb3102e25c26c2b3ebcf25219d0ae6995f029565f0225cd4adf3deb21"
+          }
+        }
+      }
+    ],
     "cline": [
       {
         "retired": "2026-12-21",
@@ -89,6 +128,131 @@
         }
       }
     ],
+    "devin": [
+      {
+        "retired": "2026-12-21",
+        "name": "Devin",
+        "reason": "Rebrand: Devin replaced this hexagon cluster with its new symbol and redrew its wordmark (devin.ai/brand).",
+        "files": {
+          "icon": {
+            "monochrome": "devin/2026-12-21/devin.svg",
+            "color": "devin/2026-12-21/devin-color.svg"
+          },
+          "text": {
+            "monochrome": "devin/2026-12-21/devin-text.svg"
+          }
+        },
+        "sources": {
+          "devin.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/devin.svg",
+            "sha256": "8d197b0c31522517ffa896cd4a1ee65719eb73bff9eb9bbf7edf64db6b1a573d"
+          },
+          "devin-color.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/devin-color.svg",
+            "sha256": "beb58575f94fda57a6c1f9ed5624e6407bff405f55b6258b53032b674aadd8c8"
+          },
+          "devin-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/devin-text.svg",
+            "sha256": "7d1ccf1935bf76dca0032b05f28e69dc3d1d251c501f2639c88d739f781ee540"
+          }
+        }
+      }
+    ],
+    "ghast": [
+      {
+        "retired": "2026-12-21",
+        "name": "Ghast",
+        "reason": "Rebrand: Ghast replaced this jellyfish with its ghost mark (ghast.trapezohe.ai/brand). Its wordmark is unchanged here; the brand publishes no new one.",
+        "files": {
+          "icon": {
+            "monochrome": "ghast/2026-12-21/ghast.svg",
+            "color": "ghast/2026-12-21/ghast-color.svg"
+          }
+        },
+        "sources": {
+          "ghast.svg": {
+            "provenance": "lobehubPullRequests",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "sourceSnapshot": "sources/lobehub-prs.json",
+            "sha256": "144fef458cb876cdef29242022cf9feb027a3f10d7b18eb4fd438d7df12a6b45"
+          },
+          "ghast-color.svg": {
+            "provenance": "lobehubPullRequests",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "sourceSnapshot": "sources/lobehub-prs.json",
+            "sha256": "8ab775aca937715a4dc90326e2e900ead072c2f89699b848b47f500106823db8"
+          }
+        }
+      }
+    ],
+    "greptile": [
+      {
+        "retired": "2026-12-21",
+        "name": "Greptile",
+        "reason": "Rebrand: Greptile replaced this lizard mark and wordmark with its geometric mark and new wordmark (greptile.com/design).",
+        "files": {
+          "icon": {
+            "monochrome": "greptile/2026-12-21/greptile.svg",
+            "color": "greptile/2026-12-21/greptile-color.svg"
+          },
+          "text": {
+            "monochrome": "greptile/2026-12-21/greptile-text.svg"
+          }
+        },
+        "sources": {
+          "greptile.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/greptile.svg",
+            "sha256": "ee036d35f5234a4c64ddfc0a4ca42095211ed842c777ca9e8d01f345f5c7d667"
+          },
+          "greptile-color.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/greptile-color.svg",
+            "sha256": "f8163e9eef7dc03ff8059e1967ce0218fa9ea301eb0aaa68f33a96f510e14a3c"
+          },
+          "greptile-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/greptile-text.svg",
+            "sha256": "9ada6ab43a04ff3e9d29b53ee5f8d03b76c28488b2bd1f9420eb46e62d59cdee"
+          }
+        }
+      }
+    ],
+    "hopbase": [
+      {
+        "retired": "2026-12-21",
+        "name": "HopBase",
+        "reason": "Rebrand: HopBase replaced this H tile with its rabbit mascot (hop-base.com). Its monochrome H and wordmark are unchanged here; the brand publishes no new ones.",
+        "files": {
+          "icon": {
+            "color": "hopbase/2026-12-21/hopbase-color.svg"
+          }
+        },
+        "sources": {
+          "hopbase-color.svg": {
+            "provenance": "lobehubPullRequests",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "sourceSnapshot": "sources/lobehub-prs.json",
+            "sha256": "a18b1eb156f695a76c0eb55324d41c7366836ee10a2a1a3f303bb8df9df11abc"
+          }
+        }
+      }
+    ],
     "ideogram": [
       {
         "retired": "2026-12-21",
@@ -140,6 +304,120 @@
         }
       }
     ],
+    "myshell": [
+      {
+        "retired": "2026-12-21",
+        "name": "MyShell",
+        "reason": "Rebrand: MyShell replaced this wave mark and wordmark with its new symbol and wordmark (myshell.ai/brand).",
+        "files": {
+          "icon": {
+            "monochrome": "myshell/2026-12-21/myshell.svg",
+            "color": "myshell/2026-12-21/myshell-color.svg"
+          },
+          "text": {
+            "monochrome": "myshell/2026-12-21/myshell-text.svg"
+          }
+        },
+        "sources": {
+          "myshell.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/myshell.svg",
+            "sha256": "8505c513c40fa80db45a6e5e66ee90dceea288649485c840cbfb6b84d0d925cd"
+          },
+          "myshell-color.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/myshell-color.svg",
+            "sha256": "f61b03aaaa0fee3b22b3fac1a72a3848d058bc2623731b29362d8192a222b391"
+          },
+          "myshell-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/myshell-text.svg",
+            "sha256": "81b7166e06bbb00870694bdc45860ab904f869ef644f752c6ee0cc38ac47c91a"
+          }
+        }
+      }
+    ],
+    "n8n": [
+      {
+        "retired": "2026-12-21",
+        "name": "n8n",
+        "reason": "Rebrand: n8n replaced this node-graph mark and wordmark with its wave symbol and new wordmark (guidelines.n8n.design).",
+        "files": {
+          "icon": {
+            "monochrome": "n8n/2026-12-21/n8n.svg",
+            "color": "n8n/2026-12-21/n8n-color.svg"
+          },
+          "text": {
+            "monochrome": "n8n/2026-12-21/n8n-text.svg"
+          }
+        },
+        "sources": {
+          "n8n.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/n8n.svg",
+            "sha256": "da0b34a327640dc2923783546e4b7c7fe485021c7a33dfb8157bf557e08a6b94"
+          },
+          "n8n-color.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/n8n-color.svg",
+            "sha256": "057fc9acfc04cecffd8ca7fe3cf7cb3a48c0ba972a56a5c23f4389b3d612b689"
+          },
+          "n8n-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/n8n-text.svg",
+            "sha256": "c87d2e17d1045bfbad016da2614da1ab869fa71ccdbf4d909c6adec657aa650f"
+          }
+        }
+      }
+    ],
+    "nagaai": [
+      {
+        "retired": "2026-12-21",
+        "name": "NagaAI",
+        "reason": "Rebrand: NagaAI replaced this dragon with its N mark and redrew its wordmark (naga.ac/brand).",
+        "files": {
+          "icon": {
+            "monochrome": "nagaai/2026-12-21/nagaai.svg",
+            "color": "nagaai/2026-12-21/nagaai-color.svg"
+          },
+          "text": {
+            "monochrome": "nagaai/2026-12-21/nagaai-text.svg"
+          }
+        },
+        "sources": {
+          "nagaai.svg": {
+            "provenance": "lobehubPullRequests",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "sourceSnapshot": "sources/lobehub-prs.json",
+            "sha256": "72522d1e1635cff0f452bcad9a631fe2f918eedd60d184c27e15c06222dc2b09"
+          },
+          "nagaai-color.svg": {
+            "provenance": "lobehubPullRequests",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "sourceSnapshot": "sources/lobehub-prs.json",
+            "sha256": "d095d2c9a9eb21eb95a2092967a0f0a00ea1c4ea6329f5933fc277ffedf608b1"
+          },
+          "nagaai-text.svg": {
+            "provenance": "lobehubPullRequests",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "sourceSnapshot": "sources/lobehub-prs.json",
+            "sha256": "56be4c9dbcd1b38f4933e081d8df8554c69dd6f84f776af91e072022b2ff2146"
+          }
+        }
+      }
+    ],
     "neuralwatt": [
       {
         "retired": "2026-12-21",
@@ -155,6 +433,37 @@
             "provenance": "inspiration",
             "sourceSnapshot": "sources/inspiration.json",
             "sha256": "5d6272351aec34f8e62673100219610f679b251ecd82f25bc756a593f3b2509b"
+          }
+        }
+      }
+    ],
+    "openrouter": [
+      {
+        "retired": "2026-12-21",
+        "name": "OpenRouter",
+        "reason": "Rebrand: OpenRouter replaced these arrows and wordmark with its new glyph and wordmark (openrouter.ai/brand). The colour glyph already showed the new mark and is unchanged.",
+        "files": {
+          "icon": {
+            "monochrome": "openrouter/2026-12-21/openrouter.svg"
+          },
+          "text": {
+            "monochrome": "openrouter/2026-12-21/openrouter-text.svg"
+          }
+        },
+        "sources": {
+          "openrouter.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/openrouter.svg",
+            "sha256": "c9e48eae623a76ff784877bad6f70f57c67811a05a4ab2450814c7d285b17d24"
+          },
+          "openrouter-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/openrouter-text.svg",
+            "sha256": "26e4752223e07d51e6b8495b27a0b0595518003f763a923395ceef9c24d345b1"
           }
         }
       }

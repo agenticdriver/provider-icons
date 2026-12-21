@@ -44,6 +44,14 @@ unexpected variants and changed local imports require review.
 When a brand owner publishes its own asset kit, record it in
 `sources/official.json`: the kit page, retrieval date, archive hash, the original
 SVG contents and the guidelines. Mark a full-colour file with `"style": "color"`.
+Two recorded operations cover files that cannot be used whole, each with a
+`reason`. A `crop` keeps only the listed shapes, unchanged, and sets the viewBox:
+use it for a wordmark a brand publishes only inside a lockup, choosing the
+shapes and fitting the viewBox to their exact bounds. `remove` drops named
+effect elements from a colour file that is otherwise copied verbatim, such as a
+drop shadow the SVG allowlist does not support. Never redraw or retouch paths.
+Where a brand publishes no colour version, list its monochrome file under the
+`-color` name too, so colour requests show the current mark.
 If the files replace a retired logo, archive it first (see below), then replay:
 
 ```sh

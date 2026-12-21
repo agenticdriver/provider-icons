@@ -802,11 +802,14 @@
       "searchTerms": [
         "Apertis"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/apertis",
+      "upstreamUrl": "https://apertis.ai/brand",
       "primaryColour": "#0D9488",
       "colourTheme": [
         "#0D9488"
       ],
+      "monochromeColours": {
+        "black": "#111318"
+      },
       "color": "apertis-color.svg",
       "artworks": {
         "text": {
@@ -2812,11 +2815,15 @@
       "searchTerms": [
         "Devin"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/devin",
+      "upstreamUrl": "https://devin.ai/brand",
       "primaryColour": "#FFFFFF",
       "colourTheme": [
         "#FFFFFF"
       ],
+      "monochromeColours": {
+        "black": "#0D0D09",
+        "white": "#F2F2F2"
+      },
       "color": "devin-color.svg",
       "artworks": {
         "text": {
@@ -3685,11 +3692,14 @@
       "searchTerms": [
         "Ghast"
       ],
-      "upstreamUrl": "https://github.com/lobehub/lobe-icons/pull/314",
+      "upstreamUrl": "https://ghast.trapezohe.ai/brand",
       "primaryColour": "#848484",
       "colourTheme": [
         "#848484"
       ],
+      "monochromeColours": {
+        "black": "#0F1012"
+      },
       "color": "ghast-color.svg",
       "artworks": {
         "text": {
@@ -4042,11 +4052,15 @@
       "searchTerms": [
         "Greptile"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/greptile",
+      "upstreamUrl": "https://www.greptile.com/design",
       "primaryColour": "#44A775",
       "colourTheme": [
         "#44A775"
       ],
+      "monochromeColours": {
+        "black": "#2A2A2A",
+        "white": "#FEFEFE"
+      },
       "color": "greptile-color.svg",
       "artworks": {
         "text": {
@@ -4307,7 +4321,7 @@
       "searchTerms": [
         "HopBase"
       ],
-      "upstreamUrl": "https://github.com/lobehub/lobe-icons/pull/487",
+      "upstreamUrl": "https://hop-base.com/",
       "primaryColour": "#C45100",
       "colourTheme": [
         "#C45100"
@@ -6383,11 +6397,15 @@
       "searchTerms": [
         "MyShell"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/my-shell",
+      "upstreamUrl": "https://myshell.ai/brand",
       "primaryColour": "#FFFFFF",
       "colourTheme": [
         "#FFFFFF"
       ],
+      "monochromeColours": {
+        "black": "#19140F",
+        "white": "#FAF9F8"
+      },
       "color": "myshell-color.svg",
       "artworks": {
         "text": {
@@ -6406,11 +6424,15 @@
       "searchTerms": [
         "n8n"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/n-8-n",
+      "upstreamUrl": "https://guidelines.n8n.design/",
       "primaryColour": "#EA4B71",
       "colourTheme": [
         "#EA4B71"
       ],
+      "monochromeColours": {
+        "black": "#191919",
+        "white": "#FAFAFA"
+      },
       "color": "n8n-color.svg",
       "artworks": {
         "text": {
@@ -6429,11 +6451,14 @@
       "searchTerms": [
         "NagaAI"
       ],
-      "upstreamUrl": "https://github.com/lobehub/lobe-icons/pull/476",
+      "upstreamUrl": "https://naga.ac/brand",
       "primaryColour": "#000000",
       "colourTheme": [
         "#000000"
       ],
+      "monochromeColours": {
+        "black": "#0B0B0C"
+      },
       "color": "nagaai-color.svg",
       "artworks": {
         "text": {
@@ -7031,11 +7056,15 @@
       "searchTerms": [
         "OpenRouter"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/open-router",
+      "upstreamUrl": "https://openrouter.ai/brand",
       "primaryColour": "#C8FF00",
       "colourTheme": [
         "#C8FF00"
       ],
+      "monochromeColours": {
+        "black": "#03080A",
+        "white": "#FCFCFE"
+      },
       "color": "openrouter-color.svg",
       "artworks": {
         "text": {

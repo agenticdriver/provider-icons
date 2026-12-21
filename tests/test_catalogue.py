@@ -12,7 +12,7 @@ from sync_lobehub import plan
 from sync_lobehub_prs import sync, verified_files, adjust_geometry
 from discovery import discovery_metadata, documentation_metadata
 from sync_inspiration import sync as sync_inspiration, generate as inspiration_assets
-from sync_official import sync as sync_official, generate as official_assets, convert as convert_kit
+from sync_official import sync as sync_official, generate as official_assets, convert as convert_kit, verbatim
 import build_history
 
 
@@ -115,6 +115,32 @@ class CatalogueTests(unittest.TestCase):
                      '<path d="M0 0H1V1Z" fill="#111111" filter="url(#f)"/>']:
             with self.assertRaises(ValueError, msg=body):
                 convert_kit(svg(body), 'X')
+
+    def test_recorded_crops_and_removals_keep_the_remaining_artwork_unchanged(self):
+        lockup = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 10" overflow="visible">'
+                  '<path d="M0 0H10V10H0Z" fill="#111111"/><path d="M15 2H30V8H15Z" fill="#111111"/></svg>')
+        cut = convert_kit(lockup, 'X', crop={'keep': [1], 'viewBox': '15 2 15 6', 'reason': 'Wordmark only'}).decode()
+        self.assertIn('viewBox="15 2 15 6"', cut)
+        self.assertIn('d="M15 2H30V8H15Z"', cut)
+        self.assertNotIn('M0 0H10', cut)
+        for crop in [{'keep': [1], 'viewBox': '15 2 15 6'}, {'keep': [2], 'reason': 'Missing shape'},
+                     {'keep': [1], 'reason': 'x', 'scale': 2}]:
+            with self.assertRaises(ValueError, msg=crop):
+                convert_kit(lockup, 'X', crop=crop)
+        with self.assertRaisesRegex(ValueError, 'overflow'):
+            convert_kit(lockup, 'X')  # Visible overflow needs an explicit, recorded viewBox.
+        mascot = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10" width="256" data-tool="x">'
+                  '<defs><filter id="shadow"><feDropShadow dx="0" dy="1"/></filter></defs>'
+                  '<g filter="url(#shadow)"><circle cx="5" cy="5" r="4" fill="#FB923C" data-tool="y"/></g></svg>')
+        kept = verbatim(mascot, 'X', {'filter'}).decode()
+        self.assertNotIn('filter', kept)
+        self.assertNotIn('data-', kept)
+        self.assertIn('<circle cx="5" cy="5" r="4" fill="#FB923C" />', kept)
+        inline(kept)
+        snapshot = json.loads((ROOT / 'sources/official.json').read_text())
+        snapshot['brands']['hopbase']['files']['hopbase-color.svg'].pop('style')
+        with self.assertRaisesRegex(ValueError, 'Only colour files'):
+            official_assets(snapshot)
 
     def test_kit_takeover_requires_the_retired_artwork_in_history(self):
         sync_official(check=True)

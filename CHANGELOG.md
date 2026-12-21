@@ -29,6 +29,15 @@
   unchanged. Their source links now point to the kits, and those that publish a
   dark or light ink use it: Cline, ClinePass, CodeRabbit, Deepgram and
   Neuralwatt.
+- Nine more rebranded marks come from their owners' own files: Apertis, Devin,
+  Ghast, Greptile, HopBase (colour icon only), MyShell, n8n, NagaAI and
+  OpenRouter. Where a brand publishes its wordmark only inside a lockup (n8n,
+  OpenRouter, NagaAI, MyShell and Greptile), the wordmark is that lockup's own
+  paths, unchanged. Devin, Ghast and MyShell publish no colour version, so
+  their colour icons now match the monochrome mark. Ghast's wordmark and
+  HopBase's monochrome icon and wordmark are unchanged, because those brands
+  publish no new ones. All except HopBase publish a dark or light ink, which
+  `ink` now uses.
 - Add an optional logo history: `@agenticdriver/provider-icons-history`
   archives logos retired after a rebrand, with the retirement date, reason,
   original source and hashes in `history.json`. Ideogram's previous symbol and

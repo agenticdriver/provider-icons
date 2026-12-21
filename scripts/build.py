@@ -99,9 +99,10 @@ DEFAULT_INKS = {'black': '#000000', 'white': '#FFFFFF'}
 INK_SHAPES = {'path', 'rect', 'circle', 'ellipse', 'polygon', 'polyline', 'line', 'text', 'tspan'}
 INK_SKIPPED = {'defs', 'style', 'title', 'desc', 'metadata', 'clipPath', 'mask', 'linearGradient', 'radialGradient'}
 
-def paint_hex(value):
+def paint_hex(value, current=False):
     value = value.strip().lower()
     if value in ('black', 'white'): return DEFAULT_INKS[value]
+    if current and value == 'currentcolor': return 'currentColor'  # Already monochrome artwork.
     # Figma pairs an sRGB hex with display-p3; a neutral grey is identical in both.
     if p3 := re.fullmatch(r'color\(display-p3\s+([\d.]+)\s+([\d.]+)\s+([\d.]+)\)', value):
         if len(set(p3.groups())) != 1 or not 0 <= float(p3.group(1)) <= 1:
@@ -137,11 +138,12 @@ def logo_tree(source):
 def local_tag(node):
     return node.tag.rsplit('}', 1)[-1]
 
-def single_ink(source):
+def single_ink(source, current=False):
     """The one colour a one-ink logo file paints, resolving classes, inheritance and gradients.
 
     Unpainted shapes count as SVG's default black. Clip paths and masks are geometry,
-    not paint. Anything unexpected stops rather than guessing.
+    not paint. Anything unexpected stops rather than guessing. With current=True a
+    file painted only in currentColor counts as one ink (artwork, never ink evidence).
     """
     root, own = logo_tree(source)
     ids = {n.get('id'): n for n in root.iter() if n.get('id')}
@@ -157,7 +159,7 @@ def single_ink(source):
             for stop in (n for n in gradient.iter() if local_tag(n) == 'stop'):
                 add(_declarations(stop.get('style', '')).get('stop-color', stop.get('stop-color', 'black')))
             return
-        paints.add(paint_hex(value))
+        paints.add(paint_hex(value, current))
 
     def visit(node, inherited):
         tag = local_tag(node)

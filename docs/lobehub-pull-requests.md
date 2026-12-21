@@ -37,6 +37,13 @@ same marks; the PR sources add colour icons and wordmarks, and the published
 monochrome file names are unchanged. OrcaRouter's fork (#397) has since been
 deleted upstream, so its pinned snapshot is retained and replayed offline.
 
+Ghast, HopBase and NagaAI have since rebranded. Their brand owners' own files,
+recorded in `sources/official.json`, replace the PR artwork for Ghast's and
+NagaAI's icons, NagaAI's wordmark and HopBase's colour icon. The retired PR
+artwork is archived in `history/`. The PR snapshots still supply these icons'
+names and exports, and Ghast's wordmark and HopBase's monochrome icon and
+wordmark.
+
 Source artwork retains its original design choices. Morse's colour icon is a
 single fixed dark ink (`#1A1D23`); use its monochrome variant on dark surfaces. Modelflare's colour icon
 uses a fixed dark outline; use its monochrome variant with a contrasting foreground

@@ -23,6 +23,14 @@ sources/lobehub-discovery.json records the original catalogue and contributed
 documentation used for categories and alternate/localized names. Its source
 revisions match the reviewed artwork. No undocumented categories are inferred.
 
+Some marks come straight from the brand owner's published asset kit, replacing
+earlier community artwork under the same file names. sources/official.json
+records the kit page, retrieval date, archive hash, original SVG contents, Git
+blob and SHA-256 hashes, and the owner's usage guidelines. provenance.json's
+official section records the generated assets. Path geometry and viewBox are
+kept; the kit's single ink colour becomes currentColor so the mark follows the
+host theme, as with every monochrome asset here. Ideogram: ideogram.ai/branding.
+
 Names and logos are trademarks of their respective owners. The library does
 not imply endorsement or transfer trademark rights. Product alternatives and
 aliases select artwork only; they do not select a runtime, account or billing.

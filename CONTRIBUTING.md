@@ -41,6 +41,22 @@ records SHA-256 provenance. Omit `--latest` to replay the recorded source, or
 use `--ref` with a full commit SHA. Existing local artwork is preserved;
 unexpected variants and changed local imports require review.
 
+When a brand owner publishes its own asset kit, record it in
+`sources/official.json`: the kit page, retrieval date, archive hash, the original
+SVG contents and the guidelines. Then release those file names from their
+previous provenance owner and replay:
+
+```sh
+npm run sync:official
+npm run build
+npm run build:font
+npm test
+```
+
+The replay never downloads. It keeps the kit's paths and viewBox, paints them
+with `currentColor`, and stops on markup beyond one fill rule and plain paths.
+Later LobeHub syncs leave those files alone because they no longer own them.
+
 ## Review an upstream pull request
 
 ```sh

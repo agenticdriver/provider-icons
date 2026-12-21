@@ -1,7 +1,7 @@
 {
-  "manifest.json": "36b4d457a4b86238c618a830302ad20e49ff3cc59ff1ad210f01cb5fd7aabb4c",
+  "manifest.json": "3790a935ea47d0a8b8d16062a43c3114ed8fc67f0614b999ebd26522149c0366",
   "fonts/glyphs.json": "c1a102d771cc9b0ef106e610a1efadd09be6887d2cd4b9ab12097e2d1d29fe87",
-  "fonts/UsageStatProviderIcons.ttf": "48e015ffbade0b64a70d5abeb433bfc0829f0cfc4a7ab2221ab12261c751e9af",
+  "fonts/UsageStatProviderIcons.ttf": "65ed7388877a2462ae61ec9c5f502eb911c406772ec9a1f820f1fe777b25fff6",
   "scripts/build_font.py": "6968276d79b89486b0c5f713f88eb62316b7a71dd8ca330b76c63e1aeb200d13",
   "fonts/requirements-build.txt": "eefa9908733f16c279dc985f1fc9c1694bd407a506aa465d9c697c9bea197257",
   "assets/abacus.svg": "b1432e0fdda04716dfaa3a7858f30f74fcd11a56bc2bd7b6f2656f65bc4ba853",
@@ -204,7 +204,7 @@
   "assets/hyperbolic.svg": "2213d21037cd6ffa2d61ef14e7c86036f4f3ea45c7a18f6f91d67664ca5b8493",
   "assets/ibm.svg": "62c37af8c3f191572921197a29c90687079e62d3033f503faae59cdc96af0fb2",
   "assets/ibmbob.svg": "7fb7a84136563528dcddf4d3bf49ebe48aac838c18a1c4835456ce5ac8c2296e",
-  "assets/ideogram.svg": "4025876b532d087ddecdaac90deef5a48addde8ca14bbdd408970ac395992103",
+  "assets/ideogram.svg": "e45b904517d37faa4ab2070d936479c4a05d59fa534953fa309eeef568fc55f7",
   "assets/iflytekcloud.svg": "2d2f601e8892d8cea8ff1e210d720039ec45dbce5703930aa27c0cd2c59aa739",
   "assets/image2.svg": "ce06d22bc23613ed7c0d9e1d5d52f4f3b1c0fd1c808a1f176e9840fa7a9675b2",
   "assets/inception.svg": "aa491f544e8b77f520e7d7d1dc2362a2212dc6cd1a9373b97bb447c3f848d213",

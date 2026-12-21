@@ -182,6 +182,10 @@ def outputs():
             if kind in upstream[id]['artworks']:
                 raise ValueError(f'Duplicate {kind} artwork for {id}; reconcile before importing')
             upstream[id]['artworks'][kind] = {'color': f'{id}-{kind}-color.svg', 'monochrome': f'{id}-{kind}.svg'}
+    # Brand-owner kits replace artwork files, not catalogue identity; link the kit.
+    for id, brand in json.loads((ROOT / 'sources/official.json').read_text())['brands'].items():
+        for entry in brand['files'].values(): verified_content(entry)
+        discovery[id] = {**discovery.get(id, {'searchTerms': []}), 'upstreamUrl': brand['page']}
     extras = {file for entry in upstream.values()
               for artwork, styles in entry['artworks'].items() if artwork != 'icon'
               for file in styles.values()}

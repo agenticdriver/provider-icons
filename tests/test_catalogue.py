@@ -4,6 +4,7 @@ import copy
 from pathlib import Path
 import sys
 import unittest
+import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 from build import ROOT, inline
@@ -11,6 +12,7 @@ from sync_lobehub import plan
 from sync_lobehub_prs import sync, verified_files, adjust_geometry
 from discovery import discovery_metadata, documentation_metadata
 from sync_inspiration import sync as sync_inspiration, generate as inspiration_assets
+from sync_official import sync as sync_official, generate as official_assets
 
 
 class CatalogueTests(unittest.TestCase):
@@ -29,7 +31,7 @@ class CatalogueTests(unittest.TestCase):
     def test_complete_source_coverage_and_unchanged_originals(self):
         provenance = json.loads((ROOT / 'provenance.json').read_text())
         groups = [provenance['files'], provenance['lobehub']['files'], provenance['lobehubPullRequests']['files'],
-                  provenance['inspiration']['files']]
+                  provenance['inspiration']['files'], provenance['official']['files']]
         hashes = {name: digest for group in groups for name, digest in group.items()}
         self.assertEqual(len(hashes), sum(map(len, groups)), 'Artwork has exactly one provenance owner')
         self.assertEqual(set(hashes), {p.name for p in (ROOT / 'assets').glob('*.svg')})
@@ -66,6 +68,21 @@ class CatalogueTests(unittest.TestCase):
         snapshot['artworks']['vertexai']['brand']['source']['content'] += '\n'
         with self.assertRaisesRegex(ValueError, 'digest mismatch'):
             inspiration_assets(snapshot)
+
+    def test_official_kit_artwork_keeps_geometry_and_identity(self):
+        sync_official(check=True)
+        snapshot = json.loads((ROOT / 'sources/official.json').read_text())
+        files = snapshot['brands']['ideogram']['files']
+        assets = official_assets(snapshot)
+        for name, entry in files.items():
+            self.assertIn(f'viewBox="{ET.fromstring(entry["content"].split("?>", 1)[1]).get("viewBox")}"', assets[name].decode())
+            self.assertIn(b'fill="currentColor"', assets[name])
+        manifest = json.loads((ROOT / 'manifest.json').read_text())
+        self.assertEqual(manifest['icons']['ideogram']['upstreamUrl'], 'https://ideogram.ai/branding/')
+        self.assertEqual(manifest['icons']['ideogram']['artworks']['text'], {'monochrome': 'ideogram-text.svg'})
+        files['ideogram.svg']['content'] += '\n'
+        with self.assertRaisesRegex(ValueError, 'digest mismatch'):
+            official_assets(snapshot)
 
     def test_reviewed_geometry_adjustments_preserve_paths(self):
         svg = b'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 24"><path d="M18 5L29 9"/></svg>'

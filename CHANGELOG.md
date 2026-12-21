@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Ideogram's symbol and wordmark now use Ideogram's rebranded artwork: the
+  symmetrical symbol and the serif wordmark from its official brand kit
+  (ideogram.ai/branding). File names, the `Ideogram` export and the native
+  font codepoint are unchanged. The catalogue's source link now points to the
+  brand kit.
+
 ## 1.2.1 — 2026-12-09
 
 - Add LobeBase from the LobeHub catalogue, and import six reviewed LobeHub

@@ -14,10 +14,13 @@ Version 1.0 starts the stable API. Releases follow [Semantic Versioning](https:/
 
 Within 1.x, existing icon IDs and aliases keep their identity. Existing React
 export names and layout members remain available, as do SVG filenames under
-`@agenticdriver/provider-icons/assets/`. A retired upstream mark remains in the
-catalogue so consumers can continue using it. New branding can use a new ID when
-its identity changes. Artwork corrections can change SVG bytes; pin a full package
-version and its archive digest if you need immutable artwork.
+`@agenticdriver/provider-icons/assets/`. An icon that a source stops publishing
+remains in the catalogue so consumers can continue using it. When a brand
+rebrands, its new logo replaces the old one under the same ID and file names; the
+retired artwork moves to the optional `@agenticdriver/provider-icons-history`
+package. A brand whose identity changes, such as a rename, can use a new ID.
+Artwork corrections can change SVG bytes; pin a full package version and its
+archive digest if you need immutable artwork.
 
 The public entrypoints are the package root, `/svg`, `/dom`, `/react`,
 `/manifest.json` and `/assets/*`, with their documented functions, types and

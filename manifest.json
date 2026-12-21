@@ -1903,13 +1903,7 @@
         "Cline"
       ],
       "upstreamUrl": "https://cline.bot/brand",
-      "primaryColour": "#323B43",
-      "colourTheme": [
-        "#323B43"
-      ],
-      "monochromeColours": {
-        "black": "#1C1C24"
-      },
+      "colourTheme": [],
       "artworks": {
         "text": {
           "monochrome": "cline-text.svg"
@@ -1926,10 +1920,7 @@
         "ClinePass"
       ],
       "upstreamUrl": "https://cline.bot/brand",
-      "colourTheme": [],
-      "monochromeColours": {
-        "black": "#1C1C24"
-      }
+      "colourTheme": []
     },
     "clipdrop": {
       "name": "Clipdrop",
@@ -2816,10 +2807,7 @@
         "Devin"
       ],
       "upstreamUrl": "https://devin.ai/brand",
-      "primaryColour": "#FFFFFF",
-      "colourTheme": [
-        "#FFFFFF"
-      ],
+      "colourTheme": [],
       "monochromeColours": {
         "black": "#0D0D09",
         "white": "#F2F2F2"
@@ -3693,10 +3681,7 @@
         "Ghast"
       ],
       "upstreamUrl": "https://ghast.trapezohe.ai/brand",
-      "primaryColour": "#848484",
-      "colourTheme": [
-        "#848484"
-      ],
+      "colourTheme": [],
       "monochromeColours": {
         "black": "#0F1012"
       },
@@ -4053,9 +4038,9 @@
         "Greptile"
       ],
       "upstreamUrl": "https://www.greptile.com/design",
-      "primaryColour": "#44A775",
+      "primaryColour": "#28E99F",
       "colourTheme": [
-        "#44A775"
+        "#28E99F"
       ],
       "monochromeColours": {
         "black": "#2A2A2A",
@@ -4322,10 +4307,7 @@
         "HopBase"
       ],
       "upstreamUrl": "https://hop-base.com/",
-      "primaryColour": "#C45100",
-      "colourTheme": [
-        "#C45100"
-      ],
+      "colourTheme": [],
       "color": "hopbase-color.svg",
       "artworks": {
         "text": {
@@ -4538,10 +4520,7 @@
         "Ideogram"
       ],
       "upstreamUrl": "https://ideogram.ai/branding/",
-      "primaryColour": "#FFFFFF",
-      "colourTheme": [
-        "#FFFFFF"
-      ],
+      "colourTheme": [],
       "monochromeColours": {
         "black": "#232425",
         "white": "#FFF9F4"
@@ -6398,10 +6377,7 @@
         "MyShell"
       ],
       "upstreamUrl": "https://myshell.ai/brand",
-      "primaryColour": "#FFFFFF",
-      "colourTheme": [
-        "#FFFFFF"
-      ],
+      "colourTheme": [],
       "monochromeColours": {
         "black": "#19140F",
         "white": "#FAF9F8"
@@ -6425,9 +6401,9 @@
         "n8n"
       ],
       "upstreamUrl": "https://guidelines.n8n.design/",
-      "primaryColour": "#EA4B71",
+      "primaryColour": "#FF91AC",
       "colourTheme": [
-        "#EA4B71"
+        "#FF91AC"
       ],
       "monochromeColours": {
         "black": "#191919",
@@ -6452,9 +6428,9 @@
         "NagaAI"
       ],
       "upstreamUrl": "https://naga.ac/brand",
-      "primaryColour": "#000000",
+      "primaryColour": "#5B5BF0",
       "colourTheme": [
-        "#000000"
+        "#5B5BF0"
       ],
       "monochromeColours": {
         "black": "#0B0B0C"

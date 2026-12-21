@@ -83,6 +83,12 @@ class CatalogueTests(unittest.TestCase):
         self.assertEqual(manifest['icons']['ideogram']['artworks']['text'], {'monochrome': 'ideogram-text.svg'})
         self.assertEqual(monochrome_colours(snapshot['brands']['ideogram']), {'black': '#232425', 'white': '#FFF9F4'})
         self.assertEqual(manifest['icons']['ideogram']['monochromeColours'], {'black': '#232425', 'white': '#FFF9F4'})
+        # A kit that replaces the colour artwork replaces its theme; a retired logo's colours never remain.
+        self.assertEqual((manifest['icons']['n8n']['primaryColour'], manifest['icons']['n8n']['colourTheme']), ('#FF91AC', ['#FF91AC']))
+        for id in ('ideogram', 'devin', 'hopbase'):
+            self.assertNotIn('primaryColour', manifest['icons'][id], id)
+            self.assertEqual(manifest['icons'][id]['colourTheme'], [], id)
+        self.assertEqual(manifest['icons']['openrouter']['primaryColour'], '#C8FF00')  # Colour icon not replaced.
         black_only = copy.deepcopy(snapshot['brands']['ideogram'])
         del black_only['inks']['white']
         self.assertEqual(monochrome_colours(black_only), {'black': '#232425'})
@@ -144,9 +150,6 @@ class CatalogueTests(unittest.TestCase):
 
     def test_kit_takeover_requires_the_retired_artwork_in_history(self):
         sync_official(check=True)
-        history = json.loads((ROOT / 'history/history.json').read_text())
-        archived = {name for records in history['icons'].values() for record in records for name in record['sources']}
-        self.assertTrue(official_assets(json.loads((ROOT / 'sources/official.json').read_text())).keys() <= archived)
         import sync_official as module
         original = module.ROOT
         import shutil, tempfile

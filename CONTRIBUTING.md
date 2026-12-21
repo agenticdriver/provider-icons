@@ -51,7 +51,9 @@ shapes and fitting the viewBox to their exact bounds. `remove` drops named
 effect elements from a colour file that is otherwise copied verbatim, such as a
 drop shadow the SVG allowlist does not support. Never redraw or retouch paths.
 Where a brand publishes no colour version, list its monochrome file under the
-`-color` name too, so colour requests show the current mark.
+`-color` name too, so colour requests show the current mark. The build derives
+the brand colour metadata from the kit's colour file (its one fill, or none),
+so a replaced logo never keeps its old colours.
 If the files replace a retired logo, archive it first (see below), then replay:
 
 ```sh

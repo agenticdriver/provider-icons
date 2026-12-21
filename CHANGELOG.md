@@ -26,9 +26,9 @@
 - Six more marks now use their owners' rebranded artwork, from each brand's
   own kit: Cline (symbol and wordmark), ClinePass (Cline's symbol), CodeRabbit,
   Deepgram, LiteLLM and Neuralwatt. File names, exports and font codepoints are
-  unchanged. Their source links now point to the kits, and those that publish a
-  dark or light ink use it: Cline, ClinePass, CodeRabbit, Deepgram and
-  Neuralwatt.
+  unchanged. Their source links now point to the kits, and CodeRabbit, Deepgram
+  and Neuralwatt use their published dark or light ink. Cline's kit uses two
+  different near-blacks, so Cline and ClinePass keep pure black and white.
 - Nine more rebranded marks come from their owners' own files: Apertis, Devin,
   Ghast, Greptile, HopBase (colour icon only), MyShell, n8n, NagaAI and
   OpenRouter. Where a brand publishes its wordmark only inside a lockup (n8n,
@@ -38,6 +38,12 @@
   HopBase's monochrome icon and wordmark are unchanged, because those brands
   publish no new ones. All except HopBase publish a dark or light ink, which
   `ink` now uses.
+- Brand colour metadata (`primaryColour`, `colourTheme`) now follows the
+  artwork. Where a brand's own kit supplies the colour icon, they hold that
+  icon's colour (Apertis, Greptile, n8n and NagaAI). Where the colour icon has
+  several colours (HopBase), or a kit replaced a logo that has no colour version
+  (Cline, Devin, Ghast, Ideogram and MyShell), they are empty instead of
+  describing the retired logo.
 - Add an optional logo history: `@agenticdriver/provider-icons-history`
   archives logos retired after a rebrand, with the retirement date, reason,
   original source and hashes in `history.json`. Ideogram's previous symbol and

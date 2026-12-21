@@ -29,9 +29,12 @@ records the kit page, retrieval date, archive hash, original SVG contents, Git
 blob and SHA-256 hashes, and the owner's usage guidelines. provenance.json's
 official section records the generated assets. The same file records brands'
 published single-colour black and/or white, each taken from the brand owner's
-own one-ink logo file, with its URL, archive path and hashes. Path geometry and viewBox are
-kept; the kit's single ink colour becomes currentColor so the mark follows the
-host theme, as with every monochrome asset here. Renderers apply a brand's
+own one-ink logo file, with its URL, archive path and hashes. Paths are kept
+unchanged; a monochrome file's single ink becomes currentColor so the mark
+follows the host theme, as with every monochrome asset here, and colour files
+keep their fills. Where a file could not be used whole, the snapshot records
+the change and its reason: a wordmark kept from a lockup with the symbol left
+out and the viewBox fitted to it, or an unsupported drop shadow removed. Renderers apply a brand's
 black or white only when an app asks for that ink. Each brand's kit page is
 listed in sources/official.json.
 

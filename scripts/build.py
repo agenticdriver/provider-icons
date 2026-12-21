@@ -294,6 +294,15 @@ def outputs():
         for entry in brand.get('files', {}).values(): verified_content(entry)
         if brand.get('files'):
             discovery[id] = {**discovery.get(id, {'searchTerms': []}), 'upstreamUrl': brand['page']}
+        files = brand.get('files', {})
+        # A theme describes the colour artwork, so a kit that replaces it replaces the theme:
+        # the kit colour file's one fill, or none. Never keep a retired logo's colours.
+        if f'{id}-color.svg' in files or (f'{id}.svg' in files and not (ROOT / 'assets' / f'{id}-color.svg').exists()):
+            entry, fills = files.get(f'{id}-color.svg', {}), set()
+            if entry.get('style') == 'color' and 'remove' not in entry:
+                fills = set(re.findall(r'fill="(#[0-9A-F]{6})"', (ROOT / 'assets' / f'{id}-color.svg').read_text()))
+            fill = fills.pop() if len(fills) == 1 else None
+            themes[id] = {'primaryColour': fill, 'colourTheme': [fill]} if fill else {'colourTheme': []}
         if colours := monochrome_colours(brand):
             themes[id] = {**themes.get(id, {'colourTheme': []}), 'monochromeColours': colours}
     extras = {file for entry in upstream.values()

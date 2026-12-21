@@ -9,7 +9,7 @@ npm install @agenticdriver/provider-icons-history
 
 `history.json` lists, for each icon ID, every retired version, newest first. Each version records:
 
-- the date it was retired (`retired`) and why (`reason`);
+- the date this package replaced it (`retired`) and why (`reason`);
 - its files, keyed by artwork and style the same way as the main manifest (`files.icon.monochrome` and so on);
 - where each file came from (`sources`): the original source and commit, and the file's SHA-256 hash.
 

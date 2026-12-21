@@ -4203,11 +4203,11 @@
       "searchTerms": [
         "Hedra"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/hedra",
-      "primaryColour": "#000000",
-      "colourTheme": [
-        "#000000"
-      ],
+      "upstreamUrl": "https://www.hedra.com/",
+      "colourTheme": [],
+      "monochromeColours": {
+        "black": "#141414"
+      },
       "artworks": {
         "text": {
           "monochrome": "hedra-text.svg"
@@ -5872,11 +5872,8 @@
       "searchTerms": [
         "Mastra"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/mastra",
-      "primaryColour": "#000000",
-      "colourTheme": [
-        "#000000"
-      ],
+      "upstreamUrl": "https://mastra.ai/blog/rebrand",
+      "colourTheme": [],
       "artworks": {
         "text": {
           "monochrome": "mastra-text.svg"

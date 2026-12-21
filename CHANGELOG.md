@@ -38,6 +38,9 @@
   HopBase's monochrome icon and wordmark are unchanged, because those brands
   publish no new ones. All except HopBase publish a dark or light ink, which
   `ink` now uses.
+- Mastra and Hedra now use their rebranded symbols and wordmarks, from the
+  brands' own files (Mastra's repository and site, Hedra's site and docs). Hedra
+  uses its published dark ink.
 - Brand colour metadata (`primaryColour`, `colourTheme`) now follows the
   artwork. Where a brand's own kit supplies the colour icon, they hold that
   icon's colour (Apertis, Greptile, n8n and NagaAI). Where the colour icon has

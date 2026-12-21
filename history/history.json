@@ -233,6 +233,37 @@
         }
       }
     ],
+    "hedra": [
+      {
+        "retired": "2026-12-21",
+        "name": "Hedra",
+        "reason": "Rebrand: Hedra replaced this hexagonal mark and lowercase wordmark with its notched bar mark and uppercase wordmark (hedra.com).",
+        "files": {
+          "icon": {
+            "monochrome": "hedra/2026-12-21/hedra.svg"
+          },
+          "text": {
+            "monochrome": "hedra/2026-12-21/hedra-text.svg"
+          }
+        },
+        "sources": {
+          "hedra.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/hedra.svg",
+            "sha256": "bcc4c8aa5f062b8004cb88d1d49b7a24093a4d86afca9032e9674ba515484790"
+          },
+          "hedra-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/hedra-text.svg",
+            "sha256": "8ac19f5b130e5fc702c4cfee0e3422c0675e91e45c14e0556348283665423f92"
+          }
+        }
+      }
+    ],
     "hopbase": [
       {
         "retired": "2026-12-21",
@@ -300,6 +331,37 @@
             "provenance": "inspiration",
             "sourceSnapshot": "sources/inspiration.json",
             "sha256": "3915e0efec90bb2b5851e4aaa15bde3dd37ca8f92848cbdf631666a6291401e5"
+          }
+        }
+      }
+    ],
+    "mastra": [
+      {
+        "retired": "2026-12-21",
+        "name": "Mastra",
+        "reason": "Rebrand: Mastra replaced this symbol and thin wordmark with its fluid M symbol and heavier wordmark (mastra.ai/blog/rebrand).",
+        "files": {
+          "icon": {
+            "monochrome": "mastra/2026-12-21/mastra.svg"
+          },
+          "text": {
+            "monochrome": "mastra/2026-12-21/mastra-text.svg"
+          }
+        },
+        "sources": {
+          "mastra.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/mastra.svg",
+            "sha256": "e235d4f4920b0cd1a4e050bc79aa79eedb0ed459e5321a1c5a6e72966ad5f816"
+          },
+          "mastra-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/mastra-text.svg",
+            "sha256": "05a579b49098d7dcd93e3c663028ee6376841d3efffde9984332174c9cdbba6b"
           }
         }
       }

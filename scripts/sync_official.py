@@ -86,7 +86,7 @@ def convert(source, name, style='monochrome', crop=None):
             return
         if tag not in GEOMETRY and tag not in ('svg', 'defs'):
             raise ValueError(f'Unexpected kit element: {tag}')
-        unknown = set(node.attrib) - allowed - PAINT - CARRIED
+        unknown = {k for k in node.attrib if not k.startswith('data-')} - allowed - PAINT - CARRIED  # data-* is build metadata.
         if unknown:
             raise ValueError(f'Unexpected {tag} attributes: {sorted(unknown)}')
         declared = own(node)

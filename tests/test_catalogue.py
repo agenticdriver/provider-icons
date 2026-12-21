@@ -13,6 +13,7 @@ from sync_lobehub_prs import sync, verified_files, adjust_geometry
 from discovery import discovery_metadata, documentation_metadata
 from sync_inspiration import sync as sync_inspiration, generate as inspiration_assets
 from sync_official import sync as sync_official, generate as official_assets
+import build_history
 
 
 class CatalogueTests(unittest.TestCase):
@@ -94,6 +95,30 @@ class CatalogueTests(unittest.TestCase):
         files['ideogram.svg']['content'] += '\n'
         with self.assertRaisesRegex(ValueError, 'digest mismatch'):
             official_assets(snapshot)
+
+    def test_logo_history_is_an_opt_in_package_that_detects_tampering(self):
+        main = json.loads((ROOT / 'package.json').read_text())
+        self.assertFalse(any(entry.startswith('history') for entry in main['files']))
+        build_history.build(check=True)
+        import shutil, tempfile
+        original = build_history.HISTORY
+        with tempfile.TemporaryDirectory() as folder:
+            copy_of = Path(folder) / 'history'
+            shutil.copytree(original, copy_of)
+            build_history.HISTORY = copy_of
+            try:
+                record = json.loads((copy_of / 'history.json').read_text())['icons']['ideogram'][0]
+                archived = copy_of / record['files']['icon']['monochrome']
+                kept = archived.read_bytes()
+                archived.write_bytes(kept.replace(b'<path', b'<path ', 1))
+                with self.assertRaisesRegex(ValueError, 'Archived artwork changed'):
+                    build_history.check_archive()
+                archived.write_bytes(kept)
+                (copy_of / 'stray.svg').write_text('<svg/>')
+                with self.assertRaisesRegex(ValueError, 'Unlisted'):
+                    build_history.check_archive()
+            finally:
+                build_history.HISTORY = original
 
     def test_single_ink_reads_only_the_logo_paint(self):
         ns = 'xmlns="http://www.w3.org/2000/svg"'

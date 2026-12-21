@@ -65,6 +65,26 @@ other than pure black or white, and must show the mark the catalogue ships; a
 brand may publish both, one or neither. An absent ink stays pure. The build reads
 the colours from the files, so never type them by hand.
 
+### Archive a retired logo
+
+Before artwork is replaced because a brand changed its logo, archive the
+current files, then replace them:
+
+```sh
+python3 scripts/archive_artwork.py <id> --reason "Rebrand: ..."
+npm run build:history
+```
+
+Pass `--ref <commit>` when the old artwork is only in an earlier commit. The
+archive copies the icon's files byte for byte into `history/<id>/<date>/` and
+records the date, the reason, and each file's provenance and SHA-256 hash in
+`history/history.json`. `npm test` fails if an archived file changes, if a file
+is missing or unlisted, or if the generated add-on files are stale. Never
+archive artwork that was only corrected, not retired.
+
+`history/` is the optional `@agenticdriver/provider-icons-history` package.
+The main package never includes it.
+
 ## Review an upstream pull request
 
 ```sh

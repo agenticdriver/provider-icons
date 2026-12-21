@@ -1,0 +1,27 @@
+{
+  "name": "@agenticdriver/provider-icons-history",
+  "version": "1.2.1",
+  "description": "Retired provider logos from @agenticdriver/provider-icons, with retirement dates and sources",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/agenticdriver/provider-icons.git",
+    "directory": "history"
+  },
+  "homepage": "https://agenticdriver.dev/icons",
+  "publishConfig": {
+    "access": "public",
+    "tag": "latest"
+  },
+  "files": [
+    "history.json",
+    "*/**/*.svg",
+    "README.md",
+    "LICENSE",
+    "licenses"
+  ],
+  "exports": {
+    "./history.json": "./history.json",
+    "./*": "./*"
+  }
+}

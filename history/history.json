@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "icons": {
+    "ideogram": [
+      {
+        "retired": "2026-12-21",
+        "name": "Ideogram",
+        "reason": "Rebrand: Ideogram replaced this symbol and sans-serif wordmark with a symmetrical symbol and a serif wordmark (ideogram.ai/branding).",
+        "files": {
+          "icon": {
+            "monochrome": "ideogram/2026-12-21/ideogram.svg"
+          },
+          "text": {
+            "monochrome": "ideogram/2026-12-21/ideogram-text.svg"
+          }
+        },
+        "sources": {
+          "ideogram.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/ideogram.svg",
+            "sha256": "4025876b532d087ddecdaac90deef5a48addde8ca14bbdd408970ac395992103"
+          },
+          "ideogram-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/ideogram-text.svg",
+            "sha256": "fdfcce8808181097959724bf52398dcd0953eb8a5c2d7d2415079a965ab3c806"
+          }
+        },
+        "archivedFrom": "f38a77e87bd49d835bc121eb044a3960cbcf0e20"
+      }
+    ]
+  }
+}

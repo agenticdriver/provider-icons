@@ -34,6 +34,12 @@ kept; the kit's single ink colour becomes currentColor so the mark follows the
 host theme, as with every monochrome asset here. Renderers apply a brand's
 black or white only when an app asks for that ink. Ideogram: ideogram.ai/branding.
 
+history/ holds logos retired after a rebrand, published separately as the
+optional @agenticdriver/provider-icons-history package. Each archived file
+keeps its original bytes; history/history.json records its retirement date,
+reason, original source and SHA-256 hash, so the licence and attribution of the
+source it came from still apply.
+
 Names and logos are trademarks of their respective owners. The library does
 not imply endorsement or transfer trademark rights. Product alternatives and
 aliases select artwork only; they do not select a runtime, account or billing.

@@ -23,6 +23,10 @@
     Friendli, GitKraken, Glif, Grok, Manus, NovelAI, PrunaAI, SayGM,
     SearchApi and Windsurf.
   - White only: Venice and Zapier.
+- Add an optional logo history: `@agenticdriver/provider-icons-history`
+  archives logos retired after a rebrand, with the retirement date, reason,
+  original source and hashes in `history.json`. Ideogram's previous symbol and
+  wordmark are its first entries. The main package is unchanged by it.
 
 ## 1.2.1 — 2026-12-09
 

@@ -15,9 +15,14 @@
   brand and Lobot) keep them.
   Without `ink`, output is unchanged. The inks are exposed as `monochromeColours`
   in the manifest, catalogue entries, `providerIconTheme` and React components.
-- Brands may publish both inks, only one or neither. Taken from each owner's
-  one-ink logo files: Anthropic, Inference and Parallel (black and white);
-  ComfyUI, Deyin, Firecrawl, GitKraken, NovelAI and SayGM (black); Zapier (white).
+- Brands may publish both inks, only one or neither. 26 brands besides
+  Ideogram get theirs from the owner's own one-ink logo files:
+  - Black and white: Anthropic, Cursor, Inference, Lambda, OpenCode,
+    OpenCode Go, Parallel and Tavily.
+  - Black only: Antigravity, Black Forest Labs, Cohere, ComfyUI, Deyin, Firecrawl,
+    Friendli, GitKraken, Glif, Grok, Manus, NovelAI, PrunaAI, SayGM,
+    SearchApi and Windsurf.
+  - White only: Venice and Zapier.
 
 ## 1.2.1 — 2026-12-09
 

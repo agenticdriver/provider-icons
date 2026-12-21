@@ -272,7 +272,7 @@ def outputs():
     # Brand-owner kits may replace artwork files (then link the kit) or only supply
     # the brand's own monochrome inks; neither changes catalogue identity.
     for id, brand in json.loads((ROOT / 'sources/official.json').read_text())['brands'].items():
-        if id not in upstream and id not in discovery: raise ValueError(f'Unknown brand kit id: {id}')
+        if not (ROOT / 'assets' / f'{id}.svg').exists(): raise ValueError(f'Unknown brand kit id: {id}')
         for entry in brand.get('files', {}).values(): verified_content(entry)
         if brand.get('files'):
             discovery[id] = {**discovery.get(id, {'searchTerms': []}), 'upstreamUrl': brand['page']}

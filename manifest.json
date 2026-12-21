@@ -735,6 +735,9 @@
       "colourTheme": [
         "#FFFFFF"
       ],
+      "monochromeColours": {
+        "black": "#202124"
+      },
       "color": "antigravity-color.svg",
       "artworks": {
         "text": {
@@ -1336,6 +1339,9 @@
       "colourTheme": [
         "#FFFFFF"
       ],
+      "monochromeColours": {
+        "black": "#07130E"
+      },
       "artworks": {
         "text": {
           "monochrome": "bfl-text.svg"
@@ -2150,6 +2156,9 @@
       "colourTheme": [
         "#39594D"
       ],
+      "monochromeColours": {
+        "black": "#17171C"
+      },
       "color": "cohere-color.svg",
       "artworks": {
         "text": {
@@ -2490,6 +2499,10 @@
       "colourTheme": [
         "#000000"
       ],
+      "monochromeColours": {
+        "black": "#26251E",
+        "white": "#EDECEC"
+      },
       "artworks": {
         "text": {
           "monochrome": "cursor-text.svg"
@@ -3528,6 +3541,9 @@
       "colourTheme": [
         "#101723"
       ],
+      "monochromeColours": {
+        "black": "#03121E"
+      },
       "artworks": {
         "text": {
           "monochrome": "friendli-text.svg"
@@ -3789,6 +3805,9 @@
       "colourTheme": [
         "#000000"
       ],
+      "monochromeColours": {
+        "black": "#111111"
+      },
       "artworks": {
         "text": {
           "monochrome": "glif-text.svg"
@@ -4040,6 +4059,9 @@
       "colourTheme": [
         "#000000"
       ],
+      "monochromeColours": {
+        "black": "#0A0A0A"
+      },
       "artworks": {
         "text": {
           "monochrome": "grok-text.svg"
@@ -5138,6 +5160,10 @@
       "colourTheme": [
         "#000000"
       ],
+      "monochromeColours": {
+        "black": "#0B0B0B",
+        "white": "#E7E6D9"
+      },
       "artworks": {
         "text": {
           "monochrome": "lambda-text.svg"
@@ -5803,6 +5829,9 @@
       "colourTheme": [
         "#FFFFFF"
       ],
+      "monochromeColours": {
+        "black": "#34322D"
+      },
       "artworks": {
         "text": {
           "monochrome": "manus-text.svg"
@@ -6861,7 +6890,11 @@
         "opencode"
       ],
       "searchTerms": [],
-      "colourTheme": []
+      "colourTheme": [],
+      "monochromeColours": {
+        "black": "#1F1F1F",
+        "white": "#EEEEEE"
+      }
     },
     "opencode": {
       "name": "opencode",
@@ -6880,6 +6913,10 @@
       "colourTheme": [
         "#000000"
       ],
+      "monochromeColours": {
+        "black": "#1F1F1F",
+        "white": "#EEEEEE"
+      },
       "artworks": {
         "text": {
           "monochrome": "opencode-text.svg"
@@ -7473,6 +7510,9 @@
       "colourTheme": [
         "#AC51FF"
       ],
+      "monochromeColours": {
+        "black": "#120B1B"
+      },
       "color": "prunaai-color.svg",
       "artworks": {
         "text": {
@@ -8044,6 +8084,9 @@
       "colourTheme": [
         "#4F46E5"
       ],
+      "monochromeColours": {
+        "black": "#1D1D1D"
+      },
       "artworks": {
         "text": {
           "monochrome": "searchapi-text.svg"
@@ -8716,6 +8759,10 @@
       "colourTheme": [
         "#FFFFFF"
       ],
+      "monochromeColours": {
+        "black": "#1F1E1E",
+        "white": "#FFFCF6"
+      },
       "color": "tavily-color.svg",
       "artworks": {
         "text": {
@@ -9190,6 +9237,9 @@
       "colourTheme": [
         "#E05A2D"
       ],
+      "monochromeColours": {
+        "white": "#F7F5ED"
+      },
       "color": "venice-color.svg",
       "artworks": {
         "text": {
@@ -9523,6 +9573,9 @@
       "colourTheme": [
         "#FFFFFF"
       ],
+      "monochromeColours": {
+        "black": "#0B100F"
+      },
       "artworks": {
         "text": {
           "monochrome": "windsurf-text.svg"

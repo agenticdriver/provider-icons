@@ -35,7 +35,7 @@ def provenance_for(name, provenance):
     raise ValueError(f'{name} has no provenance owner')
 
 
-def archive(id, reason, date, ref=None):
+def archive(id, reason, date, ref=None, only=None):
     if not re.fullmatch(r'\d{4}-\d{2}-\d{2}', date):
         raise ValueError('Date must be YYYY-MM-DD')
     manifest = json.loads(read('manifest.json', ref))
@@ -43,6 +43,13 @@ def archive(id, reason, date, ref=None):
     entry = manifest['icons'][id]
     artworks = {'icon': {style: entry[style] for style in ('monochrome', 'color') if style in entry},
                 **entry.get('artworks', {})}
+    if only is not None:
+        # Archive only the files being retired; the rest still ship unchanged.
+        unknown = set(only) - {name for styles in artworks.values() for name in styles.values()}
+        if unknown:
+            raise ValueError(f'Not artwork of {id}: {sorted(unknown)}')
+        artworks = {artwork: kept for artwork, styles in artworks.items()
+                    if (kept := {style: name for style, name in styles.items() if name in only})}
     index = json.loads(INDEX.read_text()) if INDEX.exists() else {'version': 1, 'icons': {}}
     if any(item['retired'] == date for item in index['icons'].get(id, [])):
         raise ValueError(f'{id} already has artwork archived on {date}')
@@ -75,5 +82,7 @@ if __name__ == '__main__':
     parser.add_argument('--reason', required=True)
     parser.add_argument('--date', default=datetime.date.today().isoformat())
     parser.add_argument('--ref', help='Archive the artwork as it was at this Git commit')
+    parser.add_argument('--file', action='append', dest='files',
+                        help='Archive only this asset file (repeatable); default: all of the icon\'s files')
     args = parser.parse_args()
-    archive(args.id, args.reason, args.date, args.ref)
+    archive(args.id, args.reason, args.date, args.ref, args.files)

@@ -12,7 +12,7 @@ from sync_lobehub import plan
 from sync_lobehub_prs import sync, verified_files, adjust_geometry
 from discovery import discovery_metadata, documentation_metadata
 from sync_inspiration import sync as sync_inspiration, generate as inspiration_assets
-from sync_official import sync as sync_official, generate as official_assets
+from sync_official import sync as sync_official, generate as official_assets, convert as convert_kit
 import build_history
 
 
@@ -95,6 +95,58 @@ class CatalogueTests(unittest.TestCase):
         files['ideogram.svg']['content'] += '\n'
         with self.assertRaisesRegex(ValueError, 'digest mismatch'):
             official_assets(snapshot)
+
+    def test_kit_conversion_changes_only_paint_and_refuses_what_it_cannot_keep(self):
+        svg = lambda body, root='': f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"{root}>{body}</svg>'
+        holes = svg('<path fill="#0f1012" fill-rule="evenodd" d="M0 0H10V10H0Z M3 3H6V6H3Z"/>')
+        self.assertEqual(convert_kit(holes, 'X').decode(),
+            '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10" fill="currentColor"><title>X</title>'
+            '<path fill-rule="evenodd" d="M0 0H10V10H0Z M3 3H6V6H3Z" /></svg>\n')
+        # A root fill="none" leaves unpainted shapes unpainted rather than inking them.
+        unpainted = convert_kit(svg('<rect width="10" height="10"/><path d="M1 1H2V2Z" fill="#111111"/>', ' fill="none"'), 'X')
+        self.assertIn(b'<rect width="10" height="10" fill="none" />', unpainted)
+        colour = convert_kit(svg('<rect width="10" height="10" fill="#28E99F"/><path d="M1 1H2V2Z" fill="#2a2a2a"/>'), 'X', 'color')
+        self.assertIn(b'fill="#28E99F"', colour)
+        self.assertIn(b'fill="#2A2A2A"', colour)
+        self.assertNotIn(b'currentColor', colour)
+        for body in ['<path d="M0 0H1" stroke="#111111" fill="none"/>',
+                     '<defs><linearGradient id="g"><stop stop-color="#111111"/></linearGradient></defs><path d="M0 0H1V1Z" fill="url(#g)"/>',
+                     '<text>X</text>', '<path d="M0 0H1V1Z" fill="#111111"/><path d="M2 2H3V3Z" fill="#222222"/>',
+                     '<path d="M0 0H1V1Z" fill="#111111" filter="url(#f)"/>']:
+            with self.assertRaises(ValueError, msg=body):
+                convert_kit(svg(body), 'X')
+
+    def test_kit_takeover_requires_the_retired_artwork_in_history(self):
+        sync_official(check=True)
+        history = json.loads((ROOT / 'history/history.json').read_text())
+        archived = {name for records in history['icons'].values() for record in records for name in record['sources']}
+        self.assertTrue(official_assets(json.loads((ROOT / 'sources/official.json').read_text())).keys() <= archived)
+        import sync_official as module
+        original = module.ROOT
+        import shutil, tempfile
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            for part in ('sources', 'history'):
+                shutil.copytree(original / part, root / part)
+            (root / 'assets').mkdir()
+            for claimed in official_assets(json.loads((original / 'sources/official.json').read_text())):
+                shutil.copy(original / 'assets' / claimed, root / 'assets' / claimed)
+            shutil.copy(original / 'provenance.json', root / 'provenance.json')
+            provenance = json.loads((root / 'provenance.json').read_text())
+            name = 'cline.svg'
+            digest = provenance['official']['files'].pop(name)
+            provenance['lobehub']['files'][name] = digest
+            (root / 'provenance.json').write_text(json.dumps(provenance))
+            index = json.loads((root / 'history/history.json').read_text())
+            for record in index['icons']['cline']:
+                record['sources'].pop(name)
+            (root / 'history/history.json').write_text(json.dumps(index))
+            module.ROOT, module.SOURCE = root, root / 'sources/official.json'
+            try:
+                with self.assertRaisesRegex(ValueError, 'Archive the retired cline.svg first'):
+                    module.sync()
+            finally:
+                module.ROOT, module.SOURCE = original, original / 'sources/official.json'
 
     def test_logo_history_is_an_opt_in_package_that_detects_tampering(self):
         main = json.loads((ROOT / 'package.json').read_text())

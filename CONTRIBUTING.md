@@ -43,8 +43,8 @@ unexpected variants and changed local imports require review.
 
 When a brand owner publishes its own asset kit, record it in
 `sources/official.json`: the kit page, retrieval date, archive hash, the original
-SVG contents and the guidelines. Then release those file names from their
-previous provenance owner and replay:
+SVG contents and the guidelines. Mark a full-colour file with `"style": "color"`.
+If the files replace a retired logo, archive it first (see below), then replay:
 
 ```sh
 npm run sync:official
@@ -53,9 +53,14 @@ npm run build:font
 npm test
 ```
 
-The replay never downloads. It keeps the kit's paths and viewBox, paints them
-with `currentColor`, and stops on markup beyond one fill rule and plain paths.
-Later LobeHub syncs leave those files alone because they no longer own them.
+The replay never downloads. It keeps the kit's geometry and viewBox exactly and
+changes only paint: a monochrome file's one ink becomes `currentColor`, a colour
+file keeps its resolved fills, and unpainted shapes stay unpainted. Strokes,
+gradients, masks, filters, text and images stop the import rather than being
+approximated. A file the kit supplies leaves its previous owner (LobeHub, a
+reviewed pull request, the inspiration snapshot or the original collection),
+which keeps the icon's name and export; the replay refuses unless the retired
+file is archived in `history/`. Later syncs of those sources leave it alone.
 
 A brand's own black and/or white goes under that brand's `inks` in the same
 file, with or without replacement artwork. Record one-ink logo files from the

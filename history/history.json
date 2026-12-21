@@ -1,6 +1,94 @@
 {
   "version": 1,
   "icons": {
+    "cline": [
+      {
+        "retired": "2026-12-21",
+        "name": "Cline",
+        "reason": "Rebrand: Cline redrew its robot-head icon and its wordmark (cline.bot/brand).",
+        "files": {
+          "icon": {
+            "monochrome": "cline/2026-12-21/cline.svg"
+          },
+          "text": {
+            "monochrome": "cline/2026-12-21/cline-text.svg"
+          }
+        },
+        "sources": {
+          "cline.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/cline.svg",
+            "sha256": "9003d2cdce82b016147b732abb4def60af55c348ba2cea2ba0b69a3c7d159b19"
+          },
+          "cline-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/cline-text.svg",
+            "sha256": "dff1acec40bdaeb877a2eb65847c2c462e0e3fe9fcfbfa3de6f31194a30dade4"
+          }
+        }
+      }
+    ],
+    "clinepass": [
+      {
+        "retired": "2026-12-21",
+        "name": "ClinePass",
+        "reason": "Rebrand: Cline redrew its robot-head icon, which ClinePass uses (cline.bot/brand).",
+        "files": {
+          "icon": {
+            "monochrome": "clinepass/2026-12-21/clinepass.svg"
+          }
+        },
+        "sources": {
+          "clinepass.svg": {
+            "provenance": "inspiration",
+            "sourceSnapshot": "sources/inspiration.json",
+            "sha256": "42426ffbc0d4c8a2fc6b41d3cf5dfe3a02dfc0661a3414732d4bf015109b84b3"
+          }
+        }
+      }
+    ],
+    "coderabbit": [
+      {
+        "retired": "2026-12-21",
+        "name": "CodeRabbit",
+        "reason": "Rebrand: CodeRabbit replaced this rabbit head with its rabbit-in-a-circle mark (coderabbit.ai/press-kit).",
+        "files": {
+          "icon": {
+            "monochrome": "coderabbit/2026-12-21/coderabbit.svg"
+          }
+        },
+        "sources": {
+          "coderabbit.svg": {
+            "provenance": "inspiration",
+            "sourceSnapshot": "sources/inspiration.json",
+            "sha256": "6b49b8ef0602f15f79c3d4ccdbb41e230d8a24d6b8f89aee712591608d4074c6"
+          }
+        }
+      }
+    ],
+    "deepgram": [
+      {
+        "retired": "2026-12-21",
+        "name": "Deepgram",
+        "reason": "Rebrand: Deepgram replaced this bar-chart glyph with its D symbol (deepgram.com/company/newsroom brand kit).",
+        "files": {
+          "icon": {
+            "monochrome": "deepgram/2026-12-21/deepgram.svg"
+          }
+        },
+        "sources": {
+          "deepgram.svg": {
+            "provenance": "inspiration",
+            "sourceSnapshot": "sources/inspiration.json",
+            "sha256": "f702792086682acec91d0705f5f50ab335e949d2be320c04a1262ad9bded7435"
+          }
+        }
+      }
+    ],
     "ideogram": [
       {
         "retired": "2026-12-21",
@@ -31,6 +119,44 @@
           }
         },
         "archivedFrom": "f38a77e87bd49d835bc121eb044a3960cbcf0e20"
+      }
+    ],
+    "litellm": [
+      {
+        "retired": "2026-12-21",
+        "name": "LiteLLM",
+        "reason": "Rebrand: LiteLLM replaced this outline train with its bullet-train monogram (litellm.ai/brand-assets).",
+        "files": {
+          "icon": {
+            "monochrome": "litellm/2026-12-21/litellm.svg"
+          }
+        },
+        "sources": {
+          "litellm.svg": {
+            "provenance": "inspiration",
+            "sourceSnapshot": "sources/inspiration.json",
+            "sha256": "3915e0efec90bb2b5851e4aaa15bde3dd37ca8f92848cbdf631666a6291401e5"
+          }
+        }
+      }
+    ],
+    "neuralwatt": [
+      {
+        "retired": "2026-12-21",
+        "name": "Neuralwatt",
+        "reason": "Rebrand: Neuralwatt replaced this lightning bolt with its dot-grid logomark (neuralwatt.com/brand).",
+        "files": {
+          "icon": {
+            "monochrome": "neuralwatt/2026-12-21/neuralwatt.svg"
+          }
+        },
+        "sources": {
+          "neuralwatt.svg": {
+            "provenance": "inspiration",
+            "sourceSnapshot": "sources/inspiration.json",
+            "sha256": "5d6272351aec34f8e62673100219610f679b251ecd82f25bc756a593f3b2509b"
+          }
+        }
       }
     ]
   }

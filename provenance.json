@@ -413,8 +413,6 @@
       "civitai-text.svg": "1032a30ceb3c3ec26e5f0b90623d13a3d4abfe41e1468e5c913f8e9c55bc9f40",
       "claude-text.svg": "f882c1f1c9e735e1ebcb3bef76a622da4cb0e25738649d8b0deccbeaad069afa",
       "claudecode-text.svg": "a494e596c9f3cae0d3863ebc8faeb4c011c6e5ce192ca446e1cff989f0e98089",
-      "cline-text.svg": "dff1acec40bdaeb877a2eb65847c2c462e0e3fe9fcfbfa3de6f31194a30dade4",
-      "cline.svg": "9003d2cdce82b016147b732abb4def60af55c348ba2cea2ba0b69a3c7d159b19",
       "clipdrop-text.svg": "d5e592fcb4a6ae7f7cb5f38b4d6956e873509ed41cb7e9e0b7981ca81ad86be3",
       "clipdrop.svg": "876447210dd0f94c6ec723973867d534a5404b4fbf47597ea458d38049853618",
       "cloudflare-text.svg": "ee927e7bdcb819fb14af41e4a64e192d40b76b470bc34809132fa5d6e97867e6",
@@ -1150,13 +1148,10 @@
       "bifrost.svg": "519cdeb408cf33126cccf7f213519160b39b6f0eab6b9ea66b45d79c5817e860",
       "chatbox.svg": "59770b0af79fb3197708d5bbdf14794b9ea0adc1f8e69a275cfc26960f06d01f",
       "clawrouter.svg": "68427b54a4cdf37dda2ec86bed40441b3df604d47a4bd8c754365611e6ce3e5a",
-      "clinepass.svg": "42426ffbc0d4c8a2fc6b41d3cf5dfe3a02dfc0661a3414732d4bf015109b84b3",
       "cliproxyapi.svg": "d422c32fc9e6de0814f0fcb1b61493d26a415c20db81405eb01c1d304a7c737a",
-      "coderabbit.svg": "6b49b8ef0602f15f79c3d4ccdbb41e230d8a24d6b8f89aee712591608d4074c6",
       "cosmic.svg": "b21c634e291bec8ec51a32153228cacbf102611f2e28e1901ea684684da8f03c",
       "crofai.svg": "29e6e46e5320c6eddc29f1d33ba8a5987fc374e2391ff4af8b393cdf8a037766",
       "crossmodel.svg": "055b8c71da84d30a5e7d0396540394153f876d3d20e77b16edd00c0f1c16f6ef",
-      "deepgram.svg": "f702792086682acec91d0705f5f50ab335e949d2be320c04a1262ad9bded7435",
       "devpass.svg": "9443c7bc90ece1d10827fac2d44573c717bd0d708c7c0558fb841945fcd86b32",
       "futureagi-color.svg": "2646285d92a8b990ada45a4d08be44d0e5e255d2e7e8353cba6664cdef2c09b8",
       "futureagi.svg": "85bac70954663d26e19318f647c25f57fe266ba1ccb4a9db2f8ef7f86bc72289",
@@ -1167,13 +1162,11 @@
       "ibmbob.svg": "7fb7a84136563528dcddf4d3bf49ebe48aac838c18a1c4835456ce5ac8c2296e",
       "langdock.svg": "6c9a4fbced4ddaefcb796aed78054a15ed796f90bf45d7ab7aecdf7d25442be9",
       "linkup.svg": "c80bc52b130116836dd6f9736ec998faa173de4cb8dca1fbafd1ab1a7b6e429a",
-      "litellm.svg": "3915e0efec90bb2b5851e4aaa15bde3dd37ca8f92848cbdf631666a6291401e5",
       "lithosai.svg": "f6ae345a081701d2bca18e13a4d0402e6fd84798c7b2b060ff8ded5d6c725386",
       "llmman.svg": "2415f70b3f40246b4892b7d5eb3fbce02a4e97e4948d6495b146c261b90912f6",
       "llmproxy.svg": "de2b2cd4a0910e25a9de53b41ddc654a3a7d5041e4649229ae35c0c354648155",
       "munito.svg": "258882d30f3c5fc302643b571c99b45779d6b81cf4e843368449c3b5d3f6ca2a",
       "museai.svg": "8756b9623c95ed57320e0c672ca8657bf6263715990b225fbdde10ac80c77141",
-      "neuralwatt.svg": "5d6272351aec34f8e62673100219610f679b251ecd82f25bc756a593f3b2509b",
       "opendesign.svg": "d9e7e441efb23d299f41e283d29152ad7cd39813782cd7ae86d9784ba02183b5",
       "parallel.svg": "87310d0855429b251a4948a6a6f14b8e474c4049950e51fd7f9ccb993bf6f152",
       "qwencloud.svg": "65eadaf520df8ab4f0762fbc90ba4312990d24df4b2e790b0ae5fe7358c4fb0a",
@@ -1196,8 +1189,15 @@
   "official": {
     "sourceSnapshot": "sources/official.json",
     "files": {
+      "cline-text.svg": "1fdf1ecf3814929e2c7b40ebac97bb987d8ac0ed1b46a40e3e500c2a365fd898",
+      "cline.svg": "c5e9bdf11bef31fe742d99cce42e0d42643a9c0b5047ca3466f96043ee9f4ae6",
+      "clinepass.svg": "2e8d052823d29dc0583cbc3f4dcfe5bdc22166248b2c628e314cb612e22914c6",
+      "coderabbit.svg": "527a5d6f0f70971986ea47f94cdf86859abfe93d0897e352c24acebaecd8606f",
+      "deepgram.svg": "45a3a7bf6b542ded127872cef39f3c255ace2b83a3d9aad415e63c9d077bed24",
       "ideogram-text.svg": "c13e9cd7ebcd4ef9086dae80df9092095e98408213587eeefaac44c77f9873b2",
-      "ideogram.svg": "e45b904517d37faa4ab2070d936479c4a05d59fa534953fa309eeef568fc55f7"
+      "ideogram.svg": "e45b904517d37faa4ab2070d936479c4a05d59fa534953fa309eeef568fc55f7",
+      "litellm.svg": "95fb68df1e8cafd410f761f098425251e6ae325c7fd8ad4602259212f3d01d2d",
+      "neuralwatt.svg": "87a0d0c8a2e9e7fe09e17f7773eb42b553354231738fd25bf89a26c86bae4040"
     }
   }
 }

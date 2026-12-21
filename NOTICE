@@ -32,7 +32,8 @@ published single-colour black and/or white, each taken from the brand owner's
 own one-ink logo file, with its URL, archive path and hashes. Path geometry and viewBox are
 kept; the kit's single ink colour becomes currentColor so the mark follows the
 host theme, as with every monochrome asset here. Renderers apply a brand's
-black or white only when an app asks for that ink. Ideogram: ideogram.ai/branding.
+black or white only when an app asks for that ink. Each brand's kit page is
+listed in sources/official.json.
 
 history/ holds logos retired after a rebrand, published separately as the
 optional @agenticdriver/provider-icons-history package. Each archived file

@@ -10,7 +10,7 @@ import re
 import subprocess
 import xml.etree.ElementTree as ET
 
-from build import ROOT, inline
+from build import ROOT, inline, official_claims
 from sync_lobehub import blob_hash, download
 
 SOURCE = ROOT / 'sources/lobehub-prs.json'
@@ -189,7 +189,8 @@ def sync(add=(), omissions=(), check=False):
         pr = next(entry for entry in snapshot['pullRequests'] if entry['number'] == int(number))
         pr.setdefault('omitted', {})[path] = reason
     snapshot['pullRequests'].sort(key=lambda pr: pr['number'])
-    assets = generate(snapshot)
+    # The PR still names the icon; a brand kit may now supply its artwork.
+    assets = {name: data for name, data in generate(snapshot).items() if name not in official_claims()}
     provenance_path = ROOT / 'provenance.json'
     provenance = json.loads(provenance_path.read_text())
     managed = provenance.get('lobehubPullRequests', {}).get('files', {})

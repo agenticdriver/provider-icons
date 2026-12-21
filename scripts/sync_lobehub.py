@@ -10,7 +10,7 @@ import re
 import tarfile
 import urllib.request
 
-from build import ROOT, inline
+from build import ROOT, inline, official_claims
 
 REPOSITORY = 'https://github.com/lobehub/lobe-icons'
 SOURCE = ROOT / 'sources/lobehub.json'
@@ -110,7 +110,11 @@ def sync(ref, latest=False):
     provenance = json.loads(provenance_path.read_text())
     managed = provenance.get('lobehub', {}).get('files', {})
     additions, updates, hashes = 0, 0, dict(managed)
+    claimed = official_claims()
     for name, content in data.items():
+        if name in claimed:
+            hashes.pop(name, None)
+            continue  # The brand owner's kit supplies this file.
         target = ROOT / 'assets' / name
         if name in managed:
             if hashlib.sha256(target.read_bytes()).hexdigest() != managed[name]:

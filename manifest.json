@@ -1899,11 +1899,14 @@
       "searchTerms": [
         "Cline"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/cline",
+      "upstreamUrl": "https://cline.bot/brand",
       "primaryColour": "#323B43",
       "colourTheme": [
         "#323B43"
       ],
+      "monochromeColours": {
+        "black": "#1C1C24"
+      },
       "artworks": {
         "text": {
           "monochrome": "cline-text.svg"
@@ -1919,8 +1922,11 @@
       "searchTerms": [
         "ClinePass"
       ],
-      "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-clinepass.svg",
-      "colourTheme": []
+      "upstreamUrl": "https://cline.bot/brand",
+      "colourTheme": [],
+      "monochromeColours": {
+        "black": "#1C1C24"
+      }
     },
     "clipdrop": {
       "name": "Clipdrop",
@@ -2066,8 +2072,11 @@
       "searchTerms": [
         "CodeRabbit"
       ],
-      "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-coderabbit.svg",
-      "colourTheme": []
+      "upstreamUrl": "https://www.coderabbit.ai/press-kit",
+      "colourTheme": [],
+      "monochromeColours": {
+        "black": "#121014"
+      }
     },
     "codex": {
       "name": "Codex",
@@ -2683,8 +2692,12 @@
       "searchTerms": [
         "Deepgram"
       ],
-      "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-deepgram.svg",
-      "colourTheme": []
+      "upstreamUrl": "https://deepgram.com/company/newsroom",
+      "colourTheme": [],
+      "monochromeColours": {
+        "black": "#1D1D1D",
+        "white": "#FCFAF8"
+      }
     },
     "deepinfra": {
       "name": "DeepInfra",
@@ -5412,7 +5425,7 @@
       "searchTerms": [
         "LiteLLM"
       ],
-      "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-litellm.svg",
+      "upstreamUrl": "https://www.litellm.ai/brand-assets",
       "colourTheme": []
     },
     "lithosai": {
@@ -6493,8 +6506,12 @@
       "searchTerms": [
         "Neuralwatt"
       ],
-      "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-neuralwatt.svg",
-      "colourTheme": []
+      "upstreamUrl": "https://neuralwatt.com/brand",
+      "colourTheme": [],
+      "monochromeColours": {
+        "black": "#081A17",
+        "white": "#FDFCF7"
+      }
     },
     "newapi": {
       "name": "New API",

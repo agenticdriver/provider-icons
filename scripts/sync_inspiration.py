@@ -5,7 +5,7 @@ import hashlib
 import json
 import xml.etree.ElementTree as ET
 
-from build import ROOT, inline, verified_content
+from build import ROOT, inline, official_claims, verified_content
 
 SOURCE = ROOT / 'sources/inspiration.json'
 NS = '{http://www.w3.org/2000/svg}'
@@ -73,7 +73,8 @@ def generate(snapshot):
 
 def sync(check=False):
     snapshot = json.loads(SOURCE.read_text())
-    assets = generate(snapshot)
+    # The snapshot still names the icon; a brand kit may now supply its artwork.
+    assets = {name: data for name, data in generate(snapshot).items() if name not in official_claims()}
     provenance_path = ROOT / 'provenance.json'
     provenance = json.loads(provenance_path.read_text())
     managed = provenance.get('inspiration', {}).get('files', {})

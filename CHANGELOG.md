@@ -23,6 +23,12 @@
     Friendli, GitKraken, Glif, Grok, Manus, NovelAI, PrunaAI, SayGM,
     SearchApi and Windsurf.
   - White only: Venice and Zapier.
+- Six more marks now use their owners' rebranded artwork, from each brand's
+  own kit: Cline (symbol and wordmark), ClinePass (Cline's symbol), CodeRabbit,
+  Deepgram, LiteLLM and Neuralwatt. File names, exports and font codepoints are
+  unchanged. Their source links now point to the kits, and those that publish a
+  dark or light ink use it: Cline, ClinePass, CodeRabbit, Deepgram and
+  Neuralwatt.
 - Add an optional logo history: `@agenticdriver/provider-icons-history`
   archives logos retired after a rebrand, with the retirement date, reason,
   original source and hashes in `history.json`. Ideogram's previous symbol and

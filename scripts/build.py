@@ -82,6 +82,11 @@ def verified_content(entry):
         raise ValueError('Source digest mismatch')
     return entry['content']
 
+def official_claims():
+    """Asset files a brand owner's kit supplies. Every other source steps aside for them."""
+    brands = json.loads((ROOT / 'sources/official.json').read_text())['brands']
+    return {file for brand in brands.values() for file in brand.get('files', {})}
+
 def kit_fill(source):
     """The single ink a brand kit SVG declares: (CSS class, #RRGGBB)."""
     style = ''.join(re.findall(r'<style[^>]*>(.*?)</style>', source, re.S))
@@ -107,24 +112,38 @@ def paint_hex(value):
     digits = match.group(1)
     return '#' + (''.join(c * 2 for c in digits) if len(digits) == 3 else digits).upper()
 
+def _declarations(text):
+    return dict((k.strip(), v.strip()) for k, v in (d.split(':', 1) for d in text.split(';') if ':' in d))
+
+def logo_tree(source):
+    """Parse a logo file and resolve each node's own fill/stroke from attributes, classes and style."""
+    source = re.sub(r'<!--.*?-->', '', re.sub(r'<\?xml [^?]*\?>', '', source), flags=re.S)
+    if '<!' in source: raise ValueError('SVG declarations are not supported')
+    root = ET.fromstring(source)
+    rules = {}
+    for style in (n for n in root.iter() if local_tag(n) == 'style'):
+        for selectors, body in re.findall(r'([^{}]+)\{([^}]*)\}', style.text or ''):
+            for selector in selectors.split(','):
+                if not re.fullmatch(r'\s*\.[\w-]+\s*', selector): raise ValueError(f'Unsupported selector: {selector}')
+                rules.setdefault(selector.strip()[1:], {}).update(_declarations(body))
+
+    def own(node):
+        declared = {k: node.get(k) for k in ('fill', 'stroke', 'clip-path', 'opacity', 'fill-opacity') if node.get(k)}
+        for name in node.get('class', '').split(): declared.update(rules.get(name, {}))
+        declared.update(_declarations(node.get('style', '')))
+        return declared
+    return root, own
+
+def local_tag(node):
+    return node.tag.rsplit('}', 1)[-1]
+
 def single_ink(source):
     """The one colour a one-ink logo file paints, resolving classes, inheritance and gradients.
 
     Unpainted shapes count as SVG's default black. Clip paths and masks are geometry,
     not paint. Anything unexpected stops rather than guessing.
     """
-    source = re.sub(r'<!--.*?-->', '', re.sub(r'<\?xml [^?]*\?>', '', source), flags=re.S)
-    if '<!' in source: raise ValueError('SVG declarations are not supported')
-    root = ET.fromstring(source)
-    local = lambda node: node.tag.rsplit('}', 1)[-1]
-    declarations = lambda text: dict((k.strip(), v.strip()) for k, v in
-                                     (d.split(':', 1) for d in text.split(';') if ':' in d))
-    rules = {}
-    for style in (n for n in root.iter() if local(n) == 'style'):
-        for selectors, body in re.findall(r'([^{}]+)\{([^}]*)\}', style.text or ''):
-            for selector in selectors.split(','):
-                if not re.fullmatch(r'\s*\.[\w-]+\s*', selector): raise ValueError(f'Unsupported selector: {selector}')
-                rules.setdefault(selector.strip()[1:], {}).update(declarations(body))
+    root, own = logo_tree(source)
     ids = {n.get('id'): n for n in root.iter() if n.get('id')}
     paints = set()
 
@@ -133,21 +152,18 @@ def single_ink(source):
         if value.lower() in ('none', 'transparent'): return
         if match := re.fullmatch(r'url\(#([\w.-]+)\)', value):
             gradient = ids.get(match.group(1))
-            if gradient is None or local(gradient) not in ('linearGradient', 'radialGradient'):
+            if gradient is None or local_tag(gradient) not in ('linearGradient', 'radialGradient'):
                 raise ValueError(f'Unsupported paint reference: {value}')
-            for stop in (n for n in gradient.iter() if local(n) == 'stop'):
-                add(declarations(stop.get('style', '')).get('stop-color', stop.get('stop-color', 'black')))
+            for stop in (n for n in gradient.iter() if local_tag(n) == 'stop'):
+                add(_declarations(stop.get('style', '')).get('stop-color', stop.get('stop-color', 'black')))
             return
         paints.add(paint_hex(value))
 
     def visit(node, inherited):
-        tag = local(node)
+        tag = local_tag(node)
         if tag in INK_SKIPPED: return
         if tag not in INK_SHAPES | {'svg', 'g'}: raise ValueError(f'Unsupported logo element: {tag}')
-        own = {k: node.get(k) for k in ('fill', 'stroke') if node.get(k)}
-        for name in node.get('class', '').split(): own.update(rules.get(name, {}))
-        own.update(declarations(node.get('style', '')))
-        current = {**inherited, **{k: v for k, v in own.items() if k in ('fill', 'stroke')}}
+        current = {**inherited, **{k: v for k, v in own(node).items() if k in ('fill', 'stroke')}}
         if tag in INK_SHAPES:
             add(current.get('fill', 'black'))
             add(current.get('stroke', 'none'))

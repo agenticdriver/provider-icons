@@ -43,7 +43,8 @@ text colour or pass a normal `style={{color: ...}}` to override monochrome ink.
 Some brands publish their own black and white for single-colour use, such as
 Ideogram's off-black `#232425` and off-white `#FFF9F4`. Pass `ink="black"` on
 light backgrounds or `ink="white"` on dark ones to use them. Marks without a
-published pair use `#000000` and `#FFFFFF`. Ink applies to monochrome artwork,
+published pair use `#000000` and `#FFFFFF`. Ink replaces `currentColor`, so the
+few monochrome sources drawn with fixed fills keep them. Ink applies to monochrome artwork,
 including the monochrome fallback of `mode="color"`, and colours only the logo
 and wordmark of Combine and Avatar. Without `ink`, output is unchanged and
 follows `currentColor`. A static file or font glyph cannot know its background,

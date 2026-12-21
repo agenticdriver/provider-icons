@@ -93,6 +93,7 @@ test('brand ink colours monochrome marks only when asked', () => {
   assert.deepEqual(components.Ideogram.monochromeColours, {black: '#232425', white: '#FFF9F4'});
   assert.ok(Object.isFrozen(components.Ideogram.monochromeColours));
   assert.equal(components.Claude.monochromeColours, undefined);
+  assert.equal(createProviderIcon('ideogram', {document, ink: 'white'}).getAttribute('color'), '#FFF9F4');
 });
 
 test('DOM helpers mount complete, accessible SVGs with no user stylesheet or ID management', () => {

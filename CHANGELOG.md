@@ -66,6 +66,8 @@
 - Add wordmarks and colour icons for Deepgram (fuchsia) and LiteLLM, and Greptile's
   green tile as its `brand` artwork (`Greptile.BrandColor`). OpenRouter's lime
   colour icon now comes from its own file.
+- Add LangChain's chain tile, the logo of its open-source library, as its `brand`
+  artwork (`LangChain.Brand`, `LangChain.BrandColor`). The main logo is unchanged.
 - Add an optional logo history: `@agenticdriver/provider-icons-history`
   archives logos retired after a rebrand, with the retirement date, reason,
   original source and hashes in `history.json`. Ideogram's previous symbol and

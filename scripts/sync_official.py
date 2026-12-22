@@ -25,6 +25,7 @@ SHAPES = {'path', 'rect', 'circle', 'ellipse', 'polygon'}
 DROPPED = {'title', 'desc', 'style', 'metadata'}
 # Attributes that carry paint or labels, read through logo_tree or discarded.
 PAINT = {'fill', 'stroke', 'class', 'style', 'id', 'data-name', 'role', 'aria-labelledby', 'aria-hidden'}
+LINE = {'stroke-width', 'stroke-linecap', 'stroke-linejoin'}  # Kept only for files recorded as drawn with lines.
 CARRIED = {'clip-path', 'opacity', 'fill-opacity'}  # Kept as declared, from attributes, classes or style.
 ROOT_ONLY = {'viewBox', 'width', 'height', 'version', 'xmlns', 'focusable', 'preserveAspectRatio'}  # Layout only.
 
@@ -74,7 +75,7 @@ def fill_outlines(source, colour):
     return ET.tostring(output, encoding='unicode')
 
 
-def convert(source, name, style='monochrome', crop=None, knockout=None):
+def convert(source, name, style='monochrome', crop=None, knockout=None, strokes=False):
     """Keep a kit file's geometry and viewBox exactly; only its paint changes.
 
     Monochrome paints the kit's one ink with currentColor. Colour keeps each
@@ -113,6 +114,8 @@ def convert(source, name, style='monochrome', crop=None, knockout=None):
         allowed = ROOT_ONLY if tag == 'svg' else GEOMETRY.get(tag, set()) if tag != 'defs' else set()
         if tag == 'svg' and crop and 'viewBox' in crop and node.get('overflow') == 'visible':
             allowed = allowed | {'overflow'}  # The recorded viewBox already shows what overflowed.
+        if strokes and tag in SHAPES:
+            allowed = allowed | LINE
         if tag in SHAPES and not in_clip and keep is not None and next(counter) not in keep:
             return
         if tag not in GEOMETRY and tag not in ('svg', 'defs'):
@@ -135,10 +138,22 @@ def convert(source, name, style='monochrome', crop=None, knockout=None):
             # A group that keeps nothing adds nothing; its children join the parent.
             target = parent if tag == 'g' and not attributes else ET.SubElement(parent, NS + tag, attributes)
         if tag in SHAPES and not in_clip:
-            if current.get('stroke', 'none').lower() not in ('none', 'transparent'):
-                raise ValueError('Kit strokes are not converted')
             fill = current.get('fill', 'black').strip()
-            if fill.lower() in ('none', 'transparent'):
+            line = current.get('stroke', 'none').strip()
+            if line.lower() not in ('none', 'transparent'):
+                if not strokes or fill.lower() != 'none':
+                    raise ValueError('Kit strokes are not converted')
+                target.set('fill', 'none')
+                if knockout and paint_hex(line) == knockout:
+                    parent.remove(target)
+                    target.set('stroke', 'black')
+                    holes.append(target)
+                elif ink:
+                    inks.add(paint_hex(line, current=True))
+                    target.set('stroke', 'currentColor')
+                else:
+                    target.set('stroke', paint_hex(line))
+            elif fill.lower() in ('none', 'transparent'):
                 target.set('fill', 'none')
             elif knockout and paint_hex(fill) == knockout:
                 parent.remove(target)
@@ -191,7 +206,7 @@ def generate(snapshot):
                 if 'outlineFill' in entry:
                     source = fill_outlines(source, entry['outlineFill'])
                 assets[file] = convert(source, brand['name'], entry.get('style', 'monochrome'),
-                                       entry.get('crop'), entry.get('knockout'))
+                                       entry.get('crop'), entry.get('knockout'), entry.get('strokes', False))
     for data in assets.values():
         inline(data.decode())
     return assets

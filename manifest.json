@@ -5302,7 +5302,7 @@
       "searchTerms": [
         "LangChain"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/lang-chain",
+      "upstreamUrl": "https://www.langchain.com/brand-assets",
       "primaryColour": "#7FC8FF",
       "colourTheme": [
         "#7FC8FF"
@@ -5311,6 +5311,10 @@
       "artworks": {
         "text": {
           "monochrome": "langchain-text.svg"
+        },
+        "brand": {
+          "color": "langchain-brand-color.svg",
+          "monochrome": "langchain-brand.svg"
         }
       }
     },

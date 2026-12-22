@@ -96,13 +96,14 @@ async function prepare() {
   // Pack tracked, committed inputs with Git's file modes. Shared filesystems may
   // report every working-tree file as executable even when Git records 100644.
   const staging = mkdtempSync(join(tmpdir(), 'provider-icons-pack-'));
-  let packed;
+  let packed, history;
   try {
     const source = join(staging, 'source');
     mkdirSync(source);
     run('git', ['archive', '--format=tar', `--output=${join(staging, 'source.tar')}`, value.commit]);
     run('tar', ['--no-same-owner', '--same-permissions', '-xf', join(staging, 'source.tar'), '-C', source]);
     [packed] = JSON.parse(capture('npm', ['pack', '--ignore-scripts', '--json', '--pack-destination', directory], source));
+    [history] = JSON.parse(capture('npm', ['pack', '--ignore-scripts', '--json', '--pack-destination', directory], join(source, 'history')));
   } finally {
     rmSync(staging, {recursive: true, force: true});
   }
@@ -113,14 +114,21 @@ async function prepare() {
   for (const path of ['README.md', 'LICENSE', 'NOTICE', 'manifest.json', 'index.d.ts', 'react.d.ts', 'docs/api.md']) {
     assert.ok(packed.files.some(file => file.path === path), `Missing ${path}`);
   }
+  const archived = Object.values(json(join(root, 'history/history.json')).icons).flat()
+    .flatMap(record => Object.values(record.files).flatMap(files => Object.values(files)));
+  assert.equal(history.version, value.version, 'The history add-on ships with the same version');
+  assert.deepEqual(history.files.map(file => file.path).filter(path => path.endsWith('.svg')).sort(), archived.sort(), 'The history add-on must hold exactly the recorded logos');
+  for (const path of ['README.md', 'LICENSE', 'history.json', 'package.json']) assert.ok(history.files.some(file => file.path === path), `History add-on is missing ${path}`);
+  assert.ok(!packed.files.some(file => file.path.startsWith('history/')), 'The main package never includes the history');
   const archive = join(directory, value.filename);
-  run(process.execPath, ['scripts/check-package.mjs', archive]);
+  run(process.execPath, ['scripts/check-package.mjs', archive, join(directory, history.filename)]);
   const data = readFileSync(archive);
   assert.ok(data.length <= 4_000_000, 'Archive exceeds the native vendor helper limit');
   assert.equal(cleanCommit(), value.commit);
   const result = {...value, schemaVersion: 1, sha256: hash(data), integrity: packed.integrity, size: data.length};
   writeFileSync(join(directory, 'candidate.json'), `${JSON.stringify(result, null, 2)}\n`);
   writeFileSync(join(directory, 'SHA256SUMS'), `${result.sha256}  ${value.filename}\n`);
+  console.log(`Prepared ${history.filename}: ${archived.length} retired logos`);
   console.log(`Prepared ${value.filename} from ${value.commit}; SHA-256 ${result.sha256}`);
 }
 

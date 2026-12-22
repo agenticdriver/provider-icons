@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {approve, artwork, changes, checkReviewed, choiceFor, compareSource, digest, summary} from '../scripts/review.mjs';
+import {approve, artwork, changes, checkReviewed, choiceFor, compareSource, digest, oldLogoFate, summary} from '../scripts/review.mjs';
 
 const catalogue = (icons, files) => ({icons, read: file => files[file]});
 const icon = (name, id, extra = {}) => ({name, monochrome: `${id}.svg`, alternatives: [id], colourTheme: [], ...extra});
@@ -22,8 +22,9 @@ test('a review lists each changed icon with all its files and leaves unchanged i
 
 test('only artwork that is fully accepted can be recorded for release', () => {
   const parts = artwork(after);
-  const record = approve(items, accepted, parts, 'v1.0.0');
-  checkReviewed(after, record);
+  const record = approve(items, accepted, parts, 'v1.0.0', 'h');
+  checkReviewed(after, record, 'h');
+  assert.throws(() => checkReviewed(after, record, 'edited'), /history/);
   for (const choice of ['ignore', 'reject', undefined]) {
     const decisions = {parts: {...accepted.parts, 'a.svg': {choice, hash: items[0].parts[0].hash}}};
     assert.throws(() => approve(items, decisions, parts, 'v1.0.0'), /a\.svg/);
@@ -38,6 +39,13 @@ test('a decision lapses when the artwork changes after it was made', () => {
   const [part] = items[0].parts;
   assert.equal(choiceFor(accepted, part), 'accept');
   assert.equal(choiceFor(accepted, {...part, hash: 'edited'}), null);
+});
+
+test('a replaced logo is reported as kept, corrected or missing from the history', () => {
+  const part = {file: 'a.svg', before: 'old'}, sha256 = createHash('sha256').update('old').digest('hex');
+  assert.match(oldLogoFate(part, [{sources: {'a.svg': {sha256}}}]), /^kept/);
+  assert.match(oldLogoFate(part, [{sources: {'a.svg': {sha256: 'other'}}}]), /^NOT kept/);
+  assert.match(oldLogoFate(part, undefined, 'same logo'), /^not kept: same logo/);
 });
 
 test('source checks detect a file that differs from the recorded one', () => {

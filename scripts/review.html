@@ -126,7 +126,7 @@ function part(i,p){
   }else if(!p.changed)cmp.append(fig('Now',pair(p.after)));
   else{cmp.append(fig('Before',p.before?pair(p.before):none('No earlier version')),fig('After',p.after?pair(p.after):none('Removed')));
     for(const s of p.sources??[])if(s.original)cmp.append(fig('The brand’s original file',pair(s.original)))}
-  return el('section',{className:wide?'wide':''},head,cmp,p.changed?el('div',{className:'src'},...(p.sources??[]).map(source),old?el('div',{},el('dl',{},el('dt',{},'Old version'),el('dd',{},`${old.owner}: `,el('a',{href:old.url,target:'_blank',rel:'noreferrer noopener'},old.url)))):''):'');
+  return el('section',{className:wide?'wide':''},head,cmp,p.changed?el('div',{className:'src'},...(p.sources??[]).map(source),old?el('div',{},el('dl',{},el('dt',{},'Old version'),el('dd',{},`${old.owner}: `,el('a',{href:old.url,target:'_blank',rel:'noreferrer noopener'},old.url)),el('dt',{},'Old logo'),el('dd',{},el('span',{className:old.fate.startsWith('NOT')?'meh':''},old.fate[0].toUpperCase()+old.fate.slice(1))))):''):'');
 }
 function detail(keep){
   const i=current,m=$('main'),y=m.scrollTop,area=el('textarea',{id:'note',value:decisions.notes[noteKey(i)]??'',placeholder:'For example: use the tile instead',oninput:e=>{decisions.notes[noteKey(i)]=e.target.value;save()}});

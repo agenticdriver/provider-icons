@@ -193,6 +193,15 @@ class CatalogueTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             fill_outlines(source.format('<path d="M0 0H1Z"/>'), '#0117BE')
 
+    def test_line_drawn_kit_files_are_converted_only_when_recorded(self):
+        source = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 9 9" fill="none"><rect width="9" height="9" fill="#111111"/><path d="M0 0H9" stroke="#7FC8FF" stroke-width="2"/></svg>'
+        with self.assertRaises(ValueError):
+            convert_kit(source, 'X', 'color')
+        self.assertIn('<path d="M0 0H9" stroke-width="2" fill="none" stroke="#7FC8FF" />', convert_kit(source, 'X', 'color', strokes=True).decode())
+        mono = convert_kit(source, 'X', knockout='#7FC8FF', strokes=True).decode()
+        self.assertIn('stroke="black"', mono[mono.index('<mask'):mono.index('</mask>')])
+        self.assertNotIn('#', mono.replace('url(#knockout)', ''))
+
     def test_kit_takeover_requires_the_retired_artwork_in_history(self):
         sync_official(check=True)
         import sync_official as module

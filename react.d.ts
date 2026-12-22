@@ -246,7 +246,7 @@ export const Krea: IconComponent & ProviderIconTheme & {Color: IconComponent; Av
 export const KwaiKAT: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const Kwaipilot: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const Lambda: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
-export const LangChain: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
+export const LangChain: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; Brand: IconComponent; BrandColor: IconComponent; };
 export const Langdock: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; };
 export const Langfuse: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const LangGraph: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };

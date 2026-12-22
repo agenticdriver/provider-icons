@@ -11,6 +11,7 @@ import {fileURLToPath} from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const directory = join(root, 'work/review');
 const proposals = join(root, 'work/proposals');
+const historyPath = join(root, 'history/history.json');
 const recordPath = join(root, 'sources/reviewed.json');
 const COLOURS = 'colours';
 export const CHOICES = ['accept', 'ignore', 'reject'];
@@ -84,11 +85,11 @@ export function choiceFor(decisions, part) {
   return saved?.hash === part.hash && CHOICES.includes(saved.choice) ? saved.choice : null;
 }
 
-export function approve(items, decisions, parts, baseline) {
+export function approve(items, decisions, parts, baseline, history) {
   const open = items.flatMap(item => item.parts.filter(part => part.changed && choiceFor(decisions, part) !== 'accept')
     .map(part => `${part.key} (${choiceFor(decisions, part) ?? 'undecided'})`));
   assert.deepEqual(open, [], `Not every change is accepted: ${open.join(', ')}`);
-  return {version: 1, baseline, digest: digest(parts),
+  return {version: 1, baseline, digest: digest(parts), history,
     accepted: Object.fromEntries(items.flatMap(item => item.parts.filter(part => part.changed).map(part => [part.key, part.hash])))};
 }
 
@@ -98,9 +99,10 @@ function workingTree() {
 }
 
 /** Release guard. It needs no Git history, so it also holds in CI. */
-export function checkReviewed(catalogue = workingTree(), record = existsSync(recordPath) ? json(recordPath) : null) {
+export function checkReviewed(catalogue = workingTree(), record = existsSync(recordPath) ? json(recordPath) : null, history = hash(readFileSync(historyPath))) {
   assert.equal(record?.digest, digest(artwork(catalogue)),
     'Logo artwork or colours differ from the last approved review: run `npm run review`, then `npm run review:record`');
+  assert.equal(record.history, history, 'The logo history changed since the last approved review: run `npm run review`, then `npm run review:record`');
 }
 
 function baselineTree() {
@@ -175,10 +177,16 @@ async function checkSources(sources) {
   }
 }
 
+/** Whether a replaced logo is kept in the history add-on. */
+export function oldLogoFate(part, records = [], corrects = undefined) {
+  if (records.some(record => record.sources[part.file]?.sha256 === hash(part.before))) return 'kept in the history add-on';
+  return corrects ? `not kept: ${corrects}` : 'NOT kept in the history add-on';
+}
+
 function releaseItems(before, after) {
   const official = json(join(root, 'sources/official.json'));
   const provenance = json(join(root, 'provenance.json'));
-  const history = json(join(root, 'history/history.json')).icons;
+  const history = json(historyPath).icons;
   const items = changes(before, after);
   const changed = new Set(items.map(item => item.id));
   for (const item of items) {
@@ -186,7 +194,8 @@ function releaseItems(before, after) {
     const brand = official.brands[item.id];
     for (const part of item.parts) {
       if (part.file) {
-        if (part.before) part.oldSource = fileSource(part.file, before.provenance, {brands: {}}, old);
+        if (part.before) part.oldSource = {...fileSource(part.file, before.provenance, {brands: {}}, old),
+          fate: oldLogoFate(part, history[item.id], brand?.files?.[part.file]?.corrects)};
         if (part.after) part.sources = [fileSource(part.file, provenance, official, now)];
       } else {
         part.sources = Object.entries(brand?.inks ?? {}).flatMap(([ink, files]) =>
@@ -246,6 +255,7 @@ export function summary({title, release, potential}, decisions) {
       if (note) lines.push(`Note: ${note.replace(/\s*\n\s*/g, ' / ')}`);
       for (const part of item.parts.filter(value => value.changed)) {
         lines.push(`- **${(choiceFor(decisions, part) ?? 'undecided').toUpperCase()}** ${part.file ?? `colours: ${describe(part.before)} → ${describe(part.after)}`}`);
+        if (part.oldSource) lines.push(`  - Old logo: ${part.oldSource.fate}`);
         for (const source of part.sources ?? []) {
           const inside = source.archivePath ? ` → ${source.archivePath}` : '';
           const where = source.archive ? `${source.url} (also ${source.archive}${inside})` : `${source.url}${inside}`;
@@ -331,7 +341,7 @@ async function serve(args) {
 
 function record() {
   const before = baselineTree(), after = workingTree();
-  save(recordPath, approve(changes(before, after), loadDecisions(), artwork(after), before.tag));
+  save(recordPath, approve(changes(before, after), loadDecisions(), artwork(after), before.tag, hash(readFileSync(historyPath))));
   console.log(`Recorded the approved artwork in sources/reviewed.json`);
 }
 

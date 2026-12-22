@@ -64,7 +64,7 @@ dark ones, keep the default under `-color` and add the other as `-color-light` o
 an app tile. `outlineFill` handles a file that shows flat one-colour pictures
 through exact outlines: the outlines are kept and painted that colour. Add
 `corrects`, with a reason, to a file that replaces another source's copy of the
-same logo, so it needs no archive. `keepTheme`, with a reason, keeps the existing
+same logo, so it needs no archive. `"strokes": true` allows a file drawn with lines. `keepTheme`, with a reason, keeps the existing
 brand colours when the new colour icon has several.
 If the files replace a retired logo, archive it first (see below), then replay:
 
@@ -140,7 +140,7 @@ it in `work/review/`; apply its decisions with the normal importers. The page's
 files stay in the ignored `work/` folder.
 
 Once every remaining change is accepted, `npm run review:record` writes the
-approved hashes to `sources/reviewed.json`. Commit that file. `release:prepare`,
+approved hashes to `sources/reviewed.json`, with the hash of the logo history. Commit that file. `release:prepare`,
 locally and in CI, refuses artwork or colours that differ from it. An accepted
 file that changes afterwards needs a new decision.
 

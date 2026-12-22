@@ -299,7 +299,6 @@ async function serve(args) {
     console.error('Checking the recorded sources against what each brand serves today…');
     await checkSources(all.flatMap(item => item.parts.filter(part => part.changed).flatMap(part => part.sources ?? [])).filter(source => source.official));
   }
-  const page = readFileSync(join(root, 'scripts/review.html'), 'utf8');
   const port = Number(args.find(value => value.startsWith('--port='))?.slice(7) ?? 4310);
   const origin = `http://127.0.0.1:${port}`;
   const server = createServer(async (request, response) => {
@@ -308,6 +307,7 @@ async function serve(args) {
       // Only this page may talk to the server: refuse rebound hosts and other origins.
       if (request.headers.host !== `127.0.0.1:${port}` && request.headers.host !== `localhost:${port}`) return send(403, 'text/plain', 'Forbidden');
       if (request.method === 'GET' && request.url === '/') {
+        const page = readFileSync(join(root, 'scripts/review.html'), 'utf8');
         const data = JSON.stringify({...review, decisions: loadDecisions()}).replaceAll('<', '\\u003c');
         return send(200, 'text/html; charset=utf-8', page.replace('/*DATA*/null', () => data));
       }

@@ -20,10 +20,11 @@ h1{font-size:16px;margin:0}
 #lists{display:none}
 #modes button[aria-pressed=true]{box-shadow:none}
 nav{overflow:auto;background:var(--side);border-right:1px solid var(--line);padding-bottom:20px}
-nav h2{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;margin:16px 12px 4px}
-nav h2 button{font-size:12px;font-weight:400;padding:2px 8px}
-nav .row{display:grid;grid-template-columns:28px 1fr auto;gap:10px;align-items:center;width:100%;text-align:left;border:0;border-radius:0;background:none;padding:5px 12px}
-nav .row:hover{background:var(--hover)}nav .row[aria-current=true]{background:var(--hover);box-shadow:inset 3px 0 var(--focus)}
+nav.picking{padding-bottom:110px}nav h2{display:flex;align-items:center;gap:8px;font-size:13px;margin:16px 12px 4px}
+nav h2 button{margin-left:auto;font-size:12px;font-weight:400;padding:2px 8px}
+nav .line{display:flex;align-items:center;padding-left:12px}nav .line:has([aria-current=true]){background:var(--hover);box-shadow:inset 3px 0 var(--focus)}nav input{margin:0;flex:none}
+nav .row{min-width:0;display:grid;grid-template-columns:28px 1fr auto;gap:10px;align-items:center;width:100%;text-align:left;border:0;border-radius:0;background:none;padding:5px 12px}
+nav .row:hover{background:var(--hover)}
 nav .thumb{width:28px;height:28px;background:#fff;border-radius:4px;display:grid;place-items:center}
 nav .thumb img{max-width:20px;max-height:20px}
 .state{font-size:12px;color:var(--soft)}
@@ -55,6 +56,10 @@ figure{margin:0;min-width:0}figcaption{font-size:13px;color:var(--soft);margin-b
 .links{display:grid;gap:10px}.links .icons{display:flex;flex-wrap:wrap;gap:8px}
 .links .pair{display:flex}.links .show{height:52px;padding:10px 14px}.links img{height:26px;max-width:130px}
 textarea{width:100%;max-width:75ch;min-height:62px;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 10px;resize:vertical;display:block;margin-top:5px}
+#picked{position:fixed;left:12px;bottom:12px;width:266px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;background:var(--bg);border:1px solid var(--line);border-radius:8px;box-shadow:0 4px 16px #0003}#picked[hidden]{display:none}#picked .choices{width:100%}#picked .choices button{flex:1}#many{font-weight:600}
+kbd{font:11px ui-monospace,monospace;opacity:.6;border:1px solid;border-radius:3px;padding:0 4px;margin-left:7px}#pick[aria-pressed=true]{background:var(--hover);font-weight:650;box-shadow:inset 0 -3px var(--focus)}.every{display:flex;align-items:center;gap:10px;padding:12px 12px 0}
+#picked{font-size:13px}#picked .choices button{padding:5px 6px}#picked kbd{margin-left:5px}
+.side{display:flex;gap:6px}.side>.choices{margin-left:8px}button:disabled{opacity:.4;cursor:default}
 #next{position:fixed;right:24px;bottom:20px;display:flex;align-items:center;gap:8px;padding:10px 10px 10px 16px;background:var(--bg);border:1px solid var(--line);border-radius:8px;box-shadow:0 4px 16px #0003;font-variant-numeric:tabular-nums}#next[hidden]{display:none}#in{margin-right:8px}
 dialog{width:min(860px,94vw);max-height:88dvh;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);padding:18px 20px}
 dialog::backdrop{background:#0008}dialog h2{margin:0 0 6px;font-size:18px}
@@ -65,9 +70,10 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--side);border:1p
 <header><h1 id="title"></h1><span id="count" role="status"></span>
 <div class="choices" id="modes" role="group" aria-label="Mode"></div>
 <label><input type="checkbox" id="left"> Undecided only</label>
-<button id="lists">Show list</button><button id="open" class="main">Finish review</button></header>
+<button id="lists">Show list</button><button id="open" class="main">Finish review<kbd>F</kbd></button></header>
 <nav aria-label="Changes"></nav><main tabindex="-1"></main>
-<div id="next" hidden><span id="in"></span><button id="stay" title="Stay on this icon (S or Esc)">Stay</button><button id="now" class="main">Go now</button></div>
+<div id="picked" hidden><span id="many" role="status"></span><button id="clear">Clear<kbd>Esc</kbd></button><div class="choices" role="group" aria-label="Decision for the selected icons"></div></div>
+<div id="next" hidden><span id="in"></span><button id="stay">Stay<kbd>S</kbd></button><button id="now" class="main">Go now<kbd>→</kbd></button></div>
 <dialog><h2>Finish review</h2><p id="msg"></p><pre></pre><div class="act"><button id="back">Keep reviewing</button><button id="copy">Copy summary</button><button id="send" class="main">Send review</button></div></dialog>
 <script>
 const data=/*DATA*/null;
@@ -76,6 +82,7 @@ const LABEL={accept:'Accept',ignore:'Ignore',reject:'Reject'},DONE={accept:'Acce
 const HELP={release:{accept:'Goes into this release',ignore:'Left out of this release, kept as a potential change',reject:'Goes back to the old artwork'},
   potential:{accept:'Add it to this release',ignore:'Keep it as a potential change',reject:'Drop it'}};
 const el=(tag,props={},...kids)=>{const n=document.createElement(tag);for(const[k,v]of Object.entries(props))k in n?n[k]=v:n.setAttribute(k,v);n.append(...kids.filter(x=>x!=null&&x!==''));return n};
+const kbd=k=>el('kbd',{},k),KEYS={accept:'A',ignore:'I',reject:'R'};
 const mode=i=>i.kind==='Potential changes'?'potential':'release',noteKey=i=>(mode(i)==='potential'?'potential:':'')+i.id;
 const changed=i=>i.parts.filter(p=>p.changed);
 const choice=p=>{const d=decisions.parts[p.key];return d&&d.hash===p.hash?d.choice:null};
@@ -94,16 +101,31 @@ const post=url=>fetch(url,{method:'POST',headers:{'content-type':'application/js
 const save=()=>{clearTimeout(timer);timer=setTimeout(()=>post('/save').catch(()=>$('#count').textContent='Not saved: the review server has stopped. Use Finish review, then Copy summary.'),250)};
 function set(parts,value){const same=parts.every(p=>choice(p)===value);for(const p of parts)same?delete decisions.parts[p.key]:decisions.parts[p.key]={choice:value,hash:p.hash};list();detail(true);save();value==='accept'&&state(current)?moveOn():stay()}
 const choices=(parts,m,name,keys)=>el('div',{className:'choices',role:'group','aria-label':'Decision for '+name},...Object.keys(LABEL).map(c=>{
-  const on=parts.every(p=>choice(p)===c);return el('button',{'aria-pressed':on,'data-s':on?c:'',title:HELP[m][c]+(keys?` (${c[0].toUpperCase()})`:''),onclick:()=>set(parts,c)},LABEL[c])}));
+  const on=parts.every(p=>choice(p)===c);return el('button',{'aria-pressed':on,'data-s':on?c:'',title:HELP[m][c],onclick:()=>set(parts,c)},LABEL[c],keys?kbd(KEYS[c]):'')}));
+const shown=()=>{const all=data[view].filter(i=>i===current||!$('#left').checked||changed(i).some(p=>!choice(p)));return[...new Set(all.map(i=>i.kind))].flatMap(kind=>all.filter(i=>i.kind===kind))};
+const near=step=>{const all=shown();return all[all.indexOf(current)+step]};
+// Several icons can be ticked and decided together. Icons that leave the list are unticked.
+const picked=new Set(),ticks=new Map(),groups=new Map();let lastTick;
+function showPicked(){for(const[i,box]of ticks)box.checked=picked.has(i);
+  for(const[box,group]of groups){const n=group.filter(i=>picked.has(i)).length;box.checked=n>0&&n===group.length;box.indeterminate=n>0&&n<group.length}
+  $('#pick')?.setAttribute('aria-pressed',picked.has(current));$('#picked').hidden=!picked.size;$('nav').classList.toggle('picking',picked.size>0);$('#many').textContent=`${picked.size} selected`}
+function tick(i,range){const all=shown(),on=!picked.has(i),from=range?all.indexOf(lastTick):-1,to=all.indexOf(i);
+  for(const x of from<0?[i]:all.slice(Math.min(from,to),Math.max(from,to)+1))on?picked.add(x):picked.delete(x);lastTick=i;showPicked()}
+const pickAll=on=>{for(const i of shown())on?picked.add(i):picked.delete(i);showPicked()};
+function setPicked(value){const mine=picked.has(current);for(const p of[...picked].flatMap(changed))decisions.parts[p.key]={choice:value,hash:p.hash};
+  picked.clear();list();detail(true);save();if(mine)value==='accept'?moveOn():stay()}
 function list(){
   const parts=items.flatMap(changed),done=parts.filter(choice).length;$('#count').textContent=`${done} of ${parts.length} changes decided`;
   if(current)view=mode(current);
   $('#modes').replaceChildren(...[['release','This release'],['potential','Potential changes']].map(([m,name])=>el('button',{'aria-pressed':view===m,disabled:!data[m].length,onclick:()=>go(data[m].find(i=>state(i)===null)??data[m][0])},`${name} (${data[m].length})`)));
   const kinds=[...new Set(data[view].map(i=>i.kind))];
-  $('nav').replaceChildren(...kinds.flatMap(kind=>{const group=items.filter(i=>i.kind===kind&&(!$('#left').checked||i===current||changed(i).some(p=>!choice(p)))),open=group.flatMap(changed).filter(p=>!choice(p));
-    if(!group.length)return[];return[el('h2',{},kind+' ('+group.length+')',open.length&&kind!=='Potential changes'?el('button',{title:'Accepts only what is still undecided in this group',onclick:()=>set(open,'accept')},'Accept rest'):null),
+  ticks.clear();groups.clear();
+  const every=el('input',{type:'checkbox',onclick:()=>pickAll(every.checked)});groups.set(every,shown());
+  $('nav').replaceChildren(el('label',{className:'every'},every,'Select all',kbd('Ctrl A')),...kinds.flatMap(kind=>{const group=items.filter(i=>i.kind===kind&&(!$('#left').checked||i===current||changed(i).some(p=>!choice(p)))),open=group.flatMap(changed).filter(p=>!choice(p));
+    if(!group.length)return[];const all=el('input',{type:'checkbox',ariaLabel:'Select all in '+kind,title:'Select all',onclick:()=>{for(const i of group)all.checked?picked.add(i):picked.delete(i);showPicked()}});groups.set(all,group);return[el('h2',{},kinds.length>1?all:'',el('span',{},kind+' ('+group.length+')'),open.length&&kind!=='Potential changes'?el('button',{title:'Accepts only what is still undecided in this group',onclick:()=>set(open,'accept')},'Accept rest'):null),
     ...group.map(i=>{const s=state(i),art=i.parts.find(p=>p.file&&p.changed&&p.after)??i.parts.find(p=>p.after&&p.file)??i.parts.find(p=>p.before&&p.file);
-      return el('button',{className:'row','aria-current':i===current,onclick:()=>go(i)},el('span',{className:'thumb'},img(art.after??art.before,'#000','')),el('span',{},group.some(x=>x!==i&&x.name===i.name)?`${i.name} (${i.id})`:i.name),el('span',{className:'state','data-s':s??''},DONE[s]))})]}));
+      const box=el('input',{type:'checkbox',ariaLabel:'Select '+i.name,onclick:e=>tick(i,e.shiftKey)});ticks.set(i,box);return el('div',{className:'line'},box,el('button',{className:'row','aria-current':i===current,onclick:e=>e.ctrlKey||e.metaKey||e.shiftKey?tick(i,e.shiftKey):go(i)},el('span',{className:'thumb'},img(art.after??art.before,'#000','')),el('span',{},group.some(x=>x!==i&&x.name===i.name)?`${i.name} (${i.id})`:i.name),el('span',{className:'state','data-s':s??''},DONE[s])))})]}));
+  for(const i of picked)if(!ticks.has(i))picked.delete(i);showPicked();
 }
 function source(s){
   const dl=el('dl'),row=(k,...v)=>dl.append(el('dt',{},k),el('dd',{},...v)),link=u=>el('a',{href:u,target:'_blank',rel:'noreferrer noopener'},u);
@@ -135,9 +157,9 @@ function part(i,p){
 function detail(keep){
   const i=current,m=$('main'),y=m.scrollTop,area=el('textarea',{id:'note',value:decisions.notes[noteKey(i)]??'',placeholder:'For example: use the tile instead',oninput:e=>{decisions.notes[noteKey(i)]=e.target.value;save()}});
   m.replaceChildren(el('div',{className:'wrap'},
-    el('div',{className:'top'},el('h2',{},i.name+' ',el('code',{},i.id)),choices(changed(i),mode(i),i.name,true)),
+    el('div',{className:'top'},el('h2',{},i.name+' ',el('code',{},i.id)),el('div',{className:'side'},el('button',{ariaPressed:picked.has(i),id:'pick',title:'Select this icon',onclick:()=>tick(i)},'Select',kbd('X')),el('button',{ariaLabel:'Previous icon',title:'Previous icon (← or K)',disabled:!near(-1),onclick:()=>go(near(-1))},'←'),el('button',{ariaLabel:'Next icon',title:'Next icon (→ or J)',disabled:!near(1),onclick:()=>go(near(1))},'→'),choices(changed(i),mode(i),i.name,true))),
     i.why?el('p',{className:'why'},i.why):'',...i.parts.filter(p=>p.changed).map(p=>part(i,p)),
-    el('section',{},el('label',{htmlFor:'note'},'Note for '+i.name),area),
+    el('section',{},el('label',{htmlFor:'note'},'Note for '+i.name,kbd('N')),area),
     ...i.parts.filter(p=>!p.changed&&p.file).map(p=>part(i,p)),
     i.linked.length?el('section',{className:'links'},el('h3',{style:'margin:0;font-size:15px'},'Linked icons'),...i.linked.map(l=>el('div',{},el('div',{},`${l.name} (${l.id})`+(l.changed?' (also changed in this release)':'')),el('div',{className:'icons'},...l.files.map(f=>el('div',{className:'pair',title:f.file},el('div',{className:'show l'},img(f.svg,'#000','')),el('div',{className:'show d'},img(f.svg,'#fff',''))))))) ):''));
   m.scrollTop=keep?y:0}
@@ -148,13 +170,23 @@ function moveOn(){stay();
   const open=i=>changed(i).some(p=>!choice(p)),here=data[view],at=here.indexOf(current),next=[...here.slice(at+1),...here.slice(0,at),...items].find(open);if(!next)return;
   let left=3;const show=()=>$('#in').textContent=`Next: ${next.name} in ${left}`;show();$('#now').onclick=()=>go(next);$('#next').hidden=false;
   countdown=setInterval(()=>--left?show():go(next),1000)}
-$('#stay').onclick=stay;$('main').addEventListener('focusin',e=>{if(e.target.id==='note')stay()});
+$('#stay').onclick=stay;
+$('#picked .choices').append(...Object.keys(LABEL).map(c=>el('button',{onclick:()=>setPicked(c)},LABEL[c],kbd(KEYS[c]))));$('#clear').onclick=()=>{picked.clear();showPicked()};
+$('main').addEventListener('focusin',e=>{if(e.target.id==='note')stay()});
 function go(i){stay();current=i;document.body.classList.remove('list');$('#lists').textContent='Show list';list();detail();$('nav [aria-current=true]')?.scrollIntoView({block:'nearest'})}
 $('#lists').onclick=()=>{$('#lists').textContent=document.body.classList.toggle('list')?'Hide list':'Show list'};
-addEventListener('keydown',e=>{if(e.target.matches('textarea')||$('dialog').open||e.ctrlKey||e.metaKey||e.altKey)return;
+addEventListener('keydown',e=>{if($('dialog').open)return;
+  if(e.target.id==='note'){if(e.key==='Escape')e.target.blur();return}
+  if((e.ctrlKey||e.metaKey)&&!e.altKey&&!e.shiftKey&&e.key==='a'){e.preventDefault();return pickAll(true)}
+  if(e.ctrlKey||e.metaKey||e.altKey)return;
   if(countdown&&(e.key==='s'||e.key==='Escape'))return stay();
-  const step={j:1,k:-1}[e.key],c={a:'accept',i:'ignore',r:'reject'}[e.key];
-  if(step){const shown=data[view].filter(i=>i===current||!$('#left').checked||changed(i).some(p=>!choice(p))),n=shown[shown.indexOf(current)+step];if(n)go(n)}if(c)set(changed(current),c)});
+  if(countdown&&e.key==='ArrowRight')return $('#now').click();
+  if(e.key==='Escape'&&picked.size){picked.clear();return showPicked()}
+  if(e.key==='x')return tick(current,e.shiftKey);
+  if(e.key==='f')return $('#open').click();
+  if(e.key==='n'){e.preventDefault();return $('#note').focus()}
+  const step={j:1,k:-1,ArrowRight:1,ArrowLeft:-1}[e.key],c={a:'accept',i:'ignore',r:'reject'}[e.key];
+  if(step){const n=near(step);if(n)go(n)}if(c)picked.size?setPicked(c):set(changed(current),c)});
 $('#open').onclick=async()=>{stay();const left=data.release.flatMap(changed).filter(p=>!choice(p)).length;clearTimeout(timer);
   $('#msg').textContent=left?`${left} changes in this release are still undecided. You can send the review anyway, but the release stays blocked until they are decided.`:'Every change in this release is decided.';
   try{$('pre').textContent=await post('/summary');$('#send').disabled=false}catch{$('#msg').textContent='The review server has stopped, so this can’t be sent. Run npm run review again; decisions saved earlier are kept.';$('#send').disabled=true}

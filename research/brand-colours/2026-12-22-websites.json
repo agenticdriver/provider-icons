@@ -2475,5 +2475,365 @@
     ]
    }
   ]
+ },
+ "secondScan": {
+  "note": "Pages the first scan could read little from, with gradients, shapes, borders and stylesheets from other domains included.",
+  "pages": [
+   {
+    "url": "https://platform.minimax.io/docs/guides/models-intro",
+    "colours": [
+     "text #E54848 x1"
+    ],
+    "vars": "--primary=29 29 29 --primary-light=255 255 255 --primary-dark=24 30 37 --docs-light-accent=#e54848"
+   },
+   {
+    "url": "https://www.figma.com",
+    "colours": [
+     "gradient #00B6FF x2",
+     "fill #00B6FF x1",
+     "fill #24CB71 x1",
+     "fill #FF7237 x1",
+     "fill #FF3737 x1",
+     "fill #874FFF x1"
+    ],
+    "vars": "--fig-theme-bg=#000000 --fig-theme-fg=#FFFFFF --fig-theme-btn-primary-bg=#FFFFFF --fig-theme-btn-primary-fg=#000000 --fig-theme-btn-secondary-fg=#FFFFFF --fig-theme-form-error-bg=#FFB3B3 --fig-theme-form-error-fg=#000000 --fig-theme-badge-fg=#FFFFFF --f-primary-btn-bg-color=#FFFFFF"
+   },
+   {
+    "url": "https://www.figma.com/login",
+    "colours": [
+     "text #0768CF x3",
+     "fill #00B6FF x1",
+     "fill #24CB71 x1",
+     "fill #FF7237 x1",
+     "fill #FF3737 x1",
+     "fill #874FFF x1",
+     "fill #4285F4 x1",
+     "fill #34A853 x1",
+     "fill #EA4335 x1"
+    ],
+    "vars": "--color-codeaccent=#fcb34a --color-loading-progress-accent=rgba(0, 0, 0, .5)"
+   },
+   {
+    "url": "https://copilot.microsoft.com",
+    "colours": [
+     "text #115EA3 x3",
+     "text #0067B8 x2",
+     "fill #0066FF x2",
+     "fill #EA4335 x1",
+     "fill #FBBC04 x1",
+     "fill #4285F4 x1",
+     "fill #34A853 x1"
+    ],
+    "vars": ""
+   },
+   {
+    "url": "https://copilot.com",
+    "colours": [
+     "text #115EA3 x3",
+     "text #0067B8 x2",
+     "fill #0066FF x2",
+     "fill #EA4335 x1",
+     "fill #FBBC04 x1",
+     "fill #4285F4 x1",
+     "fill #34A853 x1"
+    ],
+    "vars": ""
+   },
+   {
+    "url": "https://langfuse.com",
+    "colours": [
+     "bg #FBFF7A x17",
+     "border #1863DC x6",
+     "bg #1863DC x5",
+     "text #1863DC x4",
+     "bg #FBFF81 x3",
+     "text #008000 x1",
+     "bg #538A2E x1",
+     "fill #538A2E x1"
+    ],
+    "vars": "--color-fd-primary=#fafafa --primary=210 40% 98% --accent=0 0% 18% --surface-cta-primary=#4c4d23 --surface-beige-accent=#f1ede1 --tweet-color-blue-primary=#1d9bf0 --tweet-color-red-primary=#f91880 --tweet-color-green-primary=#00ba7c"
+   },
+   {
+    "url": "https://cloud.langfuse.com",
+    "colours": [
+     "text #574DB3 x3"
+    ],
+    "vars": "--primary=0 0% 90% --accent=0 0% 18% --primary-accent=246 55% 70% --accent-light-green=134 15% 9% --accent-dark-green=134 50% 55% --accent-light-blue=240 32.4% 13.9% --accent-dark-blue=246 70% 76% --sidebar-primary=0 0% 90% --sidebar-accent=0 0% 10%"
+   },
+   {
+    "url": "https://zcode.z.ai",
+    "colours": [
+     "fill #FFC107 x2",
+     "bg #FF5F57 x1",
+     "bg #FEBC2E x1",
+     "bg #28C840 x1",
+     "fill #DD5B34 x1",
+     "fill #F1B941 x1",
+     "fill #49A1E8 x1",
+     "fill #8BB738 x1"
+    ],
+    "vars": "--sidebar-primary=oklch(48.8% .243 264.376) --sidebar-accent=oklch(26.9% 0 0)"
+   },
+   {
+    "url": "https://chat.z.ai",
+    "colours": [
+     "text #80BEFF x11",
+     "bg #0B7FFF x1"
+    ],
+    "vars": "--rpv-accent=#d8663a"
+   },
+   {
+    "url": "https://docs.z.ai",
+    "colours": [
+     "text #CE9178 x17",
+     "text #FDE047 x2",
+     "border #713F12 x1",
+     "text #DCDCAA x1"
+    ],
+    "vars": "--primary=20 22 24 --primary-light=159 160 160 --primary-dark=20 22 24"
+   },
+   {
+    "url": "https://hailuoai.video",
+    "colours": [
+     "text #7657FF x27",
+     "bg #7657FF x5",
+     "text #8A70FF x2",
+     "bg #F4F55C x1",
+     "fill #BBBBFE x1",
+     "border #7657FF x1"
+    ],
+    "vars": "--brand_00=#7657ff --brand_01=#8375ff --brand_02=#a594ff --brand_03=#19161f --brand_04_label=#b9b2f6 --adm-color-primary=#3086ff --col_brand00=#1887fb --col_brand01=#fe3666 --col_brand02=#dbebff --col_brand03=#ffeff9"
+   },
+   {
+    "url": "https://www.kimi.com",
+    "colours": [
+     "fill #EFDB90 x1",
+     "fill #D6B748 x1"
+    ],
+    "vars": "--Bg-Primary=#121212 --BgGp-Primary=#121212"
+   },
+   {
+    "url": "https://platform.kimi.ai",
+    "colours": [],
+    "vars": "--Bg-Primary=#121212 --BgGp-Primary=#121212"
+   },
+   {
+    "url": "https://platform.kimi.ai/docs",
+    "colours": [
+     "text #0A3069 x12",
+     "text #CF222E x11",
+     "text #953800 x4",
+     "text #0550AE x2"
+    ],
+    "vars": "--primary=17 17 17 --primary-light=245 245 245 --primary-dark=17 17 17 --brand-primary=#f5f5f5 --brand-primary-strong=#ffffff --brand-primary-soft=rgba(245, 245, 245, 0.14) --brand-border=#303038 --brand-border-strong=#3f3f46 --brand-surface=#151515 --brand-card-bg=rgba(24, 24, 27, 0.88)"
+   },
+   {
+    "url": "https://huggingface.co/join",
+    "colours": [],
+    "vars": ""
+   },
+   {
+    "url": "https://aiand.com",
+    "colours": [
+     "bg #0AB7EF x3",
+     "bg #EF8A00 x3",
+     "bg #00C760 x1",
+     "text #C70007 x1",
+     "bg #FFD500 x1"
+    ],
+    "vars": ""
+   },
+   {
+    "url": "https://www.essential.ai",
+    "colours": [
+     "fill #5E6BFF x15",
+     "gradient #0D0035 x4",
+     "gradient #3F099E x4",
+     "gradient #250D54 x4",
+     "gradient #2563EB x1",
+     "gradient #1E40AF x1"
+    ],
+    "vars": ""
+   },
+   {
+    "url": "https://longcat.chat",
+    "colours": [
+     "fill #21B443 x2",
+     "border #21B443 x1",
+     "text #21B443 x1",
+     "gradient #D9C2A9 x1",
+     "gradient #7D5844 x1",
+     "gradient #F1D69B x1",
+     "gradient #C47745 x1",
+     "gradient #8098AD x1"
+    ],
+    "vars": ""
+   },
+   {
+    "url": "https://jina.ai",
+    "colours": [
+     "text #009191 x5",
+     "fill #009191 x3",
+     "text #EF4444 x3",
+     "border #F59E0B x1",
+     "text #F59E0B x1"
+    ],
+    "vars": "--fa-font-brands=normal 400 1em/1 \"Font Awesome 6 Brands\" --q-primary=#81e3ee --q-accent=#7B61FF --q-primary-400=#70c6c6 --q-primary-500=#95d6d6 --q-primary-600=#b9e6e6 --q-primary-wash=rgba(0, 145, 145, .16) --q-brand-coral=#e95656 --q-brand-amber=#e0a43c"
+   },
+   {
+    "url": "https://www.tencentcloud.com",
+    "colours": [],
+    "vars": ""
+   },
+   {
+    "url": "https://cloud.tencent.com",
+    "colours": [
+     "text #4B5B76 x78",
+     "text #0052D9 x18",
+     "gradient #0059EB x15",
+     "gradient #2677FF x15",
+     "text #7F76FF x8",
+     "text #305974 x8",
+     "text #253554 x6",
+     "text #2976F5 x5",
+     "gradient #00A2ED x4"
+    ],
+    "vars": ""
+   },
+   {
+    "url": "https://yiyan.baidu.com",
+    "colours": [
+     "text #4E6EF2 x1",
+     "bg #4E6EF2 x1",
+     "bg #B2C2FF x1"
+    ],
+    "vars": "--cos-brand-search--5=#edf1fc --cos-brand-search--4=#dae3fc --cos-brand-search--3=#b6c7fa --cos-brand-search--2=#93aaf7 --cos-brand-search--1=#708cf5 --cos-brand-search-0=#4e6ef2 --cos-brand-search-1=#3c56ce --cos-brand-search-2=#2440b3 --cos-brand-search-3=#1f2e87 --cos-brand-search-4=#141e63"
+   },
+   {
+    "url": "https://ernie.baidu.com",
+    "colours": [
+     "gradient #002869 x1",
+     "gradient #0056EC x1",
+     "gradient #60A0FF x1"
+    ],
+    "vars": "--theme=#1d1e20 --primary=#dadadb --color-primary=#19233b --color-article-accent=#2d5995 --table-accent=#4571f7"
+   },
+   {
+    "url": "https://www.volcengine.com",
+    "colours": [
+     "gradient #1664FF x1",
+     "gradient #2EAED7 x1",
+     "text #306FFF x1",
+     "border #006AFF x1",
+     "gradient #ADD1FF x1",
+     "gradient #8ABCFF x1",
+     "gradient #E0BBFF x1"
+    ],
+    "vars": "--primary-1=36,46,64 --primary-2=39,51,76 --primary-3=49,80,143 --primary-4=22,100,255 --primary-5=151,188,255 --primary-6=102,158,255 --primary-7=56,123,255 --primary-9=190,218,255 --primary-10=234,244,255 --color-primary=#1664ff"
+   },
+   {
+    "url": "https://player2.game",
+    "colours": [
+     "gradient #6654F1 x16",
+     "gradient #EACCF8 x14",
+     "gradient #ABF3E2 x5",
+     "fill #6654F1 x4",
+     "bg #1A1F4C x4",
+     "bg #2196F3 x4",
+     "fill #0000EE x4",
+     "fill #505594 x4",
+     "fill #3B3596 x2"
+    ],
+    "vars": ""
+   },
+   {
+    "url": "https://kwaipilot.com",
+    "colours": [
+     "fill #82B9AD x6",
+     "fill #4387A0 x6",
+     "fill #274554 x6",
+     "bg #B8E4FC x6",
+     "bg #00FF00 x1"
+    ],
+    "vars": ""
+   },
+   {
+    "url": "https://doc2x.com",
+    "colours": [],
+    "vars": "--color-accent=oklch(63% .19 36) --color-accent-strong=oklch(54% .18 35) --color-accent-wash=oklch(96.8% .022 48) --color-accent-line=oklch(86% .08 42)"
+   },
+   {
+    "url": "https://doc2x.noedgeai.com",
+    "colours": [
+     "text #3B5BDB x49",
+     "text #5A35A8 x10",
+     "border #DDD5FF x6",
+     "fill #D97706 x6",
+     "fill #C4B5FD x6",
+     "text #6743B4 x5",
+     "fill #FCD34D x5",
+     "fill #059669 x5",
+     "fill #CCFBF1 x5"
+    ],
+    "vars": "--primary=210 40% 98% --accent=216 34% 17% --doc2x-pdf-view-core-brand-color=var(--doc2x-pdf-brand-color, #7748f9) --doc2x-pdf-view-core-brand-soft-color=var(--doc2x-pdf-brand-soft-color, rgba(104, 65, 234, 0.078)) --doc2x-pdf-view-core-brand-border-color=var(--doc2x-pdf-brand-border-color, rgba(104, 65, 234, 0.2)) --survey-brand=#7748F9 --ppt-accent=#b8a0ff --studio-accent=#b8a0ff --doc2x-pdf-brand-color=var(--app-ink-brand, #7748f9) --doc2x-pdf-brand-soft-color=rgb(184 160 255 / 0.16)"
+   },
+   {
+    "url": "https://martllm.com",
+    "colours": [
+     "text #7DA8FF x21",
+     "bg #FF0000 x12",
+     "gradient #E11D2E x9",
+     "text #22C55E x8",
+     "bg #0071E3 x7",
+     "text #A5D6FF x7",
+     "text #6EE7B7 x5",
+     "text #FF7B72 x4",
+     "text #FFA657 x4"
+    ],
+    "vars": "--c-brand-400=37 99 235 --c-brand-500=37 99 235 --c-brand-600=125 168 255 --c-brand-700=30 64 175"
+   },
+   {
+    "url": "https://inference.net",
+    "colours": [
+     "border #0043CE x1"
+    ],
+    "vars": "--light-color-accent=#0043ce --color-accent=#33b1ff"
+   },
+   {
+    "url": "https://wandb.ai/login",
+    "colours": [
+     "bg #FFCF4D x1",
+     "text #0541E9 x1",
+     "bg #0541E9 x1"
+    ],
+    "vars": ""
+   },
+   {
+    "url": "https://chat.akash.network",
+    "colours": [
+     "fill #FF414C x4"
+    ],
+    "vars": "--primary=0 0% 98% --accent=240 3.7% 15.9%"
+   },
+   {
+    "url": "https://docs.langchain.com",
+    "colours": [
+     "bg #006DDD x1",
+     "border #006DDD x1"
+    ],
+    "vars": "--primary=22 31 52 --primary-light=127 200 255 --primary-dark=0 109 221"
+   },
+   {
+    "url": "https://antigravity.google",
+    "colours": [
+     "text #1A73E8 x3",
+     "fill #EA4335 x2",
+     "bg #1A73E8 x1",
+     "fill #4285F4 x1",
+     "fill #FBBC05 x1"
+    ],
+    "vars": "--dls-primary=#e8eaed --dls-on-primary=#121317"
+   }
+  ]
  }
 }

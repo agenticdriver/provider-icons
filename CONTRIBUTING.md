@@ -106,16 +106,35 @@ The main package never includes it.
 
 ### Show every logo change
 
-Any change to a logo's artwork, whether a rebrand, a correction, a new icon or
-an ink, must come with a before-and-after render for review before it is
-committed. Show the whole relevant catalogue, not only the file you edited:
+Any change to a logo's artwork or colours, whether a rebrand, a correction, a
+new icon or an ink, must be reviewed before and after, together with every
+other file that icon ships and every icon linked to it. A new icon has an empty
+"before".
 
-- every file the icon ships: the monochrome, colour and wordmark versions and
-  any `black` or `white` ink;
-- every icon linked to it, such as `xai`, `grok` and `spacexsi`;
-- each one on a light and a dark background, at a small size and a large size.
+```sh
+npm run review
+npm run review:record
+```
 
-A new icon has an empty "before" column.
+`npm run review` compares the working tree with the last release tag and opens
+a local page. Each change shows the brand's page, the file's URL, its hash, what
+was edited, and whether the brand still serves that exact file. The page has two
+modes:
+
+- **This release** lists changes already in the working tree. Accept puts one in
+  the release, ignore keeps it out but saves it as a potential change, and
+  reject returns to the old artwork.
+- **Potential changes** lists proposals that are not in the package yet, from
+  `work/proposals/<id>.json`. Accept adds one, ignore keeps it, and reject drops it.
+
+The page never edits artwork. Sending the review prints a text summary and saves
+it in `work/review/`; apply its decisions with the normal importers. The page's
+files stay in the ignored `work/` folder.
+
+Once every remaining change is accepted, `npm run review:record` writes the
+approved hashes to `sources/reviewed.json`. Commit that file. `release:prepare`,
+locally and in CI, refuses artwork or colours that differ from it. An accepted
+file that changes afterwards needs a new decision.
 
 ## Review an upstream pull request
 

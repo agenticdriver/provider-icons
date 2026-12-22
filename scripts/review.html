@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Logo review</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17191c);--side:light-dark(#f5f6f7,#1d2024);--line:light-dark(#dde0e4,#33373d);--text:light-dark(#1b1e22,#e8eaed);--soft:light-dark(#5c636c,#a2a9b2);--hover:light-dark(#e9ecef,#282c31);--accept:light-dark(#176f3d,#5fcf8d);--ignore:light-dark(#80570a,#e3b454);--reject:light-dark(#b02a30,#ff8b8b);--focus:light-dark(#1f5fd0,#83adff)}
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:grid;grid-template:auto 1fr/290px 1fr;background:var(--bg);color:var(--text);font:14px/1.5 system-ui,sans-serif}
+button,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:5px 12px}
+button:hover{background:var(--hover)}
+:focus-visible{outline:2px solid var(--focus);outline-offset:1px}
+a{color:var(--focus);overflow-wrap:anywhere}
+header{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line)}
+h1{font-size:16px;margin:0}
+#count{color:var(--soft);margin-right:auto;font-variant-numeric:tabular-nums}
+.main{background:var(--text);color:var(--bg);border-color:var(--text)}.main:hover{background:var(--soft)}
+#lists{display:none}
+#modes button[aria-pressed=true]{box-shadow:none}
+nav{overflow:auto;background:var(--side);border-right:1px solid var(--line);padding-bottom:20px}
+nav h2{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;margin:16px 12px 4px}
+nav h2 button{font-size:12px;font-weight:400;padding:2px 8px}
+nav .row{display:grid;grid-template-columns:28px 1fr auto;gap:10px;align-items:center;width:100%;text-align:left;border:0;border-radius:0;background:none;padding:5px 12px}
+nav .row:hover{background:var(--hover)}nav .row[aria-current=true]{background:var(--hover);box-shadow:inset 3px 0 var(--focus)}
+nav .thumb{width:28px;height:28px;background:#fff;border-radius:4px;display:grid;place-items:center}
+nav .thumb img{max-width:20px;max-height:20px}
+.state{font-size:12px;color:var(--soft)}
+[data-s=accept]{color:var(--accept)}[data-s=ignore]{color:var(--ignore)}[data-s=reject]{color:var(--reject)}
+main{overflow:auto;padding:20px 24px 60px}
+.wrap{max-width:1060px}
+.top{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
+.top h2{font-size:24px;line-height:1.2;margin:0}.top code{color:var(--soft);font-size:14px;font-weight:400}
+.why{max-width:75ch;margin:8px 0 0}
+.choices{display:inline-flex}
+.choices button{border-radius:0;margin-left:-1px}.choices button:first-child{border-radius:6px 0 0 6px}.choices button:last-child{border-radius:0 6px 6px 0}
+.choices button[aria-pressed=true]{font-weight:650;background:var(--hover);box-shadow:inset 0 -3px currentColor}
+section{border-top:1px solid var(--line);margin-top:22px;padding-top:14px}
+.ph{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;margin-bottom:10px}
+.ph h3{font-size:15px;margin:0}.ph h3 span{font-weight:400;color:var(--soft)}
+.cmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+figure{margin:0;min-width:0}figcaption{font-size:13px;color:var(--soft);margin-bottom:5px}
+.pair{border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.show{display:flex;align-items:center;gap:18px;height:112px;padding:14px;overflow:hidden}
+.show.l{background:#fff;color:#444}.show.d{background:#111315;color:#bbb}
+.show img{object-fit:contain;object-position:left center;min-width:0}
+.big{height:72px;max-width:calc(100% - 60px)}.small{height:20px;max-width:46px;flex:none}
+.wide .show{flex-direction:column;align-items:flex-start;justify-content:center;gap:10px}.wide .big{height:44px;max-width:100%}.wide .small{height:16px;max-width:100%}
+.none{display:grid;place-items:center;height:224px;color:var(--soft)}
+.hex{font-family:ui-monospace,monospace;font-size:12px;margin-top:6px}.hex i{display:inline-block;width:11px;height:11px;border:1px solid var(--line);border-radius:2px;margin:0 5px 0 0;vertical-align:-1px}.hex span{margin-right:12px;white-space:nowrap}
+.src{margin-top:12px;font-size:13px;display:grid;gap:10px}
+.src dl{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;margin:4px 0 0}.src dt{color:var(--soft)}.src dd{margin:0;overflow-wrap:anywhere}
+.ok{color:var(--accept)}.bad{color:var(--reject);font-weight:600}.meh{color:var(--ignore)}
+.links{display:grid;gap:10px}.links .icons{display:flex;flex-wrap:wrap;gap:8px}
+.links .pair{display:flex}.links .show{height:52px;padding:10px 14px}.links img{height:26px;max-width:130px}
+textarea{width:100%;max-width:75ch;min-height:62px;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 10px;resize:vertical;display:block;margin-top:5px}
+dialog{width:min(860px,94vw);max-height:88dvh;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);padding:18px 20px}
+dialog::backdrop{background:#0008}dialog h2{margin:0 0 6px;font-size:18px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--side);border:1px solid var(--line);border-radius:6px;padding:12px;max-height:52dvh;overflow:auto;font-size:12px}
+.act{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+@media(max-width:820px){body{grid-template:auto 1fr/1fr}#lists{display:block}nav{display:none;border:0}body.list nav{display:block}body.list main{display:none}main{padding:16px}}
+</style>
+<header><h1 id="title"></h1><span id="count" role="status"></span>
+<div class="choices" id="modes" role="group" aria-label="Mode"></div>
+<button id="lists">Show list</button><button id="open" class="main">Finish review</button></header>
+<nav aria-label="Changes"></nav><main tabindex="-1"></main>
+<dialog><h2>Finish review</h2><p id="msg"></p><pre></pre><div class="act"><button id="back">Keep reviewing</button><button id="copy">Copy summary</button><button id="send" class="main">Send review</button></div></dialog>
+<script>
+const data=/*DATA*/null;
+const $=s=>document.querySelector(s),items=[...data.release,...data.potential],decisions=data.decisions;
+const LABEL={accept:'Accept',ignore:'Ignore',reject:'Reject'},DONE={accept:'Accepted',ignore:'Ignored',reject:'Rejected',mixed:'Mixed',null:''};
+const HELP={release:{accept:'Goes into this release',ignore:'Left out of this release, kept as a potential change',reject:'Goes back to the old artwork'},
+  potential:{accept:'Add it to this release',ignore:'Keep it as a potential change',reject:'Drop it'}};
+const el=(tag,props={},...kids)=>{const n=document.createElement(tag);for(const[k,v]of Object.entries(props))k in n?n[k]=v:n.setAttribute(k,v);n.append(...kids.filter(x=>x!=null&&x!==''));return n};
+const mode=i=>i.kind==='Potential changes'?'potential':'release',noteKey=i=>(mode(i)==='potential'?'potential:':'')+i.id;
+const changed=i=>i.parts.filter(p=>p.changed);
+const choice=p=>{const d=decisions.parts[p.key];return d&&d.hash===p.hash?d.choice:null};
+const state=i=>{const s=[...new Set(changed(i).map(choice))];return s.length===1?s[0]:s.includes(null)?null:'mixed'};
+// Artwork is shown only as an image, so nothing inside an SVG can run.
+const uri=(svg,ink)=>{if(!/xmlns=["']http:\/\/www\.w3\.org\/2000\/svg/.test(svg))svg=svg.replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"');
+  const box=svg.match(/viewBox=["'][\s\S]*?([\d.]+)[\s,]+([\d.]+)\s*["']/),head=svg.match(/<svg[^>]*>/)[0];
+  if(box)svg=svg.replace(head,head.replace(/\s(width|height)=["'][^"']*["']/g,'').replace('<svg',`<svg width="${+box[1]/+box[2]*200}" height="200"`));
+  return'data:image/svg+xml,'+encodeURIComponent(svg.replaceAll('currentColor',ink))};
+const img=(svg,ink,cls,alt='')=>el('img',{src:uri(svg,ink),className:cls,alt});
+const pair=(svg,black='#000',white='#fff')=>el('div',{className:'pair'},...[['l',black],['d',white]].map(([k,ink])=>el('div',{className:'show '+k},img(svg,ink,'big'),img(svg,ink,'small'))));
+const fig=(caption,...body)=>el('figure',{},el('figcaption',{},caption),...body);
+const none=text=>el('div',{className:'pair none'},text);
+let view='release',current=data.release.find(i=>state(i)===null)??items[0],timer;
+const post=url=>fetch(url,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(decisions)}).then(async r=>{if(!r.ok)throw Error(await r.text());return r.text()});
+const save=()=>{clearTimeout(timer);timer=setTimeout(()=>post('/save').catch(()=>$('#count').textContent='Not saved: the review server has stopped. Use Finish review, then Copy summary.'),250)};
+function set(parts,value){const same=parts.every(p=>choice(p)===value);for(const p of parts)same?delete decisions.parts[p.key]:decisions.parts[p.key]={choice:value,hash:p.hash};list();detail(true);save()}
+const choices=(parts,m,name,keys)=>el('div',{className:'choices',role:'group','aria-label':'Decision for '+name},...Object.keys(LABEL).map(c=>{
+  const on=parts.every(p=>choice(p)===c);return el('button',{'aria-pressed':on,'data-s':on?c:'',title:HELP[m][c]+(keys?` (${c[0].toUpperCase()})`:''),onclick:()=>set(parts,c)},LABEL[c])}));
+function list(){
+  const parts=items.flatMap(changed),done=parts.filter(choice).length;$('#count').textContent=`${done} of ${parts.length} changes decided`;
+  if(current)view=mode(current);
+  $('#modes').replaceChildren(...[['release','This release'],['potential','Potential changes']].map(([m,name])=>el('button',{'aria-pressed':view===m,disabled:!data[m].length,onclick:()=>go(data[m].find(i=>state(i)===null)??data[m][0])},`${name} (${data[m].length})`)));
+  const kinds=[...new Set(data[view].map(i=>i.kind))];
+  $('nav').replaceChildren(...kinds.flatMap(kind=>{const group=items.filter(i=>i.kind===kind),open=group.flatMap(changed).filter(p=>!choice(p));
+    return[el('h2',{},kind+' ('+group.length+')',open.length&&kind!=='Potential changes'?el('button',{title:'Accepts only what is still undecided in this group',onclick:()=>set(open,'accept')},'Accept rest'):null),
+    ...group.map(i=>{const s=state(i),art=i.parts.find(p=>p.file&&p.changed&&p.after)??i.parts.find(p=>p.after&&p.file)??i.parts.find(p=>p.before&&p.file);
+      return el('button',{className:'row','aria-current':i===current,onclick:()=>go(i)},el('span',{className:'thumb'},img(art.after??art.before,'#000','')),el('span',{},group.some(x=>x!==i&&x.name===i.name)?`${i.name} (${i.id})`:i.name),el('span',{className:'state','data-s':s??''},DONE[s]))})]}));
+}
+function source(s){
+  const dl=el('dl'),row=(k,...v)=>dl.append(el('dt',{},k),el('dd',{},...v)),link=u=>el('a',{href:u,target:'_blank',rel:'noreferrer noopener'},u);
+  if(!s.official){row('Source',link(s.url));row('Taken from',el('span',{className:'meh'},s.owner+', not the brand’s own file'));return el('div',{},dl)}
+  row('Brand page',link(s.page));row('File',link(s.url),s.archivePath&&!s.archive?` → ${s.archivePath} (inside the zip)`:'');
+  if(s.archive)row('Also in',link(s.archive),` → ${s.archivePath}`);
+  if(s.extractedFrom)row('Found in',s.extractedFrom);
+  row('Taken on',s.retrieved);
+  const site=u=>new URL(u).hostname.split('.').slice(-2).join('.');
+  if(site(s.url)!==site(s.page))row('Note',el('span',{className:'meh'},`The file is hosted on ${new URL(s.url).hostname}, not on ${new URL(s.page).hostname}.`));
+  row('Checked now',s.check==='match'?el('span',{className:'ok'},'Matches: the brand still serves exactly this file'):s.check==='changed'?el('span',{className:'bad'},'Different from what the brand serves now'):el('span',{className:'meh'},s.check?`Could not be fetched (${s.problem})`:'Not checked'));
+  row('Our edits',s.steps.length?s.steps.join(' '):'Only the paint: shapes and proportions are the brand’s');
+  row('SHA-256',el('code',{},s.sha256));return el('div',{},s.label.startsWith('Brand ')?el('strong',{},s.label):'',dl)}
+const hexes=c=>el('div',{className:'hex'},...[['black',c?.black],['white',c?.white],['primary',c?.primary]].map(([k,v])=>el('span',{},v?el('i',{style:`background:${v}`}):'',`${k} ${v??(k==='primary'?'none':'pure')}`)));
+function part(i,p){
+  const wide=/Wordmark|Combine|-text/i.test(p.role),mono=i.parts.find(x=>x.file&&x.role==='Icon'),head=el('div',{className:'ph'},el('h3',{},p.role,p.file?el('span',{},' '+p.file):'',p.changed?'':el('span',{},' · unchanged')),p.changed?choices([p],mode(i),p.file??'colours'):'');
+  const cmp=el('div',{className:'cmp'}),old=p.oldSource;
+  if(!p.file){
+    const view=(c,svg)=>c&&svg?[pair(svg,c.black??'#000',c.white??'#fff'),hexes(c)]:[none('No earlier version')];
+    cmp.append(fig('Before',...view(p.before,mono?.before??mono?.after)),fig('After',...view(p.after,mono?.after??mono?.before)));
+    for(const s of p.sources??[])cmp.append(fig('The brand’s own file: '+s.label.toLowerCase(),pair(s.original)));
+  }else if(!p.changed)cmp.append(fig('Now',pair(p.after)));
+  else{cmp.append(fig('Before',p.before?pair(p.before):none('No earlier version')),fig('After',p.after?pair(p.after):none('Removed')));
+    for(const s of p.sources??[])if(s.original)cmp.append(fig('The brand’s original file',pair(s.original)))}
+  return el('section',{className:wide?'wide':''},head,cmp,p.changed?el('div',{className:'src'},...(p.sources??[]).map(source),old?el('div',{},el('dl',{},el('dt',{},'Old version'),el('dd',{},`${old.owner}: `,el('a',{href:old.url,target:'_blank',rel:'noreferrer noopener'},old.url)))):''):'');
+}
+function detail(keep){
+  const i=current,m=$('main'),y=m.scrollTop,area=el('textarea',{id:'note',value:decisions.notes[noteKey(i)]??'',placeholder:'For example: use the tile instead',oninput:e=>{decisions.notes[noteKey(i)]=e.target.value;save()}});
+  m.replaceChildren(el('div',{className:'wrap'},
+    el('div',{className:'top'},el('h2',{},i.name+' ',el('code',{},i.id)),choices(changed(i),mode(i),i.name,true)),
+    i.why?el('p',{className:'why'},i.why):'',...i.parts.filter(p=>p.changed).map(p=>part(i,p)),
+    el('section',{},el('label',{htmlFor:'note'},'Note for '+i.name),area),
+    ...i.parts.filter(p=>!p.changed&&p.file).map(p=>part(i,p)),
+    i.linked.length?el('section',{className:'links'},el('h3',{style:'margin:0;font-size:15px'},'Linked icons'),...i.linked.map(l=>el('div',{},el('div',{},`${l.name} (${l.id})`+(l.changed?' (also changed in this release)':'')),el('div',{className:'icons'},...l.files.map(f=>el('div',{className:'pair',title:f.file},el('div',{className:'show l'},img(f.svg,'#000','')),el('div',{className:'show d'},img(f.svg,'#fff',''))))))) ):''));
+  m.scrollTop=keep?y:0}
+function go(i){current=i;document.body.classList.remove('list');$('#lists').textContent='Show list';list();detail();$('nav [aria-current=true]')?.scrollIntoView({block:'nearest'})}
+$('#lists').onclick=()=>{$('#lists').textContent=document.body.classList.toggle('list')?'Hide list':'Show list'};
+addEventListener('keydown',e=>{if(e.target.matches('textarea')||$('dialog').open||e.ctrlKey||e.metaKey||e.altKey)return;
+  const step={j:1,k:-1}[e.key],c={a:'accept',i:'ignore',r:'reject'}[e.key];
+  if(step){const n=data[view][data[view].indexOf(current)+step];if(n)go(n)}if(c)set(changed(current),c)});
+$('#open').onclick=async()=>{const left=data.release.flatMap(changed).filter(p=>!choice(p)).length;clearTimeout(timer);
+  $('#msg').textContent=left?`${left} changes in this release are still undecided. You can send the review anyway, but the release stays blocked until they are decided.`:'Every change in this release is decided.';
+  try{$('pre').textContent=await post('/summary');$('#send').disabled=false}catch{$('#msg').textContent='The review server has stopped, so this can’t be sent. Run npm run review again; decisions saved earlier are kept.';$('#send').disabled=true}
+  $('dialog').showModal()};
+$('#back').onclick=()=>$('dialog').close();
+$('#copy').onclick=async()=>{await navigator.clipboard.writeText($('pre').textContent);$('#copy').textContent='Copied'};
+$('#send').onclick=async()=>{try{await post('/submit');$('dialog').close();document.body.replaceChildren(el('main',{},el('h2',{},'Review sent'),el('p',{},'You can close this tab. The summary is also saved in work/review/summary.md.')))}catch(e){$('#msg').textContent='Not sent: '+e.message}};
+$('#title').textContent=document.title=data.title;list();if(current)detail();else $('main').textContent='No logo changes since the last release.';
+</script>
+</html>

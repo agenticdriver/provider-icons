@@ -6,6 +6,7 @@ import {tmpdir} from 'node:os';
 import {dirname, join, resolve} from 'node:path';
 import {setTimeout as pause} from 'node:timers/promises';
 import {fileURLToPath} from 'node:url';
+import {checkReviewed} from './review.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const directory = join(root, 'work/release');
@@ -88,6 +89,7 @@ async function verifyPublished(value, wait = false) {
 async function prepare() {
   const value = releaseIdentity(json(join(root, 'package.json')), cleanCommit());
   assert.equal(json(join(root, 'manifest.json')).packageVersion, value.version);
+  checkReviewed();
   run('npm', ['test']);
   run('python3', ['scripts/font_manifest.py']);
   mkdirSync(directory, {recursive: true});

@@ -68,6 +68,8 @@
     "sync:colours": "python3 scripts/sync_colours.py",
     "sync:lobehub-prs": "python3 scripts/sync_lobehub_prs.py",
     "sync:discovery": "python3 scripts/sync_discovery.py",
+    "review": "node scripts/review.mjs",
+    "review:record": "node scripts/review.mjs record",
     "release:prepare": "node scripts/release.mjs prepare",
     "release:verify": "node scripts/release.mjs verify",
     "release:npm": "node scripts/release.mjs publish",

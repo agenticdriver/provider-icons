@@ -26,8 +26,11 @@ for consumers without improving access to this public library.
    `latest` for stable releases or `alpha` for prereleases.
 2. Run `npm run build`; update version-pinned installation examples. For new public
    API, extend the compatibility baseline while preserving its existing entries.
-3. Commit the changes, reconcile with live `origin/main`, and push `main`.
-4. Ensure [Package checks](https://github.com/agenticdriver/provider-icons/actions/workflows/ci.yml) succeeds.
+3. If any logo or brand colour changed, run `npm run review`, apply the decisions,
+   then run `npm run review:record`. Preparation fails without this
+   ([details](../CONTRIBUTING.md#show-every-logo-change)).
+4. Commit the changes, reconcile with live `origin/main`, and push `main`.
+5. Ensure [Package checks](https://github.com/agenticdriver/provider-icons/actions/workflows/ci.yml) succeeds.
 
 For a local candidate, after committing:
 

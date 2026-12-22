@@ -39,10 +39,11 @@ export function renderArtwork(artworks, options = {}, monochromeColours = undefi
   const ink = options.ink;
   if (!['monochrome', 'color'].includes(style) || typeof prefix !== 'string' || !/^[A-Za-z][A-Za-z0-9_-]{0,100}$/.test(prefix)) return undefined;
   if (ink !== undefined && ink !== 'black' && ink !== 'white') return undefined;
+  if (options.theme !== undefined && options.theme !== 'light' && options.theme !== 'dark') return undefined;
   const get = (key, suffix = '') => {
     const entry = Object.hasOwn(artworks, key) ? artworks[key] : undefined;
     const colour = style === 'color' && entry?.color;
-    const svg = entry && (colour ? entry.color : entry.monochrome)?.replaceAll('__AD_ICON__', `${prefix}${suffix}-`);
+    const svg = entry && (colour ? entry.colorThemes?.[options.theme] ?? entry.color : entry.monochrome)?.replaceAll('__AD_ICON__', `${prefix}${suffix}-`);
     // Brand ink scopes to the mark itself; layout chrome keeps currentColor.
     return svg && ink && !colour ? svg.replace(/<svg\b/, `<svg color="${monochromeColours?.[ink] ?? DEFAULT_INK[ink]}"`) : svg;
   };

@@ -29,15 +29,15 @@
   unchanged. Their source links now point to the kits, and CodeRabbit, Deepgram
   and Neuralwatt use their published dark or light ink. Cline's kit uses two
   different near-blacks, so Cline and ClinePass keep pure black and white.
-- Nine more rebranded marks come from their owners' own files: Apertis, Devin,
+- Nine more rebranded marks come from their owners' own files: Apertis (wordmark only), Devin,
   Ghast, Greptile, HopBase (colour icon only), MyShell, n8n, NagaAI and
   OpenRouter. Where a brand publishes its wordmark only inside a lockup (n8n,
   OpenRouter, NagaAI, MyShell and Greptile), the wordmark is that lockup's own
   paths, unchanged. Devin, Ghast and MyShell publish no colour version, so
   their colour icons now match the monochrome mark. Ghast's wordmark and
   HopBase's monochrome icon and wordmark are unchanged, because those brands
-  publish no new ones. All except HopBase publish a dark or light ink, which
-  `ink` now uses.
+  publish no new ones. All except Apertis and HopBase publish a dark or light ink,
+  which `ink` now uses.
 - Mastra and Hedra now use their rebranded symbols and wordmarks, from the
   brands' own files (Mastra's repository and site, Hedra's site and docs). Hedra
   uses its published dark ink.
@@ -52,10 +52,20 @@
   New exports: `Agno` and `SpaceXSI`.
 - Brand colour metadata (`primaryColour`, `colourTheme`) now follows the
   artwork. Where a brand's own kit supplies the colour icon, they hold that
-  icon's colour (Apertis, Greptile, n8n and NagaAI). Where the colour icon has
-  several colours (HopBase), or a kit replaced a logo that has no colour version
+  icon's colour (Greptile, LiteLLM, n8n and NagaAI). Where a kit replaced a logo that has no colour version
   (Cline, Devin, Ghast, Ideogram and MyShell), they are empty instead of
   describing the retired logo.
+- Add colour logos for light and dark backgrounds. Pass `theme: 'light'` or
+  `theme: 'dark'` with the colour style, for the three brands that publish both:
+  OpenRouter (violet, lime), LiteLLM (blue, white) and Helmway (two teals). Their
+  `primaryColours` hold both main colours. Without `theme`, output is unchanged.
+- Add `helmway` (linked to `apertis`), `cognition` (linked to `devin`) and
+  `deepagents` (linked to `langchain`, `langgraph` and `langsmith`), from the
+  brands' own files. New exports: `Helmway`, `Cognition` and `DeepAgents`. Helmway
+  has no wordmark, because its kit draws it with a font.
+- Add wordmarks for Deepgram and LiteLLM, LiteLLM's colour icon, and Greptile's
+  green tile as its `brand` artwork (`Greptile.BrandColor`). OpenRouter's lime
+  colour icon now comes from its own file.
 - Add an optional logo history: `@agenticdriver/provider-icons-history`
   archives logos retired after a rebrand, with the retirement date, reason,
   original source and hashes in `history.json`. Ideogram's previous symbol and

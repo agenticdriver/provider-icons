@@ -51,6 +51,29 @@ def verbatim(source, name, remove):
     return (ET.tostring(root, encoding='unicode') + '\n').encode()
 
 
+def fill_outlines(source, colour):
+    """Replace flat pictures shown through a clip path with that path, painted the picture's one colour.
+
+    Some design tools export a one-colour logo as exact outlines clipping a flat
+    bitmap. The outlines are the logo; they are kept unchanged.
+    """
+    root, own = logo_tree(source)
+    clips = {node.get('id'): node for node in root.iter() if local_tag(node) == 'clipPath'}
+    output = ET.Element(NS + 'svg', {'viewBox': root.attrib['viewBox']})
+    for group in root:
+        if local_tag(group) in DROPPED | {'defs'}:
+            continue
+        reference = own(group).get('clip-path', '')
+        if local_tag(group) != 'g' or [local_tag(child) for child in group] != ['image'] or group.get('transform'):
+            raise ValueError('Expected only clipped pictures')
+        for shape in clips[reference.removeprefix('url(#').removesuffix(')')]:
+            tag = local_tag(shape)
+            if tag not in SHAPES:
+                raise ValueError(f'Unexpected outline: {tag}')
+            ET.SubElement(output, NS + tag, {**{k: v for k, v in shape.attrib.items() if k in GEOMETRY[tag]}, 'fill': paint_hex(colour)})
+    return ET.tostring(output, encoding='unicode')
+
+
 def convert(source, name, style='monochrome', crop=None, knockout=None):
     """Keep a kit file's geometry and viewBox exactly; only its paint changes.
 
@@ -164,7 +187,10 @@ def generate(snapshot):
                     raise ValueError('Only colour files are copied verbatim')
                 assets[file] = verbatim(verified_content(entry), brand['name'], set(entry['remove']))
             else:
-                assets[file] = convert(verified_content(entry), brand['name'], entry.get('style', 'monochrome'),
+                source = verified_content(entry)
+                if 'outlineFill' in entry:
+                    source = fill_outlines(source, entry['outlineFill'])
+                assets[file] = convert(source, brand['name'], entry.get('style', 'monochrome'),
                                        entry.get('crop'), entry.get('knockout'))
     for data in assets.values():
         inline(data.decode())
@@ -172,7 +198,11 @@ def generate(snapshot):
 
 
 def sync(check=False):
-    assets = generate(json.loads(SOURCE.read_text()))
+    snapshot = json.loads(SOURCE.read_text())
+    assets = generate(snapshot)
+    # The same mark from its owner's file corrects an earlier copy; nothing is retired.
+    corrected = {file for brand in snapshot['brands'].values() for file, entry in brand.get('files', {}).items()
+                 if entry.get('corrects', '').strip()}
     provenance_path = ROOT / 'provenance.json'
     provenance = json.loads(provenance_path.read_text())
     managed = provenance.get('official', {}).get('files', {})
@@ -191,7 +221,7 @@ def sync(check=False):
             # Taking over a file retires its previous artwork, which must be archived first.
             if hashlib.sha256(target.read_bytes()).hexdigest() != owner[name]:
                 raise ValueError(f'Refusing to take over modified artwork: {name}')
-            if (name, owner[name]) not in archived:
+            if name not in corrected and (name, owner[name]) not in archived:
                 raise ValueError(f'Archive the retired {name} first: scripts/archive_artwork.py')
             if not check:
                 del owner[name]

@@ -86,6 +86,26 @@ The [official-source colour audit](https://github.com/agenticdriver/provider-ico
 brand guides, press kits, artwork colourways and unresolved entries across the
 catalogue. Its dated research data is separate from the released colour metadata.
 
+### Light and dark colour logos
+
+Some brands publish one colour logo for light backgrounds and another for dark
+ones, such as OpenRouter's violet and lime. Pass `theme` with the background the
+icon sits on:
+
+```tsx
+<OpenRouter.Color theme="light" />
+```
+
+```js
+providerIconSvg('openrouter', {style: 'color', theme: 'dark'});
+providerIconTheme('openrouter').primaryColours; // {light: '#7624F4', dark: '#C8FF00'}
+```
+
+`theme` also applies to colour wordmarks, `avatar` and `combine`. It changes
+nothing for monochrome artwork or for brands with one colour logo, and without it
+the default colour logo is used. The files are listed by artwork under
+`colorThemes` in the manifest; `primaryColours` is absent for other brands.
+
 ## JavaScript
 
 ```js

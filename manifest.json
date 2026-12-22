@@ -817,21 +817,19 @@
       "name": "Apertis",
       "monochrome": "apertis.svg",
       "alternatives": [
-        "apertis"
+        "apertis",
+        "helmway"
       ],
       "fullName": "Apertis",
       "category": "provider",
       "searchTerms": [
         "Apertis"
       ],
-      "upstreamUrl": "https://apertis.ai/brand",
+      "upstreamUrl": "https://apertis.ai/",
       "primaryColour": "#0D9488",
       "colourTheme": [
         "#0D9488"
       ],
-      "monochromeColours": {
-        "black": "#111318"
-      },
       "color": "apertis-color.svg",
       "artworks": {
         "text": {
@@ -2119,6 +2117,28 @@
         }
       }
     },
+    "cognition": {
+      "name": "Cognition",
+      "monochrome": "cognition.svg",
+      "alternatives": [
+        "devin",
+        "cognition"
+      ],
+      "searchTerms": [
+        "Cognition"
+      ],
+      "upstreamUrl": "https://devin.ai/brand",
+      "colourTheme": [],
+      "monochromeColours": {
+        "black": "#0D0D09",
+        "white": "#F2F2F2"
+      },
+      "artworks": {
+        "text": {
+          "monochrome": "cognition-text.svg"
+        }
+      }
+    },
     "cogvideo": {
       "name": "CogVideo",
       "monochrome": "cogvideo.svg",
@@ -2654,6 +2674,28 @@
         }
       }
     },
+    "deepagents": {
+      "name": "Deep Agents",
+      "monochrome": "deepagents.svg",
+      "alternatives": [
+        "langchain",
+        "langgraph",
+        "langsmith",
+        "deepagents"
+      ],
+      "fullName": "Deep Agents (LangChain)",
+      "searchTerms": [
+        "Deep Agents"
+      ],
+      "upstreamUrl": "https://www.langchain.com/brand-assets",
+      "colourTheme": [],
+      "color": "deepagents-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "deepagents-text.svg"
+        }
+      }
+    },
     "deepai": {
       "name": "DeepAI",
       "monochrome": "deepai.svg",
@@ -2713,6 +2755,11 @@
       "monochromeColours": {
         "black": "#1D1D1D",
         "white": "#FCFAF8"
+      },
+      "artworks": {
+        "text": {
+          "monochrome": "deepgram-text.svg"
+        }
       }
     },
     "deepinfra": {
@@ -2821,7 +2868,8 @@
       "name": "Devin",
       "monochrome": "devin.svg",
       "alternatives": [
-        "devin"
+        "devin",
+        "cognition"
       ],
       "fullName": "Devin",
       "category": "application",
@@ -4072,6 +4120,10 @@
       "artworks": {
         "text": {
           "monochrome": "greptile-text.svg"
+        },
+        "brand": {
+          "color": "greptile-brand-color.svg",
+          "monochrome": "greptile-brand.svg"
         }
       }
     },
@@ -4273,6 +4325,36 @@
       "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-helmcode.svg",
       "colourTheme": []
     },
+    "helmway": {
+      "name": "Helmway",
+      "monochrome": "helmway.svg",
+      "alternatives": [
+        "apertis",
+        "helmway"
+      ],
+      "searchTerms": [
+        "Helmway"
+      ],
+      "upstreamUrl": "https://apertis.ai/brand",
+      "primaryColour": "#0D9488",
+      "colourTheme": [
+        "#0D9488"
+      ],
+      "primaryColours": {
+        "light": "#0D9488",
+        "dark": "#14B8A6"
+      },
+      "colorThemes": {
+        "icon": {
+          "light": "helmway-color.svg",
+          "dark": "helmway-color-dark.svg"
+        }
+      },
+      "monochromeColours": {
+        "black": "#111318"
+      },
+      "color": "helmway-color.svg"
+    },
     "hermesagent": {
       "name": "Hermes Agent",
       "monochrome": "hermesagent.svg",
@@ -4330,7 +4412,10 @@
         "HopBase"
       ],
       "upstreamUrl": "https://hop-base.com/",
-      "colourTheme": [],
+      "primaryColour": "#C45100",
+      "colourTheme": [
+        "#C45100"
+      ],
       "color": "hopbase-color.svg",
       "artworks": {
         "text": {
@@ -5203,7 +5288,10 @@
       "name": "LangChain",
       "monochrome": "langchain.svg",
       "alternatives": [
-        "langchain"
+        "langchain",
+        "langgraph",
+        "langsmith",
+        "deepagents"
       ],
       "fullName": "LangChain",
       "category": "application",
@@ -5261,7 +5349,10 @@
       "name": "LangGraph",
       "monochrome": "langgraph.svg",
       "alternatives": [
-        "langgraph"
+        "langchain",
+        "langgraph",
+        "langsmith",
+        "deepagents"
       ],
       "fullName": "LangGraph (LangChain)",
       "category": "application",
@@ -5282,7 +5373,10 @@
       "name": "LangSmith",
       "monochrome": "langsmith.svg",
       "alternatives": [
-        "langsmith"
+        "langchain",
+        "langgraph",
+        "langsmith",
+        "deepagents"
       ],
       "fullName": "LangSmith (LangChain)",
       "category": "application",
@@ -5439,7 +5533,31 @@
         "LiteLLM"
       ],
       "upstreamUrl": "https://www.litellm.ai/brand-assets",
-      "colourTheme": []
+      "primaryColour": "#0117BE",
+      "colourTheme": [
+        "#0117BE"
+      ],
+      "primaryColours": {
+        "light": "#0117BE",
+        "dark": "#FFFFFF"
+      },
+      "colorThemes": {
+        "icon": {
+          "light": "litellm-color.svg",
+          "dark": "litellm-color-dark.svg"
+        },
+        "text": {
+          "light": "litellm-text-color.svg",
+          "dark": "litellm-text-color-dark.svg"
+        }
+      },
+      "color": "litellm-color.svg",
+      "artworks": {
+        "text": {
+          "color": "litellm-text-color.svg",
+          "monochrome": "litellm-text.svg"
+        }
+      }
     },
     "lithosai": {
       "name": "LithosAI",
@@ -7054,6 +7172,16 @@
       "colourTheme": [
         "#C8FF00"
       ],
+      "primaryColours": {
+        "light": "#7624F4",
+        "dark": "#C8FF00"
+      },
+      "colorThemes": {
+        "icon": {
+          "light": "openrouter-color-light.svg",
+          "dark": "openrouter-color.svg"
+        }
+      },
       "monochromeColours": {
         "black": "#03080A",
         "white": "#FCFCFE"

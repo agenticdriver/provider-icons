@@ -5,31 +5,13 @@
       {
         "retired": "2026-12-21",
         "name": "Apertis",
-        "reason": "Rebrand: Apertis replaced this A mark with its control-aperture mark (apertis.ai/brand) and redrew its wordmark (apertis.ai header).",
+        "reason": "Rebrand: Apertis redrew its wordmark (apertis.ai header).",
         "files": {
-          "icon": {
-            "monochrome": "apertis/2026-12-21/apertis.svg",
-            "color": "apertis/2026-12-21/apertis-color.svg"
-          },
           "text": {
             "monochrome": "apertis/2026-12-21/apertis-text.svg"
           }
         },
         "sources": {
-          "apertis.svg": {
-            "provenance": "lobehub",
-            "repository": "https://github.com/lobehub/lobe-icons",
-            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
-            "path": "packages/static-svg/icons/apertis.svg",
-            "sha256": "7e98c1d7ff54bfa567d9a5577f68b10bbe933a62d23b8c742e9895a3a5cdd58b"
-          },
-          "apertis-color.svg": {
-            "provenance": "lobehub",
-            "repository": "https://github.com/lobehub/lobe-icons",
-            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
-            "path": "packages/static-svg/icons/apertis-color.svg",
-            "sha256": "9368f1adbcf3b3e18b96c35b085132232aa6c63bde9f72d5aa514739e1ae2e95"
-          },
           "apertis-text.svg": {
             "provenance": "lobehub",
             "repository": "https://github.com/lobehub/lobe-icons",

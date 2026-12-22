@@ -63,6 +63,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--side);border:1p
 </style>
 <header><h1 id="title"></h1><span id="count" role="status"></span>
 <div class="choices" id="modes" role="group" aria-label="Mode"></div>
+<label><input type="checkbox" id="left"> Undecided only</label>
 <button id="lists">Show list</button><button id="open" class="main">Finish review</button></header>
 <nav aria-label="Changes"></nav><main tabindex="-1"></main>
 <dialog><h2>Finish review</h2><p id="msg"></p><pre></pre><div class="act"><button id="back">Keep reviewing</button><button id="copy">Copy summary</button><button id="send" class="main">Send review</button></div></dialog>
@@ -97,8 +98,8 @@ function list(){
   if(current)view=mode(current);
   $('#modes').replaceChildren(...[['release','This release'],['potential','Potential changes']].map(([m,name])=>el('button',{'aria-pressed':view===m,disabled:!data[m].length,onclick:()=>go(data[m].find(i=>state(i)===null)??data[m][0])},`${name} (${data[m].length})`)));
   const kinds=[...new Set(data[view].map(i=>i.kind))];
-  $('nav').replaceChildren(...kinds.flatMap(kind=>{const group=items.filter(i=>i.kind===kind),open=group.flatMap(changed).filter(p=>!choice(p));
-    return[el('h2',{},kind+' ('+group.length+')',open.length&&kind!=='Potential changes'?el('button',{title:'Accepts only what is still undecided in this group',onclick:()=>set(open,'accept')},'Accept rest'):null),
+  $('nav').replaceChildren(...kinds.flatMap(kind=>{const group=items.filter(i=>i.kind===kind&&(!$('#left').checked||i===current||changed(i).some(p=>!choice(p)))),open=group.flatMap(changed).filter(p=>!choice(p));
+    if(!group.length)return[];return[el('h2',{},kind+' ('+group.length+')',open.length&&kind!=='Potential changes'?el('button',{title:'Accepts only what is still undecided in this group',onclick:()=>set(open,'accept')},'Accept rest'):null),
     ...group.map(i=>{const s=state(i),art=i.parts.find(p=>p.file&&p.changed&&p.after)??i.parts.find(p=>p.after&&p.file)??i.parts.find(p=>p.before&&p.file);
       return el('button',{className:'row','aria-current':i===current,onclick:()=>go(i)},el('span',{className:'thumb'},img(art.after??art.before,'#000','')),el('span',{},group.some(x=>x!==i&&x.name===i.name)?`${i.name} (${i.id})`:i.name),el('span',{className:'state','data-s':s??''},DONE[s]))})]}));
 }
@@ -114,7 +115,7 @@ function source(s){
   row('Checked now',s.check==='match'?el('span',{className:'ok'},'Matches: the brand still serves exactly this file'):s.check==='changed'?el('span',{className:'bad'},'Different from what the brand serves now'):el('span',{className:'meh'},s.check?`Could not be fetched (${s.problem})`:'Not checked'));
   row('Our edits',s.steps.length?s.steps.join(' '):'Only the paint: shapes and proportions are the brand’s');
   row('SHA-256',el('code',{},s.sha256));return el('div',{},s.label.startsWith('Brand ')?el('strong',{},s.label):'',dl)}
-const hexes=c=>el('div',{className:'hex'},...[['black',c?.black],['white',c?.white],['primary',c?.primary]].map(([k,v])=>el('span',{},v?el('i',{style:`background:${v}`}):'',`${k} ${v??(k==='primary'?'none':'pure')}`)));
+const hexes=c=>el('div',{className:'hex'},...[['black',c?.black],['white',c?.white],['primary',c?.primary],...Object.entries(c?.primaries??{}).map(([k,v])=>['on '+k,v])].map(([k,v])=>el('span',{},v?el('i',{style:`background:${v}`}):'',`${k} ${v??(k==='primary'?'none':'pure')}`)));
 function part(i,p){
   const wide=/Wordmark|Combine|-text/i.test(p.role),mono=i.parts.find(x=>x.file&&x.role==='Icon'),head=el('div',{className:'ph'},el('h3',{},p.role,p.file?el('span',{},' '+p.file):'',p.changed?'':el('span',{},' · unchanged')),p.changed?choices([p],mode(i),p.file??'colours'):'');
   const cmp=el('div',{className:'cmp'}),old=p.oldSource;
@@ -140,11 +141,12 @@ function go(i){current=i;document.body.classList.remove('list');$('#lists').text
 $('#lists').onclick=()=>{$('#lists').textContent=document.body.classList.toggle('list')?'Hide list':'Show list'};
 addEventListener('keydown',e=>{if(e.target.matches('textarea')||$('dialog').open||e.ctrlKey||e.metaKey||e.altKey)return;
   const step={j:1,k:-1}[e.key],c={a:'accept',i:'ignore',r:'reject'}[e.key];
-  if(step){const n=data[view][data[view].indexOf(current)+step];if(n)go(n)}if(c)set(changed(current),c)});
+  if(step){const shown=data[view].filter(i=>i===current||!$('#left').checked||changed(i).some(p=>!choice(p))),n=shown[shown.indexOf(current)+step];if(n)go(n)}if(c)set(changed(current),c)});
 $('#open').onclick=async()=>{const left=data.release.flatMap(changed).filter(p=>!choice(p)).length;clearTimeout(timer);
   $('#msg').textContent=left?`${left} changes in this release are still undecided. You can send the review anyway, but the release stays blocked until they are decided.`:'Every change in this release is decided.';
   try{$('pre').textContent=await post('/summary');$('#send').disabled=false}catch{$('#msg').textContent='The review server has stopped, so this can’t be sent. Run npm run review again; decisions saved earlier are kept.';$('#send').disabled=true}
   $('dialog').showModal()};
+$('#left').onchange=list;$('#left').checked=items.flatMap(changed).some(choice);
 $('#back').onclick=()=>$('dialog').close();
 $('#copy').onclick=async()=>{await navigator.clipboard.writeText($('pre').textContent);$('#copy').textContent='Copied'};
 $('#send').onclick=async()=>{try{await post('/submit');$('dialog').close();document.body.replaceChildren(el('main',{},el('h2',{},'Review sent'),el('p',{},'You can close this tab. The summary is also saved in work/review/summary.md.')))}catch(e){$('#msg').textContent='Not sent: '+e.message}};

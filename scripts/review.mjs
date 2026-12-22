@@ -26,13 +26,16 @@ const git = (...args) => execFileSync('git', args, {cwd: root, encoding: 'utf8',
 /** Every SVG an icon ships, by the role it plays. */
 export function iconFiles(entry) {
   const files = [];
-  const add = (artwork, value) => {
+  const add = (artwork, value, key) => {
     if (value.monochrome) files.push({file: value.monochrome, role: artwork});
     if (value.color) files.push({file: value.color, role: `${artwork}, colour`});
+    for (const [theme, file] of Object.entries(entry.colorThemes?.[key] ?? {})) {
+      if (file !== value.color) files.push({file, role: `${artwork}, colour for ${theme} backgrounds`});
+    }
   };
-  add('Icon', entry);
+  add('Icon', entry, 'icon');
   for (const [artwork, value] of Object.entries(entry.artworks ?? {})) {
-    add(artwork === 'text' ? 'Wordmark' : artwork[0].toUpperCase() + artwork.slice(1), value);
+    add(artwork === 'text' ? 'Wordmark' : artwork[0].toUpperCase() + artwork.slice(1), value, artwork);
   }
   return files;
 }
@@ -40,6 +43,7 @@ export function iconFiles(entry) {
 export const colours = entry => ({
   black: entry?.monochromeColours?.black ?? null, white: entry?.monochromeColours?.white ?? null,
   primary: entry?.primaryColour ?? null, theme: entry?.colourTheme ?? [],
+  ...(entry?.primaryColours && {primaries: entry.primaryColours}),
 });
 
 /** A catalogue is {icons, read(file)}. Its artwork is every shipped SVG plus each icon's colours. */
@@ -113,6 +117,7 @@ export function officialSource(brand, entry, label) {
   const steps = [];
   if (entry.crop) steps.push(`Cropped. ${entry.crop.reason}`);
   if (entry.knockout) steps.push(`Cut the ${entry.knockout} shapes out of the ink. ${entry.reason ?? ''}`.trim());
+  if (entry.outlineFill) steps.push(entry.reason);
   if (entry.remove?.length) steps.push(`Removed ${entry.remove.join(', ')}. ${entry.reason ?? ''}`.trim());
   return {label, official: true, page: brand.page, retrieved: brand.retrieved, url: entry.url, archivePath: entry.archivePath,
     archive: entry.archivePath && brand.archive?.url,
@@ -224,7 +229,8 @@ function potentialItems(tree) {
 const CHECKS = {match: 'the brand still serves this exact file', changed: 'DIFFERENT from what the brand serves now',
   unreachable: 'could not be re-checked'};
 
-const describe = value => value ? ['black', 'white', 'primary'].map(key => `${key} ${value[key] ?? (key === 'primary' ? 'none' : 'pure')}`).join(', ') : 'nothing';
+const describe = value => value ? ['black', 'white', 'primary'].map(key => `${key} ${value[key] ?? (key === 'primary' ? 'none' : 'pure')}`)
+  .concat(Object.entries(value.primaries ?? {}).map(([theme, colour]) => `primary on ${theme} ${colour}`)).join(', ') : 'nothing';
 
 export function summary({title, release, potential}, decisions) {
   const lines = [`# ${title}`, ''];

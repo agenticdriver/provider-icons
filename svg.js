@@ -11,6 +11,7 @@ export function providerIconSvg(provider, options = {}) {
     const entry = providerIcons[resolved.id];
     const files = {icon: entry, ...entry.artworks};
     const artworks = Object.fromEntries(Object.entries(files).map(([key, value]) =>
-        [key, Object.fromEntries(['monochrome', 'color'].filter(style => value[style]).map(style => [style, svg[value[style]]]))]));
+        [key, {...Object.fromEntries(['monochrome', 'color'].filter(style => value[style]).map(style => [style, svg[value[style]]])),
+            colorThemes: entry.colorThemes?.[key] && Object.fromEntries(Object.entries(entry.colorThemes[key]).map(([theme, file]) => [theme, svg[file]]))}]));
     return renderArtwork(artworks, options, entry.monochromeColours);
 }

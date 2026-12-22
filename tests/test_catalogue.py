@@ -7,12 +7,12 @@ import unittest
 import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from build import ROOT, inline, kit_fill, monochrome_colours, single_ink
+from build import ROOT, colour_file_themes, inline, kit_fill, monochrome_colours, single_ink
 from sync_lobehub import plan
 from sync_lobehub_prs import sync, verified_files, adjust_geometry
 from discovery import discovery_metadata, documentation_metadata
 from sync_inspiration import sync as sync_inspiration, generate as inspiration_assets
-from sync_official import sync as sync_official, generate as official_assets, convert as convert_kit, verbatim
+from sync_official import sync as sync_official, generate as official_assets, convert as convert_kit, verbatim, fill_outlines
 import build_history
 
 
@@ -85,7 +85,7 @@ class CatalogueTests(unittest.TestCase):
         self.assertEqual(manifest['icons']['ideogram']['monochromeColours'], {'black': '#232425', 'white': '#FFF9F4'})
         # A kit that replaces the colour artwork replaces its theme; a retired logo's colours never remain.
         self.assertEqual((manifest['icons']['n8n']['primaryColour'], manifest['icons']['n8n']['colourTheme']), ('#FF91AC', ['#FF91AC']))
-        for id in ('ideogram', 'devin', 'hopbase'):
+        for id in ('ideogram', 'devin'):
             self.assertNotIn('primaryColour', manifest['icons'][id], id)
             self.assertEqual(manifest['icons'][id]['colourTheme'], [], id)
         self.assertEqual(manifest['icons']['openrouter']['primaryColour'], '#C8FF00')  # Colour icon not replaced.
@@ -171,6 +171,27 @@ class CatalogueTests(unittest.TestCase):
         names = (ROOT / 'react-names.js').read_text()
         self.assertIn('"agno":"Agno"', names)
         self.assertIn('"spacexsi":"SpaceXSI"', names)
+
+    def test_light_and_dark_colour_files_and_kept_themes(self):
+        manifest = json.loads((ROOT / 'manifest.json').read_text())['icons']
+        self.assertEqual(manifest['hopbase']['primaryColour'], '#C45100')  # Kept on purpose, with a reason.
+        self.assertEqual(manifest['openrouter']['primaryColour'], '#C8FF00')  # The default is unchanged.
+        self.assertEqual(manifest['openrouter']['primaryColours'], {'light': '#7624F4', 'dark': '#C8FF00'})
+        self.assertEqual(manifest['openrouter']['colorThemes']['icon'], {'light': 'openrouter-color-light.svg', 'dark': 'openrouter-color.svg'})
+        self.assertEqual(manifest['litellm']['colorThemes']['text']['dark'], 'litellm-text-color-dark.svg')
+        self.assertNotIn('primaryColours', manifest['claude'])
+        self.assertEqual(colour_file_themes('x', {'x-color.svg'}), {})
+        with self.assertRaises(ValueError):
+            colour_file_themes('x', {'x-color.svg', 'x-color-light.svg', 'x-color-dark.svg'})
+
+    def test_clipped_flat_pictures_become_their_own_outlines(self):
+        source = ('<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 9 9"><defs>'
+                  '<clipPath id="a"><path d="M0 0H9V9Z"/></clipPath></defs><g clip-path="url(#a)"><image xlink:href="data:x"/></g>{}</svg>')
+        result = convert_kit(fill_outlines(source.format(''), '#0117BE'), 'X', 'color').decode()
+        self.assertIn('<path d="M0 0H9V9Z" fill="#0117BE" />', result)
+        self.assertNotIn('image', result)
+        with self.assertRaises(ValueError):
+            fill_outlines(source.format('<path d="M0 0H1Z"/>'), '#0117BE')
 
     def test_kit_takeover_requires_the_retired_artwork_in_history(self):
         sync_official(check=True)

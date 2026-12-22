@@ -64,6 +64,12 @@ test('manifest v1 retains the documented field shapes for native consumers', () 
     for (const field of ['fullName', 'primaryColour', 'upstreamUrl']) {
       if (field in entry) assert.equal(typeof entry[field], 'string', field);
     }
+    assert.equal('colorThemes' in entry, 'primaryColours' in entry);
+    for (const [artwork, pair] of Object.entries(entry.colorThemes ?? {})) {
+      const base = artwork === 'icon' ? entry : entry.artworks[artwork];
+      assert.deepEqual(Object.keys(pair).sort(), ['dark', 'light']);
+      assert.ok(Object.values(pair).includes(base.color), 'The default colour file is one of the pair');
+    }
     if ('monochromeColours' in entry) {
       const inks = Object.keys(entry.monochromeColours);
       assert.ok(inks.length && inks.every(ink => ['black', 'white'].includes(ink)));

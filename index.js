@@ -8,6 +8,8 @@ export const providerIcons = Object.freeze(Object.fromEntries(Object.entries(cat
     return [id, Object.freeze({...entry,
         alternatives: Object.freeze([...entry.alternatives]),
         ...(artworks && {artworks}),
+        ...(entry.primaryColours && {primaryColours: Object.freeze({...entry.primaryColours}), colorThemes: Object.freeze(Object.fromEntries(
+            Object.entries(entry.colorThemes).map(([artwork, files]) => [artwork, Object.freeze({...files})])))}),
         ...(entry.monochromeColours && {monochromeColours: Object.freeze({...entry.monochromeColours})}),
         searchTerms: Object.freeze([...entry.searchTerms]), colourTheme: palette, colorTheme: palette, colorPrimary: entry.primaryColour})];
 })));
@@ -54,8 +56,9 @@ export function resolveProviderIcon(provider, options = {}) {
     if (!files) return undefined;
     const style = options.style ?? 'monochrome';
     if (!['monochrome', 'color'].includes(style)) return undefined;
+    if (options.theme !== undefined && !['light', 'dark'].includes(options.theme)) return undefined;
     const actualStyle = style === 'color' && files.color ? 'color' : 'monochrome';
-    return {id: alternative, name: icon.name, file: files[actualStyle], style: actualStyle, artwork,
+    return {id: alternative, name: icon.name, file: actualStyle === 'color' && icon.colorThemes?.[artwork]?.[options.theme] || files[actualStyle], style: actualStyle, artwork,
         requestedStyle: style, alternatives: [...base.alternatives]};
 }
 
@@ -70,6 +73,6 @@ export {providerIconComponentNames} from './react-names.js';
 export function providerIconTheme(provider) {
     const resolved = resolveProviderIcon(provider);
     if (!resolved) return undefined;
-    const {primaryColour, colorPrimary, colourTheme, colorTheme, monochromeColours} = providerIcons[resolved.id];
-    return Object.freeze({primaryColour, colorPrimary, colourTheme, colorTheme, monochromeColours});
+    const {primaryColour, colorPrimary, colourTheme, colorTheme, monochromeColours, primaryColours} = providerIcons[resolved.id];
+    return Object.freeze({primaryColour, colorPrimary, colourTheme, colorTheme, monochromeColours, primaryColours});
 }

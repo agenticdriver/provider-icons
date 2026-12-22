@@ -58,6 +58,14 @@ Where a brand publishes no colour version, list its monochrome file under the
 `-color` name too, so colour requests show the current mark. The build derives
 the brand colour metadata from the kit's colour file (its one fill, or none),
 so a replaced logo never keeps its old colours.
+Where a brand publishes one colour logo for light backgrounds and another for
+dark ones, keep the default under `-color` and add the other as `-color-light` or
+`-color-dark`. `<id>-brand` and `<id>-brand-color` add an alternate mark, such as
+an app tile. `outlineFill` handles a file that shows flat one-colour pictures
+through exact outlines: the outlines are kept and painted that colour. Add
+`corrects`, with a reason, to a file that replaces another source's copy of the
+same logo, so it needs no archive. `keepTheme`, with a reason, keeps the existing
+brand colours when the new colour icon has several.
 If the files replace a retired logo, archive it first (see below), then replay:
 
 ```sh

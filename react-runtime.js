@@ -22,8 +22,8 @@ export function createReactIcon(render, displayName) {
   const Component = forwardRef(function Icon({size = 24, mode = 'monochrome', prefix, style, children: _children, dangerouslySetInnerHTML: _html, ...props}, ref) {
     const id = useId();
     const instancePrefix = prefix ?? `ad-react-${Array.from(id, char => char.codePointAt(0).toString(16)).join('-')}`;
-    const {provider, variant, artwork, ink, ...attributes} = props;
-    const svg = render(provider, {size, style: mode, prefix: instancePrefix, variant, artwork, ink});
+    const {provider, variant, artwork, ink, theme, ...attributes} = props;
+    const svg = render(provider, {size, style: mode, prefix: instancePrefix, variant, artwork, ink, theme});
     if (!svg) return null;
     const original = rootAttributes(svg);
     const labelled = Boolean(attributes['aria-label'] || attributes['aria-labelledby']);
@@ -67,6 +67,7 @@ export function createNamedIcon(name, artworks, theme = {}) {
     colorPrimary: {value: theme.primaryColour ?? undefined, enumerable: true},
     colourTheme: {value: palette, enumerable: true},
     colorTheme: {value: palette, enumerable: true},
+    primaryColours: {value: theme.primaryColours && Object.freeze({...theme.primaryColours}), enumerable: true},
     monochromeColours: {value: theme.monochromeColours && Object.freeze({...theme.monochromeColours}), enumerable: true},
   });
   return Icon;

@@ -62,6 +62,27 @@ test('sized layouts retain real wordmark proportions and reject unavailable/inva
   assertReferences(first + second);
 });
 
+test('a theme picks the colour logo made for that background', () => {
+  const colour = options => providerIconSvg('openrouter', {style: 'color', ...options});
+  assert.match(colour({}), /#C8FF00/);
+  assert.equal(colour({theme: 'dark', prefix: 'p'}), colour({prefix: 'p'}));
+  assert.match(colour({theme: 'light'}), /#7624F4/);
+  assert.match(colour({theme: 'light', artwork: 'avatar'}), /#7624F4/);
+  assert.equal(colour({theme: 'sepia'}), undefined);
+  assert.equal(providerIconSvg('openrouter', {theme: 'light', prefix: 'p'}), providerIconSvg('openrouter', {prefix: 'p'}), 'Monochrome ignores it');
+  assert.equal(providerIconSvg('claude', {style: 'color', theme: 'light', prefix: 'p'}), providerIconSvg('claude', {style: 'color', prefix: 'p'}));
+  const combined = providerIconSvg('litellm', {style: 'color', artwork: 'combine', theme: 'dark'});
+  assert.match(combined, /#FFFFFF/);
+  assert.doesNotMatch(combined, /#0117BE/, 'The wordmark follows the theme too');
+  assert.deepEqual(components.OpenRouter.primaryColours, {light: '#7624F4', dark: '#C8FF00'});
+  assert.deepEqual(providerIconTheme('openrouter').primaryColours, components.OpenRouter.primaryColours);
+  for (const [theme, expected] of [['light', /#7624F4/], ['dark', /#C8FF00/]]) {
+    const markup = renderToStaticMarkup(React.createElement(components.OpenRouter.Color, {theme}));
+    assert.match(markup, expected);
+    assert.doesNotMatch(markup, /theme=/);
+  }
+});
+
 test('brand ink colours monochrome marks only when asked', () => {
   const inks = node => [...node.querySelectorAll('svg')].concat(node.matches('svg') ? [node] : [])
     .map(svg => svg.getAttribute('color')).filter(Boolean);

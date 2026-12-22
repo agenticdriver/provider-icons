@@ -40,8 +40,8 @@ test('every SVG is discoverable, including wordmarks, and has isolated local ref
   for (const [id, entry] of Object.entries(providerIcons)) {
     assert.ok(!Object.hasOwn(providerAliases, id), `Alias shadows ${id}`);
     for (const artwork of ['icon', ...Object.keys(entry.artworks ?? {})]) {
-      for (const style of ['color', 'monochrome']) {
-        const options = {style, artwork, prefix: 'coverage'};
+      for (const [style, theme] of [['color'], ['color', 'light'], ['color', 'dark'], ['monochrome']]) {
+        const options = {style, artwork, theme, prefix: 'coverage'};
         const resolved = resolveProviderIcon(id, options);
         assert.equal(resolved.id, id);
         assert.equal(resolved.artwork, artwork);

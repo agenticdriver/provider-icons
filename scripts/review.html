@@ -55,6 +55,7 @@ figure{margin:0;min-width:0}figcaption{font-size:13px;color:var(--soft);margin-b
 .links{display:grid;gap:10px}.links .icons{display:flex;flex-wrap:wrap;gap:8px}
 .links .pair{display:flex}.links .show{height:52px;padding:10px 14px}.links img{height:26px;max-width:130px}
 textarea{width:100%;max-width:75ch;min-height:62px;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 10px;resize:vertical;display:block;margin-top:5px}
+#next{position:fixed;right:24px;bottom:20px;display:flex;align-items:center;gap:8px;padding:10px 10px 10px 16px;background:var(--bg);border:1px solid var(--line);border-radius:8px;box-shadow:0 4px 16px #0003;font-variant-numeric:tabular-nums}#next[hidden]{display:none}#in{margin-right:8px}
 dialog{width:min(860px,94vw);max-height:88dvh;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);padding:18px 20px}
 dialog::backdrop{background:#0008}dialog h2{margin:0 0 6px;font-size:18px}
 pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--side);border:1px solid var(--line);border-radius:6px;padding:12px;max-height:52dvh;overflow:auto;font-size:12px}
@@ -66,6 +67,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--side);border:1p
 <label><input type="checkbox" id="left"> Undecided only</label>
 <button id="lists">Show list</button><button id="open" class="main">Finish review</button></header>
 <nav aria-label="Changes"></nav><main tabindex="-1"></main>
+<div id="next" hidden><span id="in"></span><button id="stay" title="Stay on this icon (S or Esc)">Stay</button><button id="now" class="main">Go now</button></div>
 <dialog><h2>Finish review</h2><p id="msg"></p><pre></pre><div class="act"><button id="back">Keep reviewing</button><button id="copy">Copy summary</button><button id="send" class="main">Send review</button></div></dialog>
 <script>
 const data=/*DATA*/null;
@@ -90,7 +92,7 @@ const none=text=>el('div',{className:'pair none'},text);
 let view='release',current=data.release.find(i=>state(i)===null)??items[0],timer;
 const post=url=>fetch(url,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(decisions)}).then(async r=>{if(!r.ok)throw Error(await r.text());return r.text()});
 const save=()=>{clearTimeout(timer);timer=setTimeout(()=>post('/save').catch(()=>$('#count').textContent='Not saved: the review server has stopped. Use Finish review, then Copy summary.'),250)};
-function set(parts,value){const same=parts.every(p=>choice(p)===value);for(const p of parts)same?delete decisions.parts[p.key]:decisions.parts[p.key]={choice:value,hash:p.hash};list();detail(true);save()}
+function set(parts,value){const same=parts.every(p=>choice(p)===value);for(const p of parts)same?delete decisions.parts[p.key]:decisions.parts[p.key]={choice:value,hash:p.hash};list();detail(true);save();value==='accept'&&state(current)?moveOn():stay()}
 const choices=(parts,m,name,keys)=>el('div',{className:'choices',role:'group','aria-label':'Decision for '+name},...Object.keys(LABEL).map(c=>{
   const on=parts.every(p=>choice(p)===c);return el('button',{'aria-pressed':on,'data-s':on?c:'',title:HELP[m][c]+(keys?` (${c[0].toUpperCase()})`:''),onclick:()=>set(parts,c)},LABEL[c])}));
 function list(){
@@ -139,12 +141,21 @@ function detail(keep){
     ...i.parts.filter(p=>!p.changed&&p.file).map(p=>part(i,p)),
     i.linked.length?el('section',{className:'links'},el('h3',{style:'margin:0;font-size:15px'},'Linked icons'),...i.linked.map(l=>el('div',{},el('div',{},`${l.name} (${l.id})`+(l.changed?' (also changed in this release)':'')),el('div',{className:'icons'},...l.files.map(f=>el('div',{className:'pair',title:f.file},el('div',{className:'show l'},img(f.svg,'#000','')),el('div',{className:'show d'},img(f.svg,'#fff',''))))))) ):''));
   m.scrollTop=keep?y:0}
-function go(i){current=i;document.body.classList.remove('list');$('#lists').textContent='Show list';list();detail();$('nav [aria-current=true]')?.scrollIntoView({block:'nearest'})}
+// Accepting the last open change of an icon moves to the next undecided one, unless you stay.
+let countdown;
+const stay=()=>{clearInterval(countdown);countdown=null;$('#next').hidden=true};
+function moveOn(){stay();
+  const open=i=>changed(i).some(p=>!choice(p)),here=data[view],at=here.indexOf(current),next=[...here.slice(at+1),...here.slice(0,at),...items].find(open);if(!next)return;
+  let left=3;const show=()=>$('#in').textContent=`Next: ${next.name} in ${left}`;show();$('#now').onclick=()=>go(next);$('#next').hidden=false;
+  countdown=setInterval(()=>--left?show():go(next),1000)}
+$('#stay').onclick=stay;$('main').addEventListener('focusin',e=>{if(e.target.id==='note')stay()});
+function go(i){stay();current=i;document.body.classList.remove('list');$('#lists').textContent='Show list';list();detail();$('nav [aria-current=true]')?.scrollIntoView({block:'nearest'})}
 $('#lists').onclick=()=>{$('#lists').textContent=document.body.classList.toggle('list')?'Hide list':'Show list'};
 addEventListener('keydown',e=>{if(e.target.matches('textarea')||$('dialog').open||e.ctrlKey||e.metaKey||e.altKey)return;
+  if(countdown&&(e.key==='s'||e.key==='Escape'))return stay();
   const step={j:1,k:-1}[e.key],c={a:'accept',i:'ignore',r:'reject'}[e.key];
   if(step){const shown=data[view].filter(i=>i===current||!$('#left').checked||changed(i).some(p=>!choice(p))),n=shown[shown.indexOf(current)+step];if(n)go(n)}if(c)set(changed(current),c)});
-$('#open').onclick=async()=>{const left=data.release.flatMap(changed).filter(p=>!choice(p)).length;clearTimeout(timer);
+$('#open').onclick=async()=>{stay();const left=data.release.flatMap(changed).filter(p=>!choice(p)).length;clearTimeout(timer);
   $('#msg').textContent=left?`${left} changes in this release are still undecided. You can send the review anyway, but the release stays blocked until they are decided.`:'Every change in this release is decided.';
   try{$('pre').textContent=await post('/summary');$('#send').disabled=false}catch{$('#msg').textContent='The review server has stopped, so this can’t be sent. Run npm run review again; decisions saved earlier are kept.';$('#send').disabled=true}
   $('dialog').showModal()};

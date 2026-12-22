@@ -68,6 +68,15 @@
   colour icon now comes from its own file.
 - Add LangChain's chain tile, the logo of its open-source library, as its `brand`
   artwork (`LangChain.Brand`, `LangChain.BrandColor`). The main logo is unchanged.
+- Correct the main colour and palette (`primaryColour`, `colourTheme`) of 86
+  existing brands, and set both for the new `agno` and `deepagents`, from the
+  brands' own logos, guidelines and kits. Many held only LobeHub's tile
+  background: Kimi is now `#1783FF` instead of black, and Gemini `#3186FF` instead
+  of white. 19 brands gain a main colour. 18 no longer have one, because no colour
+  leads their logo or the old value was not the brand's: Atlas Cloud, Cheaper
+  Inference, CogVideo, CogView, Copilot, CopilotKit, Figma, FlexAI, Langfuse,
+  LobeHub, Magpie, Opper, PaLM, Perceptron, Pika, PixVerse, Railway and Sync.
+  `primaryColour` is `undefined` for these. Artwork is unchanged.
 - Add an optional logo history: `@agenticdriver/provider-icons-history`
   archives logos retired after a rebrand, with the retirement date, reason,
   original source and hashes in `history.json`. Ideogram's previous symbol and

@@ -186,6 +186,7 @@ export function oldLogoFate(part, records = [], corrects = undefined) {
 function releaseItems(before, after) {
   const official = json(join(root, 'sources/official.json'));
   const provenance = json(join(root, 'provenance.json'));
+  const picked = json(join(root, 'sources/brand-colours.json')).brands;
   const history = json(historyPath).icons;
   const items = changes(before, after);
   const changed = new Set(items.map(item => item.id));
@@ -200,10 +201,14 @@ function releaseItems(before, after) {
       } else {
         part.sources = Object.entries(brand?.inks ?? {}).flatMap(([ink, files]) =>
           Object.entries(files).map(([name, entry]) => officialSource(brand, entry, `Brand ${ink}, ${name}`)));
+        for (const {kind, url, archivePath, retrieved, evidence} of picked[item.id]?.sources ?? []) {
+          part.sources.push({label: `Main colour, from the brand's ${kind}`, url, archivePath, retrieved, evidence});
+        }
       }
     }
     item.why = item.kind === 'Changed logos' ? history[item.id]?.at(-1).reason :
-      brand?.renameEvidence ?? (item.kind === 'Colour changes' ? 'Adds the black or white this brand uses in its own logo files. The shapes are unchanged.' : undefined);
+      brand?.renameEvidence ?? (item.kind !== 'Colour changes' ? undefined : picked[item.id]?.reason ?? picked[item.id]?.exception ??
+        'Adds the black or white this brand uses in its own logo files. The shapes are unchanged.');
     item.linked = linked(item.id, now, after, changed);
   }
   return items;

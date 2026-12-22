@@ -51,11 +51,13 @@ test('every reviewed PR icon exposes its source name, colour metadata and React 
   const snapshot = JSON.parse(readFileSync(new URL('../sources/lobehub-prs.json', import.meta.url)));
   // A rebrand's kit artwork replaces the PR's colours with its own (tested in test_catalogue.py).
   const kits = JSON.parse(readFileSync(new URL('../sources/official.json', import.meta.url))).brands;
+  const reviewed = JSON.parse(readFileSync(new URL('../sources/brand-colours.json', import.meta.url))).brands;
   for (const pr of snapshot.pullRequests) for (const [id, source] of Object.entries(pr.icons)) {
     assert.equal(providerIcons[id].name, source.name);
     assert.equal(providerIconComponentNames[id], source.componentName);
     assert.ok(components[source.componentName]);
-    if (!kits[id]?.files) assert.ok(providerIconTheme(id).primaryColour, id);
+    if (reviewed[id]) assert.equal(providerIconTheme(id).primaryColour, reviewed[id].primary ?? undefined, id);
+    else if (!kits[id]?.files) assert.ok(providerIconTheme(id).primaryColour, id);
     for (const [artwork, styles] of Object.entries(source.artworks ?? {})) {
       for (const [style, file] of Object.entries(styles)) assert.equal(resolveProviderIcon(id, {artwork, style}).file, file);
     }

@@ -7,7 +7,7 @@ import unittest
 import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from build import ROOT, colour_file_themes, inline, kit_fill, monochrome_colours, single_ink
+from build import ROOT, colour_file_themes, inline, kit_fill, monochrome_colours, reviewed_colours, single_ink
 from sync_lobehub import plan
 from sync_lobehub_prs import sync, verified_files, adjust_geometry
 from discovery import discovery_metadata, documentation_metadata
@@ -183,6 +183,22 @@ class CatalogueTests(unittest.TestCase):
         self.assertEqual(colour_file_themes('x', {'x-color.svg'}), {})
         with self.assertRaises(ValueError):
             colour_file_themes('x', {'x-color.svg', 'x-color-light.svg', 'x-color-dark.svg'})
+
+    def test_main_colours_come_from_the_brands_own_logo_guideline_or_kit(self):
+        brands = json.loads((ROOT / 'sources/brand-colours.json').read_text())['brands']
+        manifest = json.loads((ROOT / 'manifest.json').read_text())['icons']
+        for id, brand in brands.items():
+            self.assertEqual(manifest[id].get('primaryColour'), brand['primary'], id)
+            self.assertEqual(manifest[id]['colourTheme'], brand['palette'], id)
+        self.assertEqual(manifest['parallel']['monochromeColours'], {'black': '#1D1C1A', 'white': '#FCFBFA'})  # Inks are kept.
+        self.assertEqual([id for id, brand in brands.items() if 'exception' in brand], ['minimax'])
+        def brand(kind, primary='#112233', **extra):
+            return {'x': {'primary': primary, 'palette': ['#112233'], 'sources': [{'kind': kind, 'colours': ['#112233']}], **extra}}
+        self.assertEqual(reviewed_colours(brand('logo')), {'x': {'primaryColour': '#112233', 'colourTheme': ['#112233']}})
+        self.assertEqual(reviewed_colours(brand('website', None)), {'x': {'colourTheme': ['#112233']}})
+        with self.assertRaisesRegex(ValueError, 'not in the brand'):
+            reviewed_colours(brand('website'))
+        reviewed_colours(brand('website', exception='A stated reason.'))
 
     def test_clipped_flat_pictures_become_their_own_outlines(self):
         source = ('<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 9 9"><defs>'

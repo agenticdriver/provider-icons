@@ -161,7 +161,10 @@
         "Agno"
       ],
       "upstreamUrl": "https://docs.agno.com/",
-      "colourTheme": [],
+      "primaryColour": "#FF4017",
+      "colourTheme": [
+        "#FF4017"
+      ],
       "monochromeColours": {
         "black": "#18181B"
       },
@@ -301,7 +304,10 @@
         "ai&"
       ],
       "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-aiand.svg",
-      "colourTheme": []
+      "primaryColour": "#C70007",
+      "colourTheme": [
+        "#C70007"
+      ]
     },
     "aihubmix": {
       "name": "AiHubMix",
@@ -486,7 +492,10 @@
         "Aixy"
       ],
       "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-aixy.svg",
-      "colourTheme": [],
+      "primaryColour": "#123650",
+      "colourTheme": [
+        "#123650"
+      ],
       "color": "aixy-color.svg"
     },
     "akashchat": {
@@ -501,9 +510,9 @@
         "AkashChat"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/akash-chat",
-      "primaryColour": "#000000",
+      "primaryColour": "#FF414C",
       "colourTheme": [
-        "#000000"
+        "#FF414C"
       ],
       "color": "akashchat-color.svg",
       "artworks": {
@@ -753,9 +762,15 @@
         "Antigravity"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/antigravity",
-      "primaryColour": "#FFFFFF",
+      "primaryColour": "#3186FF",
       "colourTheme": [
-        "#FFFFFF"
+        "#3186FF",
+        "#00B95C",
+        "#FC413D",
+        "#FBBC04",
+        "#FFE432",
+        "#749BFF",
+        "#FFEE48"
       ],
       "monochromeColours": {
         "black": "#202124"
@@ -1010,10 +1025,7 @@
         "Atlas Cloud"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/atlas-cloud",
-      "primaryColour": "#7036F0",
-      "colourTheme": [
-        "#7036F0"
-      ],
+      "colourTheme": [],
       "artworks": {
         "text": {
           "monochrome": "atlascloud-text.svg"
@@ -1140,9 +1152,13 @@
         "Azure"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/azure",
-      "primaryColour": "#FFFFFF",
+      "primaryColour": "#0078D4",
       "colourTheme": [
-        "#FFFFFF"
+        "#0078D4",
+        "#114A8B",
+        "#0669BC",
+        "#3CCBF4",
+        "#2892DF"
       ],
       "color": "azure-color.svg",
       "artworks": {
@@ -1381,7 +1397,10 @@
         "Bifrost"
       ],
       "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-bifrost.svg",
-      "colourTheme": []
+      "primaryColour": "#33C19E",
+      "colourTheme": [
+        "#33C19E"
+      ]
     },
     "bilibili": {
       "name": "bilibili",
@@ -1708,7 +1727,14 @@
         "Chatbox AI"
       ],
       "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-chatbox.svg",
-      "colourTheme": []
+      "primaryColour": "#228BE6",
+      "colourTheme": [
+        "#228BE6",
+        "#F5C371",
+        "#F79066",
+        "#33ACA8",
+        "#5BBE6F"
+      ]
     },
     "chatglm": {
       "name": "ChatGLM",
@@ -1769,10 +1795,7 @@
         "Cheaper Inference"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/cheaper-inference",
-      "primaryColour": "#CFF331",
-      "colourTheme": [
-        "#CFF331"
-      ],
+      "colourTheme": [],
       "artworks": {
         "text": {
           "monochrome": "cheaperinference-text.svg"
@@ -1837,9 +1860,12 @@
         "Civitai"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/civitai",
-      "primaryColour": "#FFFFFF",
+      "primaryColour": "#1284F7",
       "colourTheme": [
-        "#FFFFFF"
+        "#1284F7",
+        "#0A20C9",
+        "#081692",
+        "#1E043C"
       ],
       "color": "civitai-color.svg",
       "artworks": {
@@ -2087,7 +2113,10 @@
         "CodeRabbit"
       ],
       "upstreamUrl": "https://www.coderabbit.ai/press-kit",
-      "colourTheme": [],
+      "primaryColour": "#FF570A",
+      "colourTheme": [
+        "#FF570A"
+      ],
       "monochromeColours": {
         "black": "#121014"
       }
@@ -2151,9 +2180,15 @@
         "CogVideo"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/cog-video",
-      "primaryColour": "#000000",
       "colourTheme": [
-        "#000000"
+        "#75D9DD",
+        "#6F69F4",
+        "#E7FFBF",
+        "#FFA2FF",
+        "#FFFFB0",
+        "#DDFFCA",
+        "#97FFFF",
+        "#FFCEAD"
       ],
       "color": "cogvideo-color.svg",
       "artworks": {
@@ -2174,9 +2209,14 @@
         "CogView"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/cog-view",
-      "primaryColour": "#000000",
       "colourTheme": [
-        "#000000"
+        "#E60030",
+        "#690040",
+        "#FF6500",
+        "#EE182C",
+        "#FF9500",
+        "#0068FF",
+        "#E8096A"
       ],
       "color": "cogview-color.svg",
       "artworks": {
@@ -2354,9 +2394,15 @@
         "Copilot"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/copilot",
-      "primaryColour": "#FFFFFF",
       "colourTheme": [
-        "#FFFFFF"
+        "#00AEFF",
+        "#2253CE",
+        "#0736C4",
+        "#FFB657",
+        "#FF5F3D",
+        "#C02B3C",
+        "#8C48FF",
+        "#F2598A"
       ],
       "color": "copilot-color.svg",
       "artworks": {
@@ -2377,9 +2423,15 @@
         "CopilotKit"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/copilot-kit",
-      "primaryColour": "#FFFFFF",
       "colourTheme": [
-        "#FFFFFF"
+        "#513C9F",
+        "#6430AB",
+        "#AA89D8",
+        "#005DBB",
+        "#3D92E8",
+        "#1B70C4",
+        "#54A4F2",
+        "#ABABAB"
       ],
       "color": "copilotkit-color.svg",
       "artworks": {
@@ -2421,7 +2473,10 @@
         "Cosmic AI"
       ],
       "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-cosmic.svg",
-      "colourTheme": []
+      "primaryColour": "#29ABE2",
+      "colourTheme": [
+        "#29ABE2"
+      ]
     },
     "coze": {
       "name": "Coze",
@@ -2688,7 +2743,11 @@
         "Deep Agents"
       ],
       "upstreamUrl": "https://www.langchain.com/brand-assets",
-      "colourTheme": [],
+      "primaryColour": "#7FC8FF",
+      "colourTheme": [
+        "#7FC8FF",
+        "#161F34"
+      ],
       "color": "deepagents-color.svg",
       "artworks": {
         "text": {
@@ -2778,9 +2837,10 @@
         "DeepInfra"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/deep-infra",
-      "primaryColour": "#FFFFFF",
+      "primaryColour": "#2A3275",
       "colourTheme": [
-        "#FFFFFF"
+        "#2A3275",
+        "#5699DB"
       ],
       "color": "deepinfra-color.svg",
       "artworks": {
@@ -2990,9 +3050,10 @@
         "Doc2X"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/doc2-x",
-      "primaryColour": "#FFFFFF",
+      "primaryColour": "#7748F9",
       "colourTheme": [
-        "#FFFFFF"
+        "#7748F9",
+        "#BFABFB"
       ],
       "color": "doc2x-color.svg",
       "artworks": {
@@ -3013,9 +3074,9 @@
         "DocSearch"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/doc-search",
-      "primaryColour": "#FFFFFF",
+      "primaryColour": "#5468FF",
       "colourTheme": [
-        "#FFFFFF"
+        "#5468FF"
       ],
       "color": "docsearch-color.svg",
       "artworks": {
@@ -3241,8 +3302,10 @@
         "Essential AI"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/essential-ai",
-      "primaryColour": "#111322",
+      "primaryColour": "#31008C",
       "colourTheme": [
+        "#31008C",
+        "#6A46AC",
         "#111322"
       ],
       "color": "essentialai-color.svg",
@@ -3365,9 +3428,10 @@
         "FastGPT"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/fast-gpt",
-      "primaryColour": "#FFFFFF",
+      "primaryColour": "#326DFF",
       "colourTheme": [
-        "#FFFFFF"
+        "#326DFF",
+        "#8EAEFF"
       ],
       "color": "fastgpt-color.svg",
       "artworks": {
@@ -3412,9 +3476,12 @@
         "Figma"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/figma",
-      "primaryColour": "#000000",
       "colourTheme": [
-        "#000000"
+        "#FF3737",
+        "#FF7237",
+        "#874FFF",
+        "#00B6FF",
+        "#24CB71"
       ],
       "color": "figma-color.svg",
       "artworks": {
@@ -3530,10 +3597,7 @@
         "FlexAI"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/flex-ai",
-      "primaryColour": "#00349F",
-      "colourTheme": [
-        "#00349F"
-      ],
+      "colourTheme": [],
       "artworks": {
         "text": {
           "monochrome": "flexai-text.svg"
@@ -3619,9 +3683,10 @@
         "Friendli"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/friendli",
-      "primaryColour": "#101723",
+      "primaryColour": "#2A62DB",
       "colourTheme": [
-        "#101723"
+        "#2A62DB",
+        "#1D4CB3"
       ],
       "monochromeColours": {
         "black": "#03121E"
@@ -3642,7 +3707,13 @@
         "Future AGI"
       ],
       "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-futureagi.svg",
-      "colourTheme": [],
+      "primaryColour": "#7857FC",
+      "colourTheme": [
+        "#7857FC",
+        "#8B44FF",
+        "#CF6BE8",
+        "#7A40D9"
+      ],
       "color": "futureagi-color.svg"
     },
     "gemini": {
@@ -3667,9 +3738,15 @@
         "Gemini"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/gemini",
-      "primaryColour": "#FFFFFF",
+      "primaryColour": "#3186FF",
       "colourTheme": [
-        "#FFFFFF"
+        "#3186FF",
+        "#FC413D",
+        "#FBBC04",
+        "#00B95C",
+        "#FFE432",
+        "#749BFF",
+        "#FFEE48"
       ],
       "color": "gemini-color.svg",
       "artworks": {
@@ -3800,9 +3877,9 @@
         "Github"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/github",
-      "primaryColour": "#000000",
+      "primaryColour": "#0FBF3E",
       "colourTheme": [
-        "#000000"
+        "#0FBF3E"
       ],
       "artworks": {
         "text": {
@@ -4066,9 +4143,10 @@
         "Gradio"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/gradio",
-      "primaryColour": "#FFFFFF",
+      "primaryColour": "#F97700",
       "colourTheme": [
-        "#FFFFFF"
+        "#F97700",
+        "#F9D100"
       ],
       "color": "gradio-color.svg",
       "artworks": {
@@ -4193,9 +4271,9 @@
         "Groq"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/groq",
-      "primaryColour": "#F55036",
+      "primaryColour": "#F43E01",
       "colourTheme": [
-        "#F55036"
+        "#F43E01"
       ],
       "artworks": {
         "text": {
@@ -4216,9 +4294,13 @@
         "Hailuo"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/hailuo",
-      "primaryColour": "#FFFFFF",
+      "primaryColour": "#7264F4",
       "colourTheme": [
-        "#FFFFFF"
+        "#7264F4",
+        "#FFD400",
+        "#FF891F",
+        "#E4659A",
+        "#DB2ED7"
       ],
       "color": "hailuo-color.svg",
       "artworks": {
@@ -4327,7 +4409,10 @@
         "Helmcode"
       ],
       "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-helmcode.svg",
-      "colourTheme": []
+      "primaryColour": "#4934E1",
+      "colourTheme": [
+        "#4934E1"
+      ]
     },
     "helmway": {
       "name": "Helmway",
@@ -4514,9 +4599,13 @@
         "HuggingFace"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/hugging-face",
-      "primaryColour": "#FFFFFF",
+      "primaryColour": "#FFD21E",
       "colourTheme": [
-        "#FFFFFF"
+        "#FFD21E",
+        "#FF9D00",
+        "#6B7280",
+        "#FF323D",
+        "#32343D"
       ],
       "color": "huggingface-color.svg",
       "artworks": {
@@ -4720,9 +4809,11 @@
         "Inceptron"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/inceptron",
-      "primaryColour": "#FFFFFF",
+      "primaryColour": "#1D1D9E",
       "colourTheme": [
-        "#FFFFFF"
+        "#1D1D9E",
+        "#EB048E",
+        "#2CF0FF"
       ],
       "color": "inceptron-color.svg",
       "artworks": {
@@ -4743,9 +4834,9 @@
         "Inference"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/inference",
-      "primaryColour": "#000000",
+      "primaryColour": "#FF4405",
       "colourTheme": [
-        "#000000"
+        "#FF4405"
       ],
       "monochromeColours": {
         "black": "#0D121C",
@@ -4841,9 +4932,9 @@
         "InternLM"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/intern-lm",
-      "primaryColour": "#1B3882",
+      "primaryColour": "#858599",
       "colourTheme": [
-        "#1B3882"
+        "#858599"
       ],
       "color": "internlm-color.svg",
       "artworks": {
@@ -4945,9 +5036,9 @@
         "Jina"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/jina",
-      "primaryColour": "#000000",
+      "primaryColour": "#009191",
       "colourTheme": [
-        "#000000"
+        "#009191"
       ],
       "artworks": {
         "text": {
@@ -5013,9 +5104,9 @@
         "Kagi"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/kagi",
-      "primaryColour": "#FEB219",
+      "primaryColour": "#FFB319",
       "colourTheme": [
-        "#FEB219"
+        "#FFB319"
       ],
       "artworks": {
         "text": {
@@ -5030,7 +5121,10 @@
         "kilo"
       ],
       "searchTerms": [],
-      "colourTheme": []
+      "primaryColour": "#FFDD00",
+      "colourTheme": [
+        "#FFDD00"
+      ]
     },
     "kilocode": {
       "name": "Kilo Code",
@@ -5044,9 +5138,9 @@
         "Kilo Code"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/kilo-code",
-      "primaryColour": "#F8F676",
+      "primaryColour": "#FFDD00",
       "colourTheme": [
-        "#F8F676"
+        "#FFDD00"
       ],
       "artworks": {
         "text": {
@@ -5066,9 +5160,9 @@
         "Kimi"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/kimi",
-      "primaryColour": "#000000",
+      "primaryColour": "#1783FF",
       "colourTheme": [
-        "#000000"
+        "#1783FF"
       ],
       "color": "kimi-color.svg",
       "artworks": {
@@ -5251,9 +5345,12 @@
         "Kwaipilot"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/kwaipilot",
-      "primaryColour": "#000000",
+      "primaryColour": "#3385FF",
       "colourTheme": [
-        "#000000"
+        "#3385FF",
+        "#ACC9E3",
+        "#BCD5EC",
+        "#07CCF8"
       ],
       "color": "kwaipilot-color.svg",
       "artworks": {
@@ -5328,7 +5425,10 @@
         "Langdock"
       ],
       "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-langdock.svg",
-      "colourTheme": []
+      "primaryColour": "#4469FC",
+      "colourTheme": [
+        "#4469FC"
+      ]
     },
     "langfuse": {
       "name": "Langfuse",
@@ -5342,9 +5442,9 @@
         "Langfuse"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/langfuse",
-      "primaryColour": "#1B1917",
       "colourTheme": [
-        "#1B1917"
+        "#FF5D5F",
+        "#4E9CFF"
       ],
       "color": "langfuse-color.svg",
       "artworks": {
@@ -5369,7 +5469,11 @@
         "LangGraph"
       ],
       "upstreamUrl": "https://www.langchain.com/brand-assets",
-      "colourTheme": [],
+      "primaryColour": "#7FC8FF",
+      "colourTheme": [
+        "#7FC8FF",
+        "#161F34"
+      ],
       "color": "langgraph-color.svg",
       "artworks": {
         "text": {
@@ -5393,7 +5497,10 @@
         "LangSmith"
       ],
       "upstreamUrl": "https://www.langchain.com/brand-assets",
-      "colourTheme": [],
+      "primaryColour": "#7FC8FF",
+      "colourTheme": [
+        "#7FC8FF"
+      ],
       "monochromeColours": {
         "black": "#030710"
       },
@@ -5591,9 +5698,9 @@
         "LiveKit"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/live-kit",
-      "primaryColour": "#000000",
+      "primaryColour": "#1FD5F9",
       "colourTheme": [
-        "#000000"
+        "#1FD5F9"
       ],
       "color": "livekit-color.svg",
       "artworks": {
@@ -5729,9 +5836,10 @@
         "LM Studio"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/lm-studio",
-      "primaryColour": "#4338CA",
+      "primaryColour": "#4F13BE",
       "colourTheme": [
-        "#4338CA"
+        "#4F13BE",
+        "#6E7EF3"
       ],
       "artworks": {
         "text": {
@@ -5774,10 +5882,7 @@
         "LobeHub"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/lobe-hub",
-      "primaryColour": "#FFFFFF",
-      "colourTheme": [
-        "#FFFFFF"
-      ],
+      "colourTheme": [],
       "color": "lobehub-color.svg",
       "artworks": {
         "text": {
@@ -5819,9 +5924,9 @@
         "LongCat"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/long-cat",
-      "primaryColour": "#FFFFFF",
+      "primaryColour": "#29E154",
       "colourTheme": [
-        "#FFFFFF"
+        "#29E154"
       ],
       "color": "longcat-color.svg",
       "artworks": {
@@ -5932,10 +6037,7 @@
         "Magpie"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/magpie",
-      "primaryColour": "#4D6BFE",
-      "colourTheme": [
-        "#4D6BFE"
-      ],
+      "colourTheme": [],
       "artworks": {
         "text": {
           "monochrome": "magpie-text.svg"
@@ -6002,9 +6104,9 @@
         "MartLLM"
       ],
       "upstreamUrl": "https://github.com/lobehub/lobe-icons/pull/483",
-      "primaryColour": "#000000",
+      "primaryColour": "#E11D2E",
       "colourTheme": [
-        "#000000"
+        "#E11D2E"
       ]
     },
     "mastra": {
@@ -6133,9 +6235,10 @@
         "Meta"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/meta",
-      "primaryColour": "#1D65C1",
+      "primaryColour": "#0064E0",
       "colourTheme": [
-        "#1D65C1"
+        "#0064E0",
+        "#0082FB"
       ],
       "color": "meta-color.svg",
       "artworks": {
@@ -6264,7 +6367,9 @@
       "upstreamUrl": "https://icons.lobehub.com/components/minimax",
       "primaryColour": "#F23F5D",
       "colourTheme": [
-        "#F23F5D"
+        "#F23F5D",
+        "#E21680",
+        "#FF633A"
       ],
       "color": "minimax-color.svg",
       "artworks": {
@@ -6401,9 +6506,9 @@
         "Morph"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/morph",
-      "primaryColour": "#000000",
+      "primaryColour": "#99D52A",
       "colourTheme": [
-        "#000000"
+        "#99D52A"
       ],
       "color": "morph-color.svg",
       "artworks": {
@@ -6468,7 +6573,16 @@
         "Munito"
       ],
       "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-munito.svg",
-      "colourTheme": []
+      "primaryColour": "#702CF6",
+      "colourTheme": [
+        "#702CF6",
+        "#9A68FA",
+        "#4A1FA8",
+        "#B8D93A",
+        "#D7FA4A",
+        "#211629",
+        "#F0EEF3"
+      ]
     },
     "muse": {
       "name": "Muse",
@@ -6631,9 +6745,9 @@
         "Nebius"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/nebius",
-      "primaryColour": "#DAFF33",
+      "primaryColour": "#E0FF4F",
       "colourTheme": [
-        "#DAFF33"
+        "#E0FF4F"
       ],
       "artworks": {
         "text": {
@@ -6651,7 +6765,10 @@
         "Neuralwatt"
       ],
       "upstreamUrl": "https://neuralwatt.com/brand",
-      "colourTheme": [],
+      "primaryColour": "#D55934",
+      "colourTheme": [
+        "#D55934"
+      ],
       "monochromeColours": {
         "black": "#081A17",
         "white": "#FDFCF7"
@@ -6769,9 +6886,9 @@
         "NousResearch"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/nous-research",
-      "primaryColour": "#FFFFFF",
+      "primaryColour": "#0000F2",
       "colourTheme": [
-        "#FFFFFF"
+        "#0000F2"
       ],
       "artworks": {
         "text": {
@@ -6815,9 +6932,9 @@
         "NovelAI"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/novel-ai",
-      "primaryColour": "#E1E4FF",
+      "primaryColour": "#F5F3C2",
       "colourTheme": [
-        "#E1E4FF"
+        "#F5F3C2"
       ],
       "monochromeColours": {
         "black": "#191B31"
@@ -7235,8 +7352,9 @@
         "Opper"
       ],
       "upstreamUrl": "https://github.com/lobehub/lobe-icons/pull/458",
-      "primaryColour": "#1B2E40",
       "colourTheme": [
+        "#8CECF2",
+        "#F9B58C",
         "#1B2E40"
       ],
       "color": "opper-color.svg",
@@ -7277,9 +7395,14 @@
         "PaLM"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/pa-lm",
-      "primaryColour": "#FFFFFF",
       "colourTheme": [
-        "#FFFFFF"
+        "#F9AB00",
+        "#5BB974",
+        "#129EAF",
+        "#AF5CF7",
+        "#FF8BCB",
+        "#FA7B17",
+        "#4285F4"
       ],
       "color": "palm-color.svg",
       "artworks": {
@@ -7298,7 +7421,10 @@
         "Parallel"
       ],
       "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-parallel.svg",
-      "colourTheme": [],
+      "primaryColour": "#FC631A",
+      "colourTheme": [
+        "#FC631A"
+      ],
       "monochromeColours": {
         "black": "#1D1C1A",
         "white": "#FCFBFA"
@@ -7316,9 +7442,9 @@
         "Parasail"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/parasail",
-      "primaryColour": "#000000",
+      "primaryColour": "#0E0097",
       "colourTheme": [
-        "#000000"
+        "#0E0097"
       ],
       "artworks": {
         "text": {
@@ -7338,10 +7464,7 @@
         "Perceptron"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/perceptron",
-      "primaryColour": "#F8F4EB",
-      "colourTheme": [
-        "#F8F4EB"
-      ],
+      "colourTheme": [],
       "artworks": {
         "text": {
           "monochrome": "perceptron-text.svg"
@@ -7496,10 +7619,7 @@
         "Pika"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/pika",
-      "primaryColour": "#FDF7EF",
-      "colourTheme": [
-        "#FDF7EF"
-      ],
+      "colourTheme": [],
       "artworks": {
         "text": {
           "monochrome": "pika-text.svg"
@@ -7518,9 +7638,12 @@
         "PixVerse"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/pix-verse",
-      "primaryColour": "#000000",
       "colourTheme": [
-        "#000000"
+        "#442FBA",
+        "#E470EC",
+        "#FE9E58",
+        "#E36CFA",
+        "#FFA052"
       ],
       "color": "pixverse-color.svg",
       "artworks": {
@@ -7541,9 +7664,10 @@
         "Player2"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/player2",
-      "primaryColour": "#A8A6FF",
+      "primaryColour": "#3B3596",
       "colourTheme": [
-        "#A8A6FF"
+        "#3B3596",
+        "#5E53E7"
       ],
       "color": "player2-color.svg",
       "artworks": {
@@ -7564,9 +7688,12 @@
         "Poe"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/poe",
-      "primaryColour": "#000000",
+      "primaryColour": "#8364FF",
       "colourTheme": [
-        "#000000"
+        "#8364FF",
+        "#46A6F7",
+        "#FF44D3",
+        "#CF4BFF"
       ],
       "color": "poe-color.svg",
       "artworks": {
@@ -7840,10 +7967,7 @@
         "Railway"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/railway",
-      "primaryColour": "#853BCE",
-      "colourTheme": [
-        "#853BCE"
-      ],
+      "colourTheme": [],
       "artworks": {
         "text": {
           "monochrome": "railway-text.svg"
@@ -7860,7 +7984,10 @@
         "Raycast"
       ],
       "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-raycast.svg",
-      "colourTheme": []
+      "primaryColour": "#FF6363",
+      "colourTheme": [
+        "#FF6363"
+      ]
     },
     "recraft": {
       "name": "Recraft",
@@ -8080,9 +8207,11 @@
         "RSSHub"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/rss-hub",
-      "primaryColour": "#FFFFFF",
+      "primaryColour": "#FF8549",
       "colourTheme": [
-        "#FFFFFF"
+        "#FF8549",
+        "#FFD6A6",
+        "#FF2900"
       ],
       "color": "rsshub-color.svg",
       "artworks": {
@@ -8146,7 +8275,10 @@
         "Sail Research"
       ],
       "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-sailresearch.svg",
-      "colourTheme": []
+      "primaryColour": "#2C4681",
+      "colourTheme": [
+        "#2C4681"
+      ]
     },
     "sakana": {
       "name": "sakana.ai",
@@ -8356,9 +8488,9 @@
         "SillyTavern"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/silly-tavern",
-      "primaryColour": "#333333",
+      "primaryColour": "#A11B1B",
       "colourTheme": [
-        "#333333"
+        "#A11B1B"
       ],
       "color": "sillytavern-color.svg",
       "artworks": {
@@ -8380,9 +8512,10 @@
         "Skywork"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/skywork",
-      "primaryColour": "#FFFFFF",
+      "primaryColour": "#4D5EFF",
       "colourTheme": [
-        "#FFFFFF"
+        "#4D5EFF",
+        "#00FFCE"
       ],
       "color": "skywork-color.svg",
       "artworks": {
@@ -8469,7 +8602,10 @@
         "Sofya"
       ],
       "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-sofya.svg",
-      "colourTheme": []
+      "primaryColour": "#3A4A7A",
+      "colourTheme": [
+        "#3A4A7A"
+      ]
     },
     "soniox": {
       "name": "Soniox",
@@ -8481,7 +8617,10 @@
         "Soniox"
       ],
       "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-soniox.svg",
-      "colourTheme": []
+      "primaryColour": "#1881FF",
+      "colourTheme": [
+        "#1881FF"
+      ]
     },
     "sophnet": {
       "name": "SophNet",
@@ -8862,10 +9001,7 @@
         "Sync"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/sync",
-      "primaryColour": "#0000FF",
-      "colourTheme": [
-        "#0000FF"
-      ],
+      "colourTheme": [],
       "artworks": {
         "text": {
           "monochrome": "sync-text.svg"
@@ -9009,9 +9145,12 @@
         "TencentCloud"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/tencent-cloud",
-      "primaryColour": "#2151D1",
+      "primaryColour": "#0052D9",
       "colourTheme": [
-        "#2151D1"
+        "#0052D9",
+        "#00A3FF",
+        "#00C8DC",
+        "#006EFF"
       ],
       "color": "tencentcloud-color.svg",
       "artworks": {
@@ -9096,7 +9235,11 @@
         "TinyApi"
       ],
       "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-tinyapi.svg",
-      "colourTheme": []
+      "primaryColour": "#F97316",
+      "colourTheme": [
+        "#F97316",
+        "#FBBF24"
+      ]
     },
     "together": {
       "name": "together.ai",
@@ -9110,9 +9253,11 @@
         "together.ai"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/together",
-      "primaryColour": "#FFFFFF",
+      "primaryColour": "#FC4C02",
       "colourTheme": [
-        "#FFFFFF"
+        "#FC4C02",
+        "#EF2CC1",
+        "#CAAEF5"
       ],
       "color": "together-color.svg",
       "artworks": {
@@ -9366,9 +9511,10 @@
         "Upsate"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/upstage",
-      "primaryColour": "#908AF9",
+      "primaryColour": "#805CFB",
       "colourTheme": [
-        "#908AF9"
+        "#805CFB",
+        "#B0BFFF"
       ],
       "color": "upstage-color.svg",
       "artworks": {
@@ -9559,9 +9705,10 @@
         "vLLM"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/vllm",
-      "primaryColour": "#FFFFFF",
+      "primaryColour": "#30A2FF",
       "colourTheme": [
-        "#FFFFFF"
+        "#30A2FF",
+        "#FDB515"
       ],
       "color": "vllm-color.svg",
       "artworks": {
@@ -9583,9 +9730,10 @@
         "Volcengine"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/volcengine",
-      "primaryColour": "#FFFFFF",
+      "primaryColour": "#006AFF",
       "colourTheme": [
-        "#FFFFFF"
+        "#006AFF",
+        "#00DCFF"
       ],
       "color": "volcengine-color.svg",
       "artworks": {
@@ -9674,9 +9822,9 @@
         "Weights & Biases"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/wandb",
-      "primaryColour": "#FFCC33",
+      "primaryColour": "#FCBC32",
       "colourTheme": [
-        "#FFCC33"
+        "#FCBC32"
       ],
       "color": "wandb-color.svg",
       "artworks": {
@@ -9742,9 +9890,11 @@
         "Wenxin"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/wenxin",
-      "primaryColour": "#167ADF",
+      "primaryColour": "#0A51C3",
       "colourTheme": [
-        "#167ADF"
+        "#0A51C3",
+        "#23A4FB",
+        "#012F8D"
       ],
       "color": "wenxin-color.svg",
       "artworks": {
@@ -10019,9 +10169,9 @@
         "Yandex"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/yandex",
-      "primaryColour": "#FB3E1C",
+      "primaryColour": "#FC3F1D",
       "colourTheme": [
-        "#FB3E1C"
+        "#FC3F1D"
       ],
       "artworks": {
         "text": {
@@ -10180,7 +10330,10 @@
         "Zed"
       ],
       "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-zed.svg",
-      "colourTheme": []
+      "primaryColour": "#1348DC",
+      "colourTheme": [
+        "#1348DC"
+      ]
     },
     "zencoder": {
       "name": "Zencoder",

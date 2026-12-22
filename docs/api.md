@@ -73,18 +73,19 @@ theme.colourTheme;
 theme.monochromeColours; // {black?, white?} the brand publishes, or undefined
 ```
 
-These are immutable, normalised hex values from the source's `COLOR_PRIMARY`
-and additional literal `COLOR_*` definitions, at the same pinned LobeHub revision
-as the artwork. They are not sampled from pixels or a complete brand style guide.
-Where no source definition exists, the primary is `undefined` and the palette
-is empty. Unknown providers return `undefined`; existing aliases are accepted.
+These are immutable, normalised hex values. Reviewed ones come from the brand's own
+logo, guideline or kit; the rest are LobeHub's literal `COLOR_*` definitions, at the
+same pinned revision as the artwork. They are not a complete brand style guide.
+The primary is `undefined` where no source defines one or no colour leads the logo;
+`colourTheme` can still list the logo's colours, and is empty when none are known. Unknown providers return `undefined`; existing aliases are accepted.
 The same metadata is included in `providerIcons` and the native JSON manifest.
 Update the verified snapshot with `npm run sync:colours` after an artwork-source
 update; generation rejects a mismatched revision or changed source digest.
 
 The [official-source colour audit](https://github.com/agenticdriver/provider-icons/tree/main/research/brand-colours) records
 brand guides, press kits, artwork colourways and unresolved entries across the
-catalogue. Its dated research data is separate from the released colour metadata.
+catalogue. Main colours approved from it are in
+[`sources/brand-colours.json`](https://github.com/agenticdriver/provider-icons/blob/main/sources/brand-colours.json), with their proof.
 
 ### Light and dark colour logos
 

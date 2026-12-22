@@ -1,0 +1,2989 @@
+{
+  "purpose": "Main colours and palettes from each brand's own sources, approved in review. They replace the colours LobeHub records.",
+  "rule": "A main colour must be in the brand's own logo, guideline or kit. A website colour only helps choose between those.",
+  "brands": {
+    "agno": {
+      "primary": "#FF4017",
+      "palette": [
+        "#FF4017"
+      ],
+      "reason": "Single orange in the logo, and named brand in the site CSS.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://docs.agno.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF4017"
+          ],
+          "evidence": "its styles set --agno-brand to #FF4017; its styles set --color-fd-primary to #FF4017; 2 links in #FF4017"
+        },
+        {
+          "kind": "website",
+          "url": "https://www.agno.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF4017"
+          ],
+          "evidence": "its styles set --brand to #FF4017; its styles set --color-brand to #FF4017; 2 buttons in #FF4017; 1 links in #FF4017"
+        },
+        {
+          "kind": "website",
+          "url": "https://os.agno.com/signin",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF4017"
+          ],
+          "evidence": "its styles set --color-brand-brand to #FF4017"
+        },
+        {
+          "kind": "logo",
+          "url": "https://docs.agno.com/favicon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF4017"
+          ],
+          "evidence": "contains #FF4017"
+        },
+        {
+          "kind": "website",
+          "url": "https://www.agno.com",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF4017"
+          ],
+          "evidence": "contains #FF4017: “--brand:#ff4017”"
+        }
+      ]
+    },
+    "aiand": {
+      "primary": "#C70007",
+      "palette": [
+        "#C70007"
+      ],
+      "reason": "Red is the single chromatic colour; ink is #151517 on light and white on dark. Files are lockups that include the mark.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://docs.aiand.com/_astro/logo-light.Dkg-N3t6.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#C70007"
+          ],
+          "evidence": "contains #C70007"
+        },
+        {
+          "kind": "logo",
+          "url": "https://docs.aiand.com/_astro/logo-dark.CBP1lsVx.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#C70007"
+          ],
+          "evidence": "contains #C70007"
+        },
+        {
+          "kind": "logo",
+          "url": "https://console.aiand.com/logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#C70007"
+          ],
+          "evidence": "contains #C70007"
+        }
+      ]
+    },
+    "aixy": {
+      "primary": "#123650",
+      "palette": [
+        "#123650"
+      ],
+      "reason": "Two-colour navy and coral logo; the docs name the navy primary.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://aixy-gateway.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#123650"
+          ],
+          "evidence": "3 buttons in #123650; 8 links in #123650"
+        },
+        {
+          "kind": "website",
+          "url": "https://docs.aixy-gateway.com/introduction",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#123650"
+          ],
+          "evidence": "its styles set --primary to #123650; its styles set --color-primary to #123650; 2 links in #123650"
+        },
+        {
+          "kind": "logo",
+          "url": "https://aixy-gateway.com/images/brand/aixy-logo.svg?v=3.2",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#123650"
+          ],
+          "evidence": "contains #123650"
+        },
+        {
+          "kind": "website",
+          "url": "https://docs.aixy-gateway.com",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#123650",
+            "#EC744A"
+          ],
+          "evidence": "contains #123650: “--primary: 18 54 80 (rgb triplet = #123650); --primary-light: 236 116 74 (= #EC744A)”"
+        }
+      ]
+    },
+    "akashchat": {
+      "primary": "#FF414C",
+      "palette": [
+        "#FF414C"
+      ],
+      "reason": "Black is wrong: the mark on the chat site is one red.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://chat.akash.network/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF414C"
+          ],
+          "evidence": "4 shapes in #FF414C"
+        },
+        {
+          "kind": "logo",
+          "url": "https://chat.akash.network",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF414C"
+          ],
+          "evidence": "contains #FF414C: “inline header logo SVG, mark fill”"
+        }
+      ]
+    },
+    "antigravity": {
+      "primary": "#3186FF",
+      "palette": [
+        "#3186FF",
+        "#00B95C",
+        "#FC413D",
+        "#FBBC04",
+        "#FFE432",
+        "#749BFF",
+        "#FFEE48"
+      ],
+      "reason": "Blue covers about half of the logo; the other colours are much smaller.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://antigravity.google/assets/image/brand/antigravity-icon__full-color.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#3186FF",
+            "#00B95C",
+            "#FC413D",
+            "#FBBC04",
+            "#FFE432",
+            "#749BFF",
+            "#FFEE48"
+          ],
+          "evidence": "contains #3186FF, #00B95C, #FC413D, #FBBC04, #FFE432, #749BFF, #FFEE48"
+        }
+      ]
+    },
+    "atlascloud": {
+      "primary": null,
+      "palette": [],
+      "reason": "Its logo is only off-black. #7036F0 is just a colour in its website's styles.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.atlascloud.ai/logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#0F1111"
+          ],
+          "evidence": "the logo’s ink: #0F1111"
+        }
+      ]
+    },
+    "azure": {
+      "primary": "#0078D4",
+      "palette": [
+        "#0078D4",
+        "#114A8B",
+        "#0669BC",
+        "#3CCBF4",
+        "#2892DF"
+      ],
+      "reason": "The logo is all blue, and this is one of its own blues. It is not the largest one: the shades cover similar areas.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://azure.microsoft.com/en-us",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#0078D4"
+          ],
+          "evidence": "its styles set --ds-app-color-base-default-fg-accent to #0078D4; its styles set --ds-app-color-base-special-fg-accent to #0078D4; 7 buttons in #0078D4"
+        },
+        {
+          "kind": "kit",
+          "url": "https://arch-center.azureedge.net/icons/Azure_Public_Service_Icons_V24.zip",
+          "archivePath": "Azure_Public_Service_Icons/Icons/other/10018-icon-service-Azure-A.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#0078D4",
+            "#114A8B",
+            "#0669BC",
+            "#3CCBF4",
+            "#2892DF"
+          ],
+          "evidence": "contains #0078D4, #114A8B, #0669BC, #3CCBF4, #2892DF: “Azure A icon”"
+        }
+      ]
+    },
+    "bifrost": {
+      "primary": "#33C19E",
+      "palette": [
+        "#33C19E"
+      ],
+      "reason": "Bifrost's own logo has its mark in #33C19E beside a black wordmark.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://www.getmaxim.ai/bifrost",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#35C09E",
+            "#33C09E",
+            "#33C19E"
+          ],
+          "evidence": "its styles set --accent to #35C09E; its styles set --primary to #33C09E; 1 buttons in #33C19E; 1 buttons in #33C09E"
+        },
+        {
+          "kind": "website",
+          "url": "https://docs.getbifrost.ai/overview",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#33C09E"
+          ],
+          "evidence": "1 buttons in #33C09E"
+        },
+        {
+          "kind": "logo",
+          "url": "https://www.getmaxim.ai/brand-assets/bifrost-logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#33C19E"
+          ],
+          "evidence": "contains #33C19E"
+        }
+      ]
+    },
+    "chatbox": {
+      "primary": "#228BE6",
+      "palette": [
+        "#228BE6",
+        "#F5C371",
+        "#F79066",
+        "#33ACA8",
+        "#5BBE6F"
+      ],
+      "reason": "The brand ships the same mark in this one blue for use inside its app.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://web.chatboxai.app/guide",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#228BE6"
+          ],
+          "evidence": "its styles set --chatbox-brand to #228BE6; its styles set --chatbox-tint-brand to #228BE6; 1 buttons in #228BE6; 1 links in #228BE6"
+        },
+        {
+          "kind": "logo",
+          "url": "https://raw.githubusercontent.com/chatboxai/chatbox/HEAD/resources/icon-flat-gradient.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#F5C371",
+            "#F79066",
+            "#33ACA8",
+            "#5BBE6F"
+          ],
+          "evidence": "contains #F5C371, #F79066, #33ACA8, #5BBE6F: “conic-gradient; #F79066 = rgba(247, 144, 102), #33ACA8 = rgba(51, 172, 168), #5BBE6F = rgba(91, 190, 111)”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://raw.githubusercontent.com/chatboxai/chatbox/HEAD/src/renderer/static/icons/icon-chatbox.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#228BE6"
+          ],
+          "evidence": "contains #228BE6"
+        }
+      ]
+    },
+    "cheaperinference": {
+      "primary": null,
+      "palette": [],
+      "reason": "Its logo files are one ink only. #CFF331 appears only as a “live” status colour on its website.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://cheaperinference.com/brand/ci-horizontal-2026-10-black.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#141414"
+          ],
+          "evidence": "the logo’s ink: #141414"
+        },
+        {
+          "kind": "logo",
+          "url": "https://cheaperinference.com/brand/ci-horizontal-2026-10-white.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FDFDF8"
+          ],
+          "evidence": "the logo’s ink: #FDFDF8"
+        }
+      ]
+    },
+    "civitai": {
+      "primary": "#1284F7",
+      "palette": [
+        "#1284F7",
+        "#0A20C9",
+        "#081692",
+        "#1E043C"
+      ],
+      "reason": "The logo is all blue and this is its bright blue. The developer site's #1971C2 is not in the logo; it only hints at blue.",
+      "sources": [
+        {
+          "kind": "kit",
+          "url": "https://publicstore.civitai.com/media-kits/civitai-logo-kit.zip",
+          "archivePath": "badge.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#1284F7",
+            "#0A20C9",
+            "#081692",
+            "#1E043C"
+          ],
+          "evidence": "contains #1284F7, #0A20C9, #081692, #1E043C"
+        },
+        {
+          "kind": "logo",
+          "url": "https://raw.githubusercontent.com/civitai/civitai/HEAD/src/components/Logo/Logo.tsx",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#1284F7",
+            "#0A20C9",
+            "#081692",
+            "#1E043C"
+          ],
+          "evidence": "contains #1284F7, #0A20C9, #081692, #1E043C"
+        }
+      ]
+    },
+    "coderabbit": {
+      "primary": "#FF570A",
+      "palette": [
+        "#FF570A"
+      ],
+      "reason": "Brand page lists CR Orange #FF570A as Primary.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://www.coderabbit.ai/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF570A"
+          ],
+          "evidence": "its styles set --background-color-cui-accent to #FF570A; its styles set --k-banner-buttons-primary-background-color to #FF570A"
+        },
+        {
+          "kind": "website",
+          "url": "https://docs.coderabbit.ai/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF570A"
+          ],
+          "evidence": "its styles set --primary to #FF570A; its styles set --color-primary to #FF570A; 1 links in #FF570A"
+        },
+        {
+          "kind": "website",
+          "url": "https://app.coderabbit.ai/login",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF570A",
+            "#FF580D"
+          ],
+          "evidence": "its styles set --color-primary to #FF570A; its styles set --cui-brand-carrot to #FF580D"
+        },
+        {
+          "kind": "guideline",
+          "url": "https://www.coderabbit.ai/brand",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF570A"
+          ],
+          "evidence": "contains #FF570A: “Color: Primary, ColorName: CR Orange, Hex: #FF570A”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://www.coderabbit.ai/press-kit/coderabbit-mark-orange.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF570A"
+          ],
+          "evidence": "contains #FF570A"
+        }
+      ]
+    },
+    "cogvideo": {
+      "primary": null,
+      "palette": [
+        "#75D9DD",
+        "#6F69F4",
+        "#E7FFBF",
+        "#FFA2FF",
+        "#FFFFB0",
+        "#DDFFCA",
+        "#97FFFF",
+        "#FFCEAD"
+      ],
+      "reason": "No colour leads the logo and the brand names none.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://raw.githubusercontent.com/zai-org/CogVideo/main/resources/logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#75D9DD",
+            "#6F69F4",
+            "#E7FFBF",
+            "#FFA2FF",
+            "#FFFFB0",
+            "#DDFFCA",
+            "#97FFFF",
+            "#FFCEAD"
+          ],
+          "evidence": "contains #75D9DD, #6F69F4, #E7FFBF, #FFA2FF, #FFFFB0, #DDFFCA, #97FFFF, #FFCEAD"
+        }
+      ]
+    },
+    "cogview": {
+      "primary": null,
+      "palette": [
+        "#E60030",
+        "#690040",
+        "#FF6500",
+        "#EE182C",
+        "#FF9500",
+        "#0068FF",
+        "#E8096A"
+      ],
+      "reason": "No colour leads the logo and the brand names none.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://raw.githubusercontent.com/zai-org/CogView4/HEAD/resources/logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#E60030",
+            "#690040",
+            "#FF6500",
+            "#EE182C",
+            "#FF9500",
+            "#0068FF",
+            "#E8096A"
+          ],
+          "evidence": "contains #E60030, #690040, #FF6500, #EE182C, #FF9500, #0068FF, #E8096A"
+        }
+      ]
+    },
+    "copilot": {
+      "primary": null,
+      "palette": [
+        "#00AEFF",
+        "#2253CE",
+        "#0736C4",
+        "#FFB657",
+        "#FF5F3D",
+        "#C02B3C",
+        "#8C48FF",
+        "#F2598A"
+      ],
+      "reason": "No colour leads the logo and the brand names none.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://adoption.microsoft.com/wp-content/uploads/2023/09/icon-copilot.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#00AEFF",
+            "#2253CE",
+            "#0736C4",
+            "#FFB657",
+            "#FF5F3D",
+            "#C02B3C",
+            "#8C48FF",
+            "#F2598A"
+          ],
+          "evidence": "contains #00AEFF, #2253CE, #0736C4, #FFB657, #FF5F3D, #C02B3C, #8C48FF, #F2598A: “multi-gradient ribbon”"
+        }
+      ]
+    },
+    "copilotkit": {
+      "primary": null,
+      "palette": [
+        "#513C9F",
+        "#6430AB",
+        "#AA89D8",
+        "#005DBB",
+        "#3D92E8",
+        "#1B70C4",
+        "#54A4F2",
+        "#ABABAB"
+      ],
+      "reason": "The logo is about half purple and half blue. The docs' #5057CC is not in it, so it can't decide between them.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://docs.copilotkit.ai",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#513C9F",
+            "#6430AB",
+            "#AA89D8",
+            "#005DBB",
+            "#3D92E8",
+            "#1B70C4",
+            "#54A4F2",
+            "#ABABAB"
+          ],
+          "evidence": "contains #513C9F, #6430AB, #AA89D8, #005DBB, #3D92E8, #1B70C4, #54A4F2, #ABABAB"
+        }
+      ]
+    },
+    "cosmic": {
+      "primary": "#29ABE2",
+      "palette": [
+        "#29ABE2"
+      ],
+      "reason": "Brand page names Cosmic Blue #29ABE2 and the live icon uses it; the 2023 zip still has #3DBFF5.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://www.cosmicjs.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#29ABE2"
+          ],
+          "evidence": "4 buttons in #29ABE2; 3 links in #29ABE2"
+        },
+        {
+          "kind": "website",
+          "url": "https://app.cosmicjs.com/login",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#29ABE2"
+          ],
+          "evidence": "1 buttons in #29ABE2; 3 links in #29ABE2"
+        },
+        {
+          "kind": "guideline",
+          "url": "https://www.cosmicjs.com/brand",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#29ABE2"
+          ],
+          "evidence": "contains #29ABE2: “Cosmic Blue #29ABE2”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://www.cosmicjs.com/favicon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#29ABE2"
+          ],
+          "evidence": "contains #29ABE2"
+        }
+      ]
+    },
+    "deepagents": {
+      "primary": "#7FC8FF",
+      "palette": [
+        "#7FC8FF",
+        "#161F34"
+      ],
+      "reason": "This light blue is the mark itself; the navy is only the tile. LangSmith uses the same colour.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://docs.langchain.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#7FC8FF"
+          ],
+          "evidence": "its styles set --primary-light to #7FC8FF"
+        },
+        {
+          "kind": "kit",
+          "url": "https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/6a9998494f7b532d49a38525_langchain-brand-assets.zip",
+          "archivePath": "langchain-brand-assets/:logos:OSS/SVG/Light/Deep Agents_OSS Lockup_light.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#161F34",
+            "#7FC8FF"
+          ],
+          "evidence": "contains #161F34, #7FC8FF: “navy tile, light blue mark”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/6af1f8b8c36ddd855d2564da_nav-light-deepagents.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#7FC8FF",
+            "#161F34"
+          ],
+          "evidence": "contains #7FC8FF, #161F34"
+        }
+      ]
+    },
+    "deepinfra": {
+      "primary": "#2A3275",
+      "palette": [
+        "#2A3275",
+        "#5699DB"
+      ],
+      "reason": "Navy covers about two thirds of the logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://deepinfra.com/_next/static/media/deepinfra_symbol_clear_space-20.47d936c1.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#2A3275",
+            "#5699DB"
+          ],
+          "evidence": "contains #2A3275, #5699DB"
+        },
+        {
+          "kind": "logo",
+          "url": "https://deepinfra.com/_next/static/media/footer_logo.b3e9d8d3.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#5699DB"
+          ],
+          "evidence": "contains #5699DB: “dark-background version”"
+        }
+      ]
+    },
+    "doc2x": {
+      "primary": "#7748F9",
+      "palette": [
+        "#7748F9",
+        "#BFABFB"
+      ],
+      "reason": "The logo is two purples, and this is the stronger one.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://doc2x.noedgeai.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#7748F9"
+          ],
+          "evidence": "its styles set the brand colour to #7748F9"
+        },
+        {
+          "kind": "logo",
+          "url": "https://open.noedgeai.com/assets/doc2x-open-favicon-a1gw38BD.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#7748F9",
+            "#BFABFB"
+          ],
+          "evidence": "contains #7748F9, #BFABFB"
+        }
+      ]
+    },
+    "docsearch": {
+      "primary": "#5468FF",
+      "palette": [
+        "#5468FF"
+      ],
+      "reason": "DocSearch mark is entirely #5468FF; #FFFFFF is a tile background.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://docsearch.algolia.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#5468FF"
+          ],
+          "evidence": "its styles set --brand to #5468FF; its styles set --accent to #5468FF; 4 buttons in #5468FF"
+        },
+        {
+          "kind": "logo",
+          "url": "https://docsearch.algolia.com/img/favicon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#5468FF"
+          ],
+          "evidence": "contains #5468FF"
+        }
+      ]
+    },
+    "essentialai": {
+      "primary": "#31008C",
+      "palette": [
+        "#31008C",
+        "#6A46AC",
+        "#111322"
+      ],
+      "reason": "The logo is all purple, and this shade covers most of it.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://essential.ai/essential-ai-logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#6A46AC",
+            "#31008C",
+            "#111322"
+          ],
+          "evidence": "contains #6A46AC, #31008C, #111322: “purple gradient mark, #111322 wordmark”"
+        }
+      ]
+    },
+    "fastgpt": {
+      "primary": "#326DFF",
+      "palette": [
+        "#326DFF",
+        "#8EAEFF"
+      ],
+      "reason": "The logo is all blue, and this shade covers most of it.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://cloud.fastgpt.io/login?lastRoute=%2Fdashboard%2Fagent",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#3370FF"
+          ],
+          "evidence": "its styles set --chakra-colors-primary-9 to #3370FF; its styles set --chakra-colors-primary-600 to #3370FF; 2 buttons in #3370FF"
+        },
+        {
+          "kind": "website",
+          "url": "https://doc.fastgpt.io/guide/getting-started",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#3370FF"
+          ],
+          "evidence": "1 links in #3370FF"
+        },
+        {
+          "kind": "logo",
+          "url": "https://fastgpt.io/logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#326DFF",
+            "#8EAEFF"
+          ],
+          "evidence": "contains #326DFF, #8EAEFF: “gradients”"
+        }
+      ]
+    },
+    "figma": {
+      "primary": null,
+      "palette": [
+        "#FF3737",
+        "#FF7237",
+        "#874FFF",
+        "#00B6FF",
+        "#24CB71"
+      ],
+      "reason": "No colour leads the logo and the brand names none.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://static.figma.com/app/icon/2/favicon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#24CB71",
+            "#FF7237",
+            "#00B6FF",
+            "#FF3737",
+            "#874FFF"
+          ],
+          "evidence": "contains #24CB71, #FF7237, #00B6FF, #FF3737, #874FFF"
+        },
+        {
+          "kind": "kit",
+          "url": "https://cdn.sanity.io/files/599r6htc/regionalized/9200bce6d92988205ab756696d291c8adcf1ff5b.zip",
+          "archivePath": "Figma Brand Assets/Figma Icon (Full-color)/Figma Icon (Full-color).svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#00B6FF",
+            "#24CB71",
+            "#874FFF",
+            "#FF3737",
+            "#FF7237"
+          ],
+          "evidence": "contains #00B6FF, #24CB71, #874FFF, #FF3737, #FF7237"
+        }
+      ]
+    },
+    "flexai": {
+      "primary": null,
+      "palette": [],
+      "reason": "Its logos are only black or white. The website's blue is close to our #00349F but not the same.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://mintcdn.com/flexai-51114f49/dNvzWOTcJQw0Ozyk/assets/images/flexai-light.svg",
+          "retrieved": "2026-12-22",
+          "colours": [],
+          "evidence": "the logo’s ink: fill=\"black\""
+        },
+        {
+          "kind": "logo",
+          "url": "https://mintcdn.com/flexai-51114f49/dNvzWOTcJQw0Ozyk/assets/images/flexai-dark.svg",
+          "retrieved": "2026-12-22",
+          "colours": [],
+          "evidence": "the logo’s ink: fill=\"white\""
+        }
+      ]
+    },
+    "friendli": {
+      "primary": "#2A62DB",
+      "palette": [
+        "#2A62DB",
+        "#1D4CB3"
+      ],
+      "reason": "The live website names this as the brand colour and the favicon uses it. The older download kit has #1D4CB3.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://friendli.ai/favicon/favicon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#2A62DB"
+          ],
+          "evidence": "contains #2A62DB"
+        },
+        {
+          "kind": "website",
+          "url": "https://friendli.ai/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#2A62DB"
+          ],
+          "evidence": "its styles set --core-color-blue-brand to #2A62DB; its styles set --color-bg-primary-strong-base to #2A62DB; 1 buttons in #2A62DB"
+        },
+        {
+          "kind": "kit",
+          "url": "https://friendli.ai/assets/friendliai-logos.zip",
+          "archivePath": "FriendliAI Symbol/Primary/RGB/friendliai-symbol-primary-rgb.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#1D4CB3"
+          ],
+          "evidence": "contains #1D4CB3: “Folder named Primary/RGB”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://mintcdn.com/friendliai/Xn-EfFlXFvptInk9/static/svgs/logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#1D4CB3"
+          ],
+          "evidence": "contains #1D4CB3"
+        }
+      ]
+    },
+    "futureagi": {
+      "primary": "#7857FC",
+      "palette": [
+        "#7857FC",
+        "#8B44FF",
+        "#CF6BE8",
+        "#7A40D9"
+      ],
+      "reason": "Its app and docs both name this as the brand colour, and it is in the logo. It replaces #8B44FF.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://docs.futureagi.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#7857FC"
+          ],
+          "evidence": "its styles set --color-accent-brand to #7857FC; its styles set --color-accent-primary to #7857FC"
+        },
+        {
+          "kind": "website",
+          "url": "https://app.futureagi.com/auth/jwt/login?returnTo=%2Fdashboard%2Ffalcon-ai",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#7857FC"
+          ],
+          "evidence": "its styles set --primary-main to #7857FC; its styles set --ds-accent-solid to #7857FC"
+        },
+        {
+          "kind": "logo",
+          "url": "https://raw.githubusercontent.com/future-agi/future-agi/main/frontend/public/favicon/logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#CF6BE8",
+            "#7857FC",
+            "#8B44FF",
+            "#7A40D9"
+          ],
+          "evidence": "contains #CF6BE8, #7857FC, #8B44FF, #7A40D9"
+        }
+      ]
+    },
+    "gemini": {
+      "primary": "#3186FF",
+      "palette": [
+        "#3186FF",
+        "#FC413D",
+        "#FBBC04",
+        "#00B95C",
+        "#FFE432",
+        "#749BFF",
+        "#FFEE48"
+      ],
+      "reason": "Blue covers about half of the logo; the other colours are much smaller.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://gemini.google.com/app",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#3186FF"
+          ],
+          "evidence": "its styles set --gem-sys-color--brand-blue to #3186FF"
+        },
+        {
+          "kind": "logo",
+          "url": "https://gemini.google/about/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#3186FF",
+            "#FC413D",
+            "#FBBC04",
+            "#00B95C",
+            "#FFE432",
+            "#749BFF",
+            "#FFEE48"
+          ],
+          "evidence": "contains #3186FF, #FC413D, #FBBC04, #00B95C, #FFE432, #749BFF, #FFEE48: “inline header logo SVG”"
+        }
+      ]
+    },
+    "github": {
+      "primary": "#0FBF3E",
+      "palette": [
+        "#0FBF3E"
+      ],
+      "reason": "GitHub calls green its hero colour, but its logo is normally black or white. GitHub Green is named the hero colour, though the logo itself is normally black or white.",
+      "sources": [
+        {
+          "kind": "guideline",
+          "url": "https://brand.github.com/foundations/color",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#0FBF3E"
+          ],
+          "evidence": "contains #0FBF3E: “with a singular hero color green ... green should be the key player”"
+        }
+      ]
+    },
+    "gradio": {
+      "primary": "#F97700",
+      "palette": [
+        "#F97700",
+        "#F9D100"
+      ],
+      "reason": "The logo runs from orange to yellow, and orange covers slightly more.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://gradio.app/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF7C00"
+          ],
+          "evidence": "3 buttons in #FF7C00"
+        },
+        {
+          "kind": "logo",
+          "url": "https://gradio.app/_app/immutable/assets/gradio-logo-with-title.3SNGTZpF.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#F9D100",
+            "#F97700"
+          ],
+          "evidence": "contains #F9D100, #F97700"
+        }
+      ]
+    },
+    "groq": {
+      "primary": "#F43E01",
+      "palette": [
+        "#F43E01"
+      ],
+      "reason": "The current favicon logo and the brand token both use #F43E01, not #F55036 (which only survives in console styling).",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://groq.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#F43E01"
+          ],
+          "evidence": "its styles set --color-brand to #F43E01; its styles set --color-orange-brand to #F43E01; 3 links in #F43E01"
+        },
+        {
+          "kind": "logo",
+          "url": "https://groq.com/favicon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#F43E01"
+          ],
+          "evidence": "contains #F43E01"
+        },
+        {
+          "kind": "website",
+          "url": "https://groq.com/_next/static/css/e98a006a4b85c934.css",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#F43E01"
+          ],
+          "evidence": "contains #F43E01: “--color-brand:#f43e01”"
+        }
+      ]
+    },
+    "hailuo": {
+      "primary": "#7264F4",
+      "palette": [
+        "#7264F4",
+        "#FFD400",
+        "#FF891F",
+        "#E4659A",
+        "#DB2ED7"
+      ],
+      "reason": "This is the purple in the current logo. The website's brand purple, #7657FF, is nearly the same and points to it.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://hailuoai.video/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FFD400",
+            "#FF891F",
+            "#E4659A",
+            "#DB2ED7",
+            "#7264F4"
+          ],
+          "evidence": "the inline logo contains #FFD400, #FF891F, #E4659A, #DB2ED7, #7264F4"
+        }
+      ]
+    },
+    "helmcode": {
+      "primary": "#4934E1",
+      "palette": [
+        "#4934E1"
+      ],
+      "reason": "The brand page says the symbol is always indigo #4934E1.",
+      "sources": [
+        {
+          "kind": "guideline",
+          "url": "https://helmcode.com/brand",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#4934E1"
+          ],
+          "evidence": "contains #4934E1: “Recolor the symbol — it is always indigo #4934E1”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://helmcode.com/branding/symbol/helmcode-symbol-color.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#4934E1"
+          ],
+          "evidence": "contains #4934E1"
+        }
+      ]
+    },
+    "huggingface": {
+      "primary": "#FFD21E",
+      "palette": [
+        "#FFD21E",
+        "#FF9D00",
+        "#6B7280",
+        "#FF323D",
+        "#32343D"
+      ],
+      "reason": "The brand page lists this yellow first, and it covers most of the logo.",
+      "sources": [
+        {
+          "kind": "guideline",
+          "url": "https://huggingface.co/brand",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FFD21E",
+            "#FF9D00",
+            "#6B7280"
+          ],
+          "evidence": "contains #FFD21E, #FF9D00, #6B7280: “HF Colors”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://huggingface.co/datasets/huggingface/brand-assets/resolve/main/hf-logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FFD21E",
+            "#FF9D00",
+            "#FF323D",
+            "#32343D"
+          ],
+          "evidence": "contains #FFD21E, #FF9D00, #FF323D, #32343D"
+        }
+      ]
+    },
+    "inceptron": {
+      "primary": "#1D1D9E",
+      "palette": [
+        "#1D1D9E",
+        "#EB048E",
+        "#2CF0FF"
+      ],
+      "reason": "Its docs use this indigo as their main colour, and it is in the logo.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://docs.inceptron.io/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#1D1D9E"
+          ],
+          "evidence": "its styles set --primary to #1D1D9E; 4 links in #1D1D9E"
+        },
+        {
+          "kind": "logo",
+          "url": "https://www.inceptron.io/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#EB048E",
+            "#1D1D9E",
+            "#2CF0FF"
+          ],
+          "evidence": "contains #EB048E, #1D1D9E, #2CF0FF: “inline header SVG”"
+        }
+      ]
+    },
+    "inference": {
+      "primary": "#FF4405",
+      "palette": [
+        "#FF4405"
+      ],
+      "reason": "The guideline names orange as primary accent; the colour logo adds yellow and blue, with an ink or cloud bar depending on background.",
+      "sources": [
+        {
+          "kind": "guideline",
+          "url": "https://inference.net/brand/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF4405"
+          ],
+          "evidence": "contains #FF4405: “Orange: Primary accent”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://inference.net/graphics/brand/inference-mark-color-on-light.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF4405"
+          ],
+          "evidence": "contains #FF4405"
+        },
+        {
+          "kind": "logo",
+          "url": "https://inference.net/graphics/brand/inference-mark-color-on-dark.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF4405"
+          ],
+          "evidence": "contains #FF4405"
+        }
+      ]
+    },
+    "internlm": {
+      "primary": "#858599",
+      "palette": [
+        "#858599"
+      ],
+      "reason": "This grey-blue is the only colour in the logo. The website's blue, #0D53DE, is not in it.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://raw.githubusercontent.com/InternLM/InternLM/main/assets/logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#858599"
+          ],
+          "evidence": "contains #858599"
+        }
+      ]
+    },
+    "jina": {
+      "primary": "#009191",
+      "palette": [
+        "#009191"
+      ],
+      "reason": "The logo kit is teal, coral and yellow, and the site CSS names the teal as primary (#81E3EE in dark mode).",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://jina.ai/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#009191"
+          ],
+          "evidence": "5 texts and 3 icons in #009191"
+        },
+        {
+          "kind": "kit",
+          "url": "https://jina.ai/logo-Jina-1024.zip",
+          "archivePath": "logo-Jina-1024/Jina-color.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#009191"
+          ],
+          "evidence": "contains #009191"
+        },
+        {
+          "kind": "website",
+          "url": "https://jina.ai/assets/index-cl_2EzdV.css",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#009191"
+          ],
+          "evidence": "contains #009191: “--q-primary: #009191”"
+        }
+      ]
+    },
+    "kagi": {
+      "primary": "#FFB319",
+      "palette": [
+        "#FFB319"
+      ],
+      "reason": "The brand guide PDF lists Yellow #FFB319 as a main colour with graphite and white, and it is the logo yellow.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://kagi.com/welcome",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FFB319"
+          ],
+          "evidence": "its styles set --accent-yellow to #FFB319"
+        },
+        {
+          "kind": "kit",
+          "url": "https://staticmedia.kagi.com/kagi-marketing/Kagi_Media_Kit_2026.zip",
+          "archivePath": "Kagi Media Kit 2026/03_Logotype/03_Symbol/01_Yellow.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FFB319"
+          ],
+          "evidence": "contains #FFB319"
+        },
+        {
+          "kind": "logo",
+          "url": "https://kagi.com/asset/d6faabc/kagi_assets/logos/yellow_3.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FFB319"
+          ],
+          "evidence": "contains #FFB319"
+        }
+      ]
+    },
+    "kilo": {
+      "primary": "#FFDD00",
+      "palette": [
+        "#FFDD00"
+      ],
+      "reason": "The favicon logo is black on #FFDD00 and the CSS names that yellow brand-primary.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://kilo.ai/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FFDD00"
+          ],
+          "evidence": "its styles set --brand-primary to #FFDD00; its styles set --color-brand-primary to #FFDD00; 2 buttons in #FFDD00; 9 links in #FFDD00"
+        },
+        {
+          "kind": "website",
+          "url": "https://uts.kiloapps.io/authorize?response_type=code&client_id=kilo-web&redirect_uri=https%3A%2F%2Fapp.kilo.ai%2Fapi%2Fauth%2Futs%2Fcallback&scope=uts%3Abrowser-session.read&resource=https%3A%2F%2Futs.kiloapps.io&state=lfBVm7ule2_QcWngDbxPLNd2KVAb0UGqYIbl6Ox_ErM&code_challenge=fpkwNs8Epy1-WQu42rZFWqlsedlVZDXV3V7oeAr7jVs&code_challenge_method=S256",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FFDD00"
+          ],
+          "evidence": "its styles set --primary to #FFDD00; 1 buttons in #FFDD00"
+        },
+        {
+          "kind": "logo",
+          "url": "https://kilo.ai/favicon/favicon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FFDD00"
+          ],
+          "evidence": "contains #FFDD00"
+        },
+        {
+          "kind": "website",
+          "url": "https://kilo.ai/_next/static/css/525a17003b063a13.css",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FFDD00"
+          ],
+          "evidence": "contains #FFDD00: “--brand-primary:#fd0”"
+        }
+      ]
+    },
+    "kilocode": {
+      "primary": "#FFDD00",
+      "palette": [
+        "#FFDD00"
+      ],
+      "reason": "Current yellow is #FFDD00 in the VS Code icon and favicon (site CSS also has --brand-primary:#fd0); #F8F676 is an older Kilo yellow still in its newsletter repo.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://kilo.ai/docs/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FFDD00"
+          ],
+          "evidence": "1 buttons in #FFDD00"
+        },
+        {
+          "kind": "logo",
+          "url": "https://raw.githubusercontent.com/Kilo-Org/kilocode/HEAD/packages/kilo-vscode/assets/icons/kilo-dark.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FFDD00"
+          ],
+          "evidence": "contains #FFDD00: “yellow mark on black tile”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://kilo.ai/favicon/favicon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FFDD00"
+          ],
+          "evidence": "contains #FFDD00: “black mark on yellow tile”"
+        }
+      ]
+    },
+    "kimi": {
+      "primary": "#1783FF",
+      "palette": [
+        "#1783FF"
+      ],
+      "reason": "Official logo kit uses #1783FF as its only colour; the brand book swatch for blue is slightly different (#007CFF).",
+      "sources": [
+        {
+          "kind": "kit",
+          "url": "https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/1/2026-08-12/1d9u74p1l51jas5cp5oq0?response-content-disposition=attachment%3Bfilename%3Dkimi-logo-assets.zip",
+          "archivePath": "KIMI-logos/Logomark/SVG/Logomark_Light.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#1783FF"
+          ],
+          "evidence": "contains #1783FF: “logomark: blue dot plus black or white K”"
+        },
+        {
+          "kind": "kit",
+          "url": "https://kimi-file.kimi.ai/prod-chat-kimi/kfs/4/1/2026-08-12/1d9u74p1l51jas5cp5oq0?response-content-disposition=attachment%3Bfilename%3Dkimi-logo-assets.zip",
+          "archivePath": "KIMI-logos/Logomark/SVG/Logomark_Dark.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#1783FF"
+          ],
+          "evidence": "contains #1783FF: “same blue in the dark version”"
+        }
+      ]
+    },
+    "kwaipilot": {
+      "primary": "#3385FF",
+      "palette": [
+        "#3385FF",
+        "#ACC9E3",
+        "#BCD5EC",
+        "#07CCF8"
+      ],
+      "reason": "This blue is in its favicon, and its KAT-Coder page uses a very similar blue, #1A88FF, as its accent. The logo we ship is the pale version.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://kwaipilot.github.io/KAT-Coder/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#ACC9E3",
+            "#BCD5EC"
+          ],
+          "evidence": "contains #ACC9E3, #BCD5EC: “inline header logo gradients, fading to white”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://s16-def.ap4r.com/kos/s101/nlav112218/kwaipilot-oversea/icons/favicon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#3385FF",
+            "#07CCF8"
+          ],
+          "evidence": "contains #3385FF, #07CCF8: “favicon gradient”"
+        }
+      ]
+    },
+    "langdock": {
+      "primary": "#4469FC",
+      "palette": [
+        "#4469FC"
+      ],
+      "reason": "Brand kit shows the blue as its brand colour background. Colour logos are lockups; the first path is the mark (dark one: same URL with dark.svg).",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://docs.langdock.com/en/using-langdock/get-started/introduction",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#4469FC"
+          ],
+          "evidence": "its styles set --primary to #4469FC; its styles set --color-primary to #4469FC; 2 links in #4469FC"
+        },
+        {
+          "kind": "website",
+          "url": "https://app.langdock.com/login?redirect=%2F",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#4469FC"
+          ],
+          "evidence": "its styles set --primary-color to #4469FC; its styles set --ring-color-stroke-brand-focus to #4469FC; 1 buttons in #4469FC"
+        },
+        {
+          "kind": "guideline",
+          "url": "https://langdock.com/images/brand-blue.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#4469FC"
+          ],
+          "evidence": "contains #4469FC: “brand kit: logo with brand color background”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://mintcdn.com/langdock-34/URgvNwU7CYGZq8R7/logo/light.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#4469FC"
+          ],
+          "evidence": "contains #4469FC: “blue mark, navy wordmark”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://mintcdn.com/langdock-34/URgvNwU7CYGZq8R7/logo/dark.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#4469FC"
+          ],
+          "evidence": "contains #4469FC: “blue mark, white wordmark”"
+        }
+      ]
+    },
+    "langfuse": {
+      "primary": null,
+      "palette": [
+        "#FF5D5F",
+        "#4E9CFF"
+      ],
+      "reason": "The brand guide offers only the red and blue logo and names no main colour. Each covers about half.",
+      "sources": [
+        {
+          "kind": "kit",
+          "url": "https://langfuse.com/brand-assets.zip",
+          "archivePath": "brand-assets/icon/color/langfuse-icon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF5D5F",
+            "#4E9CFF"
+          ],
+          "evidence": "the colour icon contains only #FF5D5F and #4E9CFF"
+        },
+        {
+          "kind": "guideline",
+          "url": "https://langfuse.com/brand",
+          "retrieved": "2026-12-22",
+          "colours": [],
+          "evidence": "offers logo files; its text names no colours"
+        }
+      ]
+    },
+    "langgraph": {
+      "primary": "#7FC8FF",
+      "palette": [
+        "#7FC8FF",
+        "#161F34"
+      ],
+      "reason": "This light blue is the mark itself; the navy is only the tile. LangSmith uses the same colour.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://www.langchain.com/langgraph",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#7FC8FF"
+          ],
+          "evidence": "8 links in #7FC8FF"
+        },
+        {
+          "kind": "kit",
+          "url": "https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/6a9998494f7b532d49a38525_langchain-brand-assets.zip",
+          "archivePath": "langchain-brand-assets/:logos:OSS/SVG/Light/LangGraph_OSS Lockup_light.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#161F34",
+            "#7FC8FF"
+          ],
+          "evidence": "contains #161F34, #7FC8FF: “navy tile, light blue mark”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://cdn.prod.website-files.com/65b8cd72835ceeacd4449a53/6af1f8b9ebbf1b25490f6c83_nav-light-langgraph.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#7FC8FF",
+            "#161F34"
+          ],
+          "evidence": "contains #7FC8FF, #161F34"
+        }
+      ]
+    },
+    "langsmith": {
+      "primary": "#7FC8FF",
+      "palette": [
+        "#7FC8FF"
+      ],
+      "reason": "App icon is a #7FC8FF mark on a near-black #030710 tile, so #7FC8FF is its only chromatic colour.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://www.langchain.com/langsmith/observability",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#7FC8FF"
+          ],
+          "evidence": "8 links in #7FC8FF"
+        },
+        {
+          "kind": "logo",
+          "url": "https://smith.langchain.com/favicon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#7FC8FF"
+          ],
+          "evidence": "contains #7FC8FF: “light blue petals on near-black tile”"
+        }
+      ]
+    },
+    "livekit": {
+      "primary": "#1FD5F9",
+      "palette": [
+        "#1FD5F9"
+      ],
+      "reason": "LiveKit publishes blue #002CF2 for light and cyan #1FD5F9 for dark. Our colour icon is the cyan one. Shipping the pair needs its blue logo file too. Published pair: blue on light, cyan on dark. Cyan is given as main because the default \"LK-symbol-colored\" file uses it; no colour is named primary.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://livekit.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#20D5F9"
+          ],
+          "evidence": "3 buttons in #20D5F9; 3 links in #20D5F9"
+        },
+        {
+          "kind": "website",
+          "url": "https://cloud.livekit.io/login",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#20D5F9"
+          ],
+          "evidence": "3 links in #20D5F9"
+        },
+        {
+          "kind": "guideline",
+          "url": "https://livekit.com/brand",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#1FD5F9"
+          ],
+          "evidence": "contains #1FD5F9: “In dark mode, cyan delivers a strong accent ... In light mode, blue carries the same strength”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://livekit.com/brand/LK-symbol-colored-darkbg.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#1FD5F9"
+          ],
+          "evidence": "contains #1FD5F9: “for dark backgrounds”"
+        }
+      ]
+    },
+    "lmstudio": {
+      "primary": "#4F13BE",
+      "palette": [
+        "#4F13BE",
+        "#6E7EF3"
+      ],
+      "reason": "This is the purple end of the icon's gradient. The website's #4338CA is not in the logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://lmstudio.ai/assets/marketing/brand/page/logos/lm-studio-icon-color.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#6E7EF3",
+            "#4F13BE"
+          ],
+          "evidence": "contains #6E7EF3, #4F13BE"
+        },
+        {
+          "kind": "kit",
+          "url": "https://lmstudio.ai/assets/marketing/brand/download/logos/lm-studio-logos.zip",
+          "archivePath": "LM Studio Icon Color.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#6E7EF3",
+            "#4F13BE"
+          ],
+          "evidence": "contains #6E7EF3, #4F13BE"
+        }
+      ]
+    },
+    "lobehub": {
+      "primary": null,
+      "palette": [],
+      "reason": "Our #FFFFFF is only a tile background. The logo is an illustration with about 40 colours.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://raw.githubusercontent.com/lobehub/lobe-icons/HEAD/src/LobeHub/components/Color.tsx",
+          "retrieved": "2026-12-22",
+          "colours": [],
+          "evidence": "the full-colour logo"
+        }
+      ]
+    },
+    "longcat": {
+      "primary": "#29E154",
+      "palette": [
+        "#29E154"
+      ],
+      "reason": "Green is the only chromatic colour in the official logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://s3plus.meituan.net/aigc-media-resources/longcat/yeqian-logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#29E154"
+          ],
+          "evidence": "contains #29E154: “site favicon”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://raw.githubusercontent.com/meituan-longcat/LongCat-Flash-Chat/HEAD/figures/longcat_logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#29E154"
+          ],
+          "evidence": "contains #29E154"
+        }
+      ]
+    },
+    "magpie": {
+      "primary": null,
+      "palette": [],
+      "reason": "Its logo is only near-black or near-white. #4D6BFE came from Brandfetch, not the brand.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://raw.githubusercontent.com/yetone/magpie/HEAD/internal/gateway/chatpage/favicon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#1C1C1E",
+            "#F2F2F2"
+          ],
+          "evidence": "the logo’s ink: #1C1C1E, #F2F2F2"
+        },
+        {
+          "kind": "logo",
+          "url": "https://raw.githubusercontent.com/yetone/magpie/HEAD/build/icon/magpie.svg",
+          "retrieved": "2026-12-22",
+          "colours": [],
+          "evidence": "the logo’s ink: no fill set"
+        }
+      ]
+    },
+    "martllm": {
+      "primary": "#E11D2E",
+      "palette": [
+        "#E11D2E"
+      ],
+      "reason": "Brand page names MartLLM red, though the live favicon is a black mark on white.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://martllm.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#E11D2E"
+          ],
+          "evidence": "9 gradients using #E11D2E"
+        },
+        {
+          "kind": "guideline",
+          "url": "https://martllm.com/brand",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#E11D2E"
+          ],
+          "evidence": "contains #E11D2E: “Colors MartLLM red #E11D2E ... Keep the white mark on MartLLM red”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://martllm.com/brand/martllm-icon-red-rounded.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#E11D2E"
+          ],
+          "evidence": "contains #E11D2E"
+        }
+      ]
+    },
+    "meta": {
+      "primary": "#0064E0",
+      "palette": [
+        "#0064E0",
+        "#0082FB"
+      ],
+      "reason": "Meta's developer site uses this blue as its accent, and it is one of the two blues in the logo.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://www.meta.com/nl/en/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#0064E0"
+          ],
+          "evidence": "3 links in #0064E0"
+        },
+        {
+          "kind": "website",
+          "url": "https://ai.meta.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#0064E0"
+          ],
+          "evidence": "3 links in #0064E0"
+        },
+        {
+          "kind": "website",
+          "url": "https://www.meta.com/en-gb/about/?utm_source=about.meta.com&utm_medium=redirect",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#0064E0"
+          ],
+          "evidence": "9 buttons in #0064E0"
+        },
+        {
+          "kind": "logo",
+          "url": "https://static.xx.fbcdn.net/rsrc.php/yf/r/-7pQO6hUGK_.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#0082FB",
+            "#0064E0"
+          ],
+          "evidence": "contains #0082FB, #0064E0: “Meta symbol, icon of the Meta brand site”"
+        },
+        {
+          "kind": "website",
+          "url": "https://dev.meta.ai",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#0064E0",
+            "#0082FB"
+          ],
+          "evidence": "contains #0064E0, #0082FB: “developer site design tokens”"
+        }
+      ]
+    },
+    "minimax": {
+      "primary": "#F23F5D",
+      "palette": [
+        "#F23F5D",
+        "#E21680",
+        "#FF633A"
+      ],
+      "exception": "Almost exactly the middle of the logo's pink-to-orange gradient, so the logo shows it although no file names it. MiniMax names no main colour.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://mintcdn.com/minimax-cac98058/XYzsL2L2ynonu2Q_/logo/light.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#E21680",
+            "#FF633A"
+          ],
+          "evidence": "contains #E21680, #FF633A: “gradient mark, dark wordmark”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://mintcdn.com/minimax-cac98058/XYzsL2L2ynonu2Q_/logo/dark.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#E21680",
+            "#FF633A"
+          ],
+          "evidence": "contains #E21680, #FF633A"
+        }
+      ]
+    },
+    "morph": {
+      "primary": "#99D52A",
+      "palette": [
+        "#99D52A"
+      ],
+      "reason": "The docs site uses another green, #00EB81, and the brand page blocked the check. Live site declares #99D52A for its favicon mark, matching our colour logo; the docs logo uses #00EB81 with a different drawing, and the brand page is blocked (429), so confirm by eye.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://www.morphllm.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#99D52A"
+          ],
+          "evidence": "2 buttons in #99D52A; 7 links in #99D52A"
+        },
+        {
+          "kind": "logo",
+          "url": "https://morphllm.com",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#99D52A"
+          ],
+          "evidence": "contains #99D52A: “mask-icon href=\"/favicon.svg\" color=\"#99D52A\"”"
+        }
+      ]
+    },
+    "munito": {
+      "primary": "#702CF6",
+      "palette": [
+        "#702CF6",
+        "#9A68FA",
+        "#4A1FA8",
+        "#B8D93A",
+        "#D7FA4A",
+        "#211629",
+        "#F0EEF3"
+      ],
+      "reason": "The brand guide gives this violet to Munito's own artwork.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://munito.ai/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#702CF6"
+          ],
+          "evidence": "its styles set --accent to #702CF6; its styles set --chart-primary to #702CF6; 4 buttons in #702CF6; 3 links in #702CF6"
+        },
+        {
+          "kind": "website",
+          "url": "https://docs.munito.ai/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#702CF6"
+          ],
+          "evidence": "its styles set --accent to #702CF6; its styles set --chart-primary to #702CF6; 1 buttons in #702CF6; 3 links in #702CF6"
+        },
+        {
+          "kind": "guideline",
+          "url": "https://docs.munito.ai/brand",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#702CF6",
+            "#9A68FA",
+            "#4A1FA8",
+            "#D7FA4A",
+            "#211629",
+            "#F0EEF3"
+          ],
+          "evidence": "contains #702CF6, #9A68FA, #4A1FA8, #D7FA4A, #211629, #F0EEF3: “violet #702cf6: munito, artwork and focus on light”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://docs.munito.ai/brand/kit/munito/munito.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#9A68FA",
+            "#702CF6",
+            "#4A1FA8",
+            "#211629",
+            "#B8D93A",
+            "#F0EEF3"
+          ],
+          "evidence": "contains #9A68FA, #702CF6, #4A1FA8, #211629, #B8D93A, #F0EEF3"
+        }
+      ]
+    },
+    "nebius": {
+      "primary": "#E0FF4F",
+      "palette": [
+        "#E0FF4F"
+      ],
+      "reason": "Media kit and site logo use lime #E0FF4F; our #DAFF33 appears only in the favicon, which is also the only separate mark.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://nebius.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#E0FF4F"
+          ],
+          "evidence": "1 buttons in #E0FF4F"
+        },
+        {
+          "kind": "logo",
+          "url": "https://nebius.com/logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#E0FF4F"
+          ],
+          "evidence": "contains #E0FF4F"
+        },
+        {
+          "kind": "kit",
+          "url": "https://assets.nebius.com/assets/2dd2ad13-45c1-4429-a47c-156bedd4d71d/NEBIUS-logos%2807.25%29%20%281%29.zip?cache-buster=2025-08-27T11:29:04.907Z",
+          "archivePath": "SVGs/NEBIUS-color.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#E0FF4F"
+          ],
+          "evidence": "contains #E0FF4F"
+        }
+      ]
+    },
+    "neuralwatt": {
+      "primary": "#D55934",
+      "palette": [
+        "#D55934"
+      ],
+      "reason": "Terracotta is the only strong colour in the primary palette and has its own logomark.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://neuralwatt.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#D55934"
+          ],
+          "evidence": "its styles set --nw-accent to #D55934; its styles set --scene-accent to #D55934; 5 buttons in #D55934"
+        },
+        {
+          "kind": "website",
+          "url": "https://neuralwatt.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#D55934"
+          ],
+          "evidence": "its styles set --nw-accent to #D55934; its styles set --scene-accent to #D55934; 5 buttons in #D55934"
+        },
+        {
+          "kind": "guideline",
+          "url": "https://neuralwatt.com/brand",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#D55934"
+          ],
+          "evidence": "contains #D55934: “Terracotta #D55934”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://neuralwatt.com/static/brand/neuralwatt-logomark-terracotta.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#D55934"
+          ],
+          "evidence": "contains #D55934"
+        }
+      ]
+    },
+    "nousresearch": {
+      "primary": "#0000F2",
+      "palette": [
+        "#0000F2"
+      ],
+      "reason": "This blue is from the stamp on the Nous site; other Nous artwork is black and white. Nous' own site stamp is a single blue, #0000F2; the Hermes Agent app icon is black and white.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://nousresearch.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#0000F2"
+          ],
+          "evidence": "its styles set --hermes-primary to #0000F2; 2 buttons in #0000F2; 18 links in #0000F2"
+        },
+        {
+          "kind": "website",
+          "url": "https://portal.nousresearch.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#0000F2",
+            "#0000F0"
+          ],
+          "evidence": "its styles set --hermes-primary to #0000F2; its styles set --privy-color-accent to #0000F0; 3 buttons in #0000F2; 8 links in #0000F2"
+        },
+        {
+          "kind": "website",
+          "url": "https://hermesagent.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#0000F2"
+          ],
+          "evidence": "2 buttons in #0000F2; 16 links in #0000F2"
+        },
+        {
+          "kind": "logo",
+          "url": "https://nousresearch.com/assets/nous-web/nous-stamp-light.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#0000F2"
+          ],
+          "evidence": "contains #0000F2: “whole stamp in one blue”"
+        }
+      ]
+    },
+    "novelai": {
+      "primary": "#F5F3C2",
+      "palette": [
+        "#F5F3C2"
+      ],
+      "reason": "Blonde is listed first under \"Main Colors\" and is the only coloured logo version; #E1E4FF is not on the page.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://docs.novelai.net/en",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#F5F3C2"
+          ],
+          "evidence": "1 buttons in #F5F3C2; 13 links in #F5F3C2"
+        },
+        {
+          "kind": "guideline",
+          "url": "https://novelai.net/assets",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#F5F3C2"
+          ],
+          "evidence": "contains #F5F3C2: “Main Colors Blonde #F5F3C2”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://novelai.net/_next/static/media/logo_alt.1mb5u_4c26jp_.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#F5F3C2"
+          ],
+          "evidence": "contains #F5F3C2"
+        }
+      ]
+    },
+    "opper": {
+      "primary": null,
+      "palette": [
+        "#8CECF2",
+        "#F9B58C",
+        "#1B2E40"
+      ],
+      "reason": "The logo runs from pale cyan to peach and neither leads. The docs' #14CDCD is not in it.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://mintcdn.com/opper/EXrQN6z6604ZsBuP/logo/light.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#8CECF2",
+            "#F9B58C",
+            "#1B2E40"
+          ],
+          "evidence": "contains #8CECF2, #F9B58C, #1B2E40"
+        }
+      ]
+    },
+    "palm": {
+      "primary": null,
+      "palette": [
+        "#F9AB00",
+        "#5BB974",
+        "#129EAF",
+        "#AF5CF7",
+        "#FF8BCB",
+        "#FA7B17",
+        "#4285F4"
+      ],
+      "reason": "No colour leads the logo and the brand names none.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://developers.google.com/static/focus/images/palm-logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#F9AB00",
+            "#5BB974",
+            "#129EAF",
+            "#AF5CF7",
+            "#FF8BCB",
+            "#FA7B17",
+            "#4285F4"
+          ],
+          "evidence": "contains #F9AB00, #5BB974, #129EAF, #AF5CF7, #FF8BCB, #FA7B17, #4285F4"
+        }
+      ]
+    },
+    "parallel": {
+      "primary": "#FC631A",
+      "palette": [
+        "#FC631A"
+      ],
+      "reason": "Orange is listed first in the brand colours but is not called primary, and the site uses #FF590A. Orange is listed first but not labelled primary, and the site token uses a slightly different orange (#FF590A); logos themselves are one-ink only.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://parallel.ai/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FB631B"
+          ],
+          "evidence": "its styles set --color-brand to #FB631B; 5 buttons in #FB631B; 10 links in #FB631B"
+        },
+        {
+          "kind": "website",
+          "url": "https://docs.parallel.ai/getting-started/overview",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FB631B"
+          ],
+          "evidence": "its styles set --primary to #FB631B; its styles set --color-primary to #FB631B; 1 buttons in #FB631B; 1 links in #FB631B"
+        },
+        {
+          "kind": "guideline",
+          "url": "https://parallel.ai/brand",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FC631A"
+          ],
+          "evidence": "contains #FC631A: “Brand colors”"
+        }
+      ]
+    },
+    "parasail": {
+      "primary": "#0E0097",
+      "palette": [
+        "#0E0097"
+      ],
+      "reason": "The console symbol is this blue, but the marketing site logo is black and white. Low confidence: the console symbol is blue, but the marketing site logo is off-white on near-black and the docs icon is another blue.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://platform.parasail.io/login?from=%2F",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#0E0097"
+          ],
+          "evidence": "its styles set --accent to #0E0097; 1 buttons in #0E0097"
+        },
+        {
+          "kind": "logo",
+          "url": "https://platform.parasail.io/parasail-symbol.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#0E0097"
+          ],
+          "evidence": "contains #0E0097: “whole symbol”"
+        }
+      ]
+    },
+    "perceptron": {
+      "primary": null,
+      "palette": [],
+      "reason": "Our #F8F4EB is just the off-white version of its logo, not a main colour.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.perceptron.inc/icons/favicon-dark.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#1E130E"
+          ],
+          "evidence": "the logo’s ink: #1E130E"
+        },
+        {
+          "kind": "logo",
+          "url": "https://www.perceptron.inc/icons/favicon-light.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#F8F4EB"
+          ],
+          "evidence": "the logo’s ink: #F8F4EB"
+        }
+      ]
+    },
+    "pika": {
+      "primary": null,
+      "palette": [],
+      "reason": "Its icon is pure black and white. #FDF7EF is not in it.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://pika.art/icon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [],
+          "evidence": "the logo’s ink: #000, #FFF"
+        }
+      ]
+    },
+    "pixverse": {
+      "primary": null,
+      "palette": [
+        "#442FBA",
+        "#E470EC",
+        "#FE9E58",
+        "#E36CFA",
+        "#FFA052"
+      ],
+      "reason": "No colour leads the logo and the brand names none.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://media.pixverse.ai/asset/media/pixverse-logo-symbol-color-20261216.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#442FBA",
+            "#E470EC",
+            "#FE9E58",
+            "#E36CFA",
+            "#FFA052"
+          ],
+          "evidence": "contains #442FBA, #E470EC, #FE9E58, #E36CFA, #FFA052"
+        }
+      ]
+    },
+    "player2": {
+      "primary": "#3B3596",
+      "palette": [
+        "#3B3596",
+        "#5E53E7"
+      ],
+      "reason": "This purple covers most of the logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://player2.game",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#5E53E7",
+            "#3B3596"
+          ],
+          "evidence": "contains #5E53E7, #3B3596: “inline header logo”"
+        }
+      ]
+    },
+    "poe": {
+      "primary": "#8364FF",
+      "palette": [
+        "#8364FF",
+        "#46A6F7",
+        "#FF44D3",
+        "#CF4BFF"
+      ],
+      "reason": "Purple covers most of the coloured part of the logo. The site's #5D5CDE is not in it, but also points to purple.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://creator.poe.com/img/favicon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#46A6F7",
+            "#8364FF",
+            "#FF44D3",
+            "#CF4BFF"
+          ],
+          "evidence": "contains #46A6F7, #8364FF, #FF44D3, #CF4BFF"
+        }
+      ]
+    },
+    "railway": {
+      "primary": null,
+      "palette": [],
+      "reason": "Its official logos are only near-black or white. #853BCE is just a shade in its website's styles.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://railway.com/brand/logo-dark.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#100F13"
+          ],
+          "evidence": "the logo’s ink: #100F13"
+        },
+        {
+          "kind": "logo",
+          "url": "https://railway.com/brand/logo-light.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FFFFFF"
+          ],
+          "evidence": "the logo’s ink: #FFFFFF"
+        }
+      ]
+    },
+    "raycast": {
+      "primary": "#FF6363",
+      "palette": [
+        "#FF6363"
+      ],
+      "reason": "Press kit names #FF6363 primary; separate light and dark SVG logos exist, both red.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://www.raycast.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF6363"
+          ],
+          "evidence": "1 links in #FF6363"
+        },
+        {
+          "kind": "guideline",
+          "url": "https://www.raycast.com/press",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF6363"
+          ],
+          "evidence": "contains #FF6363: “Brand Red Primary brand color #FF6363”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://fz1sd71lwhbqy6sh.public.blob.vercel-storage.com/press/images/logo/raycast-logo-light.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF6363"
+          ],
+          "evidence": "contains #FF6363"
+        },
+        {
+          "kind": "logo",
+          "url": "https://fz1sd71lwhbqy6sh.public.blob.vercel-storage.com/press/images/logo/raycast-logo-dark.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF6363"
+          ],
+          "evidence": "contains #FF6363"
+        }
+      ]
+    },
+    "rsshub": {
+      "primary": "#FF8549",
+      "palette": [
+        "#FF8549",
+        "#FFD6A6",
+        "#FF2900"
+      ],
+      "reason": "The logo is three shades of orange, and this one covers the most.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://docs.rsshub.app/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF894C"
+          ],
+          "evidence": "its styles set --vp-c-brand to #FF894C; its styles set --vp-c-brand-1 to #FF894C; 2 links in #FF894C"
+        },
+        {
+          "kind": "logo",
+          "url": "https://raw.githubusercontent.com/DIYgod/RSSHub/master/lib/assets/logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FFD6A6",
+            "#FF8549",
+            "#FF2900"
+          ],
+          "evidence": "contains #FFD6A6, #FF8549, #FF2900"
+        }
+      ]
+    },
+    "sailresearch": {
+      "primary": "#2C4681",
+      "palette": [
+        "#2C4681"
+      ],
+      "reason": "Single-colour navy logo, and the site token is named brand blue. The favicon is the mark alone.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://www.sailresearch.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#2C4681"
+          ],
+          "evidence": "its styles set --sail-brand-blue to #2C4681; 1 buttons in #2C4681; 1 links in #2C4681"
+        },
+        {
+          "kind": "website",
+          "url": "https://docs.sailresearch.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#2C4681"
+          ],
+          "evidence": "its styles set --primary to #2C4681; its styles set --color-primary to #2C4681"
+        },
+        {
+          "kind": "logo",
+          "url": "https://www.sailresearch.com/images/sail.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#2C4681"
+          ],
+          "evidence": "contains #2C4681"
+        },
+        {
+          "kind": "logo",
+          "url": "https://docs.sailresearch.com/favicon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#2C4681"
+          ],
+          "evidence": "contains #2C4681: “mark on off-white tile”"
+        },
+        {
+          "kind": "website",
+          "url": "https://www.sailresearch.com/_next/static/immutable/chunks/27acjq9ryjnbe.css",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#2C4681"
+          ],
+          "evidence": "contains #2C4681: “--sail-brand-blue:#2c4681”"
+        }
+      ]
+    },
+    "sillytavern": {
+      "primary": "#A11B1B",
+      "palette": [
+        "#A11B1B"
+      ],
+      "reason": "Official SVG logo is red #A11B1B with white; #333333 appears nowhere in it.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://raw.githubusercontent.com/SillyTavern/SillyTavern/release/public/img/logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#A11B1B"
+          ],
+          "evidence": "contains #A11B1B"
+        }
+      ]
+    },
+    "skywork": {
+      "primary": "#4D5EFF",
+      "palette": [
+        "#4D5EFF",
+        "#00FFCE"
+      ],
+      "reason": "The logo is half blue, half mint. The website's styles call this one the brand blue.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://skywork.ai/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#4D5EFF"
+          ],
+          "evidence": "its styles set --brand-brand03-blue to #4D5EFF"
+        },
+        {
+          "kind": "logo",
+          "url": "https://skywork.ai/favicon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#4D5EFF",
+            "#00FFCE"
+          ],
+          "evidence": "contains #4D5EFF, #00FFCE: “URL returns an HTML page holding the inline SVG logo”"
+        }
+      ]
+    },
+    "sofya": {
+      "primary": "#3A4A7A",
+      "palette": [
+        "#3A4A7A"
+      ],
+      "reason": "Press kit names slate indigo primary. Assumes the search API at sofya.co, not the medical company sofya.ai.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://sofya.co/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#3A4A7A"
+          ],
+          "evidence": "its styles set --primary to #3A4A7A; 7 buttons in #3A4A7A; 21 links in #3A4A7A"
+        },
+        {
+          "kind": "guideline",
+          "url": "https://sofya.co/press",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#3A4A7A"
+          ],
+          "evidence": "contains #3A4A7A: “Slate indigo #3A4A7A Primary.”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://sofya.co/static/sofya-icon-transparent.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#3A4A7A"
+          ],
+          "evidence": "contains #3A4A7A"
+        },
+        {
+          "kind": "logo",
+          "url": "https://sofya.co/static/sofya-wordmark-dark.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#3A4A7A"
+          ],
+          "evidence": "contains #3A4A7A: “dark version adds a light outline”"
+        }
+      ]
+    },
+    "soniox": {
+      "primary": "#1881FF",
+      "palette": [
+        "#1881FF"
+      ],
+      "reason": "Brand page names #1881FF primary on both light and dark backgrounds.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://soniox.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#1881FF"
+          ],
+          "evidence": "9 links in #1881FF"
+        },
+        {
+          "kind": "website",
+          "url": "https://console.soniox.com/signin/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#1881FF"
+          ],
+          "evidence": "its styles set --mantine-primary-color-6 to #1881FF; 1 buttons in #1881FF; 2 links in #1881FF"
+        },
+        {
+          "kind": "guideline",
+          "url": "https://soniox.com/brand",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#1881FF"
+          ],
+          "evidence": "contains #1881FF: “Soniox blue is the primary brand color”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://soniox.com/images/brand/soniox-icon-white-blue.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#1881FF"
+          ],
+          "evidence": "contains #1881FF: “blue icon on white”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://soniox.com/images/brand/soniox-icon-blue-white.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#1881FF"
+          ],
+          "evidence": "contains #1881FF: “white icon on blue”"
+        }
+      ]
+    },
+    "sync": {
+      "primary": null,
+      "palette": [],
+      "reason": "Every official logo file is black or white. #0000FF is just a colour in its website's styles.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://sync.so/favicon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#000000",
+            "#FFFFFF"
+          ],
+          "evidence": "the logo’s ink: #000000, #FFFFFF"
+        }
+      ]
+    },
+    "tencentcloud": {
+      "primary": "#0052D9",
+      "palette": [
+        "#0052D9",
+        "#00A3FF",
+        "#00C8DC",
+        "#006EFF"
+      ],
+      "reason": "The international site uses the logo in this one blue.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://cloud.tencent.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#0052D9"
+          ],
+          "evidence": "18 texts in #0052D9"
+        },
+        {
+          "kind": "logo",
+          "url": "https://cloudcache.tencent-cloud.com/open_proj/proj_qcloud_v2/gateway/portal/css/img/nav/logo-bg-color.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#00A3FF",
+            "#00C8DC",
+            "#006EFF"
+          ],
+          "evidence": "contains #00A3FF, #00C8DC, #006EFF"
+        },
+        {
+          "kind": "logo",
+          "url": "https://staticintl.cloudcachetci.com/yehe/backend-news/VYt5270_qc-topnav-logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#0052D9"
+          ],
+          "evidence": "contains #0052D9: “international site logo, one colour”"
+        }
+      ]
+    },
+    "tinyapi": {
+      "primary": "#F97316",
+      "palette": [
+        "#F97316",
+        "#FBBF24"
+      ],
+      "reason": "This orange starts the logo's gradient, and the site's accent, #F97415, is almost the same.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://tinyapi.rest/tinyapi_logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#F97316",
+            "#FBBF24"
+          ],
+          "evidence": "contains #F97316, #FBBF24"
+        }
+      ]
+    },
+    "together": {
+      "primary": "#FC4C02",
+      "palette": [
+        "#FC4C02",
+        "#EF2CC1",
+        "#CAAEF5"
+      ],
+      "reason": "Its app and docs both use this orange as their single main and accent colour, and it is one of the three logo colours.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://www.together.ai/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FC4C02"
+          ],
+          "evidence": "its styles set --brand--brand-orange to #FC4C02"
+        },
+        {
+          "kind": "website",
+          "url": "https://api.together.ai/signin?redirectUrl=%2F",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FC4C02"
+          ],
+          "evidence": "its styles set --accent to #FC4C02; its styles set --primary to #FC4C02; 1 buttons in #FC4C02; 2 links in #FC4C02"
+        },
+        {
+          "kind": "website",
+          "url": "https://docs.together.ai/intro",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FC4C02"
+          ],
+          "evidence": "its styles set --primary to #FC4C02; its styles set --color-primary to #FC4C02; 2 links in #FC4C02"
+        },
+        {
+          "kind": "kit",
+          "url": "https://cdn.prod.website-files.com/69654e88dce9154b5f1206dd/69a6dad66e8b98c718262888_together-ai-logo-suite.zip",
+          "archivePath": "Together AI Logo Suite/SVG/Color+Black/TogetherAI_Logo_021026_Logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#EF2CC1",
+            "#CAAEF5",
+            "#FC4C02"
+          ],
+          "evidence": "contains #EF2CC1, #CAAEF5, #FC4C02: “official three-colour mark”"
+        },
+        {
+          "kind": "guideline",
+          "url": "https://www.together.ai/brand",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#EF2CC1",
+            "#CAAEF5",
+            "#FC4C02"
+          ],
+          "evidence": "contains #EF2CC1, #CAAEF5, #FC4C02: “\"Our primary palette is comprised of three foundational color families\"”"
+        }
+      ]
+    },
+    "upstage": {
+      "primary": "#805CFB",
+      "palette": [
+        "#805CFB",
+        "#B0BFFF"
+      ],
+      "reason": "The brand's purple logo is this colour. The website's #5B52FF is not in it.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://cdn.prod.website-files.com/6743d5190bb2b52f38e99e37/6748713db65988aab4e2dbf7_G.WEB.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#805CFB",
+            "#B0BFFF"
+          ],
+          "evidence": "contains #805CFB, #B0BFFF"
+        }
+      ]
+    },
+    "vllm": {
+      "primary": "#30A2FF",
+      "palette": [
+        "#30A2FF",
+        "#FDB515"
+      ],
+      "reason": "Blue covers about two thirds of the logo; the rest is yellow.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://vllm.ai/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#30A2FF"
+          ],
+          "evidence": "8 links in #30A2FF"
+        },
+        {
+          "kind": "logo",
+          "url": "https://vllm.ai/vLLM-Logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FDB515",
+            "#30A2FF"
+          ],
+          "evidence": "contains #FDB515, #30A2FF: “yellow and blue mark”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://raw.githubusercontent.com/vllm-project/media-kit/HEAD/vLLM-Logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FDB515",
+            "#30A2FF"
+          ],
+          "evidence": "contains #FDB515, #30A2FF: “official media-kit repo”"
+        }
+      ]
+    },
+    "volcengine": {
+      "primary": "#006AFF",
+      "palette": [
+        "#006AFF",
+        "#00DCFF"
+      ],
+      "reason": "Blue covers more of the logo than the cyan.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://www.volcengine.com/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#006AFF"
+          ],
+          "evidence": "a border in #006AFF"
+        },
+        {
+          "kind": "logo",
+          "url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/shayvw_lmjsvc/ljhwZthlaukjlkulzlp/logo-theme-light.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#006AFF",
+            "#00DCFF"
+          ],
+          "evidence": "contains #006AFF, #00DCFF: “site header logo, light theme”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://lf3-static.bytednsdoc.com/obj/eden-cn/shayvw_lmjsvc/ljhwZthlaukjlkulzlp/logo-theme-dark.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#006AFF",
+            "#00DCFF"
+          ],
+          "evidence": "contains #006AFF, #00DCFF: “site header logo, dark theme”"
+        }
+      ]
+    },
+    "wandb": {
+      "primary": "#FCBC32",
+      "palette": [
+        "#FCBC32"
+      ],
+      "reason": "Gold-450 is the only chromatic primary colour; our colour logo is already right.",
+      "sources": [
+        {
+          "kind": "guideline",
+          "url": "https://wandb.ai/site/brand-identity/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FCBC32"
+          ],
+          "evidence": "contains #FCBC32: “Primary colors: \"Gold-450 Hex: FCBC32\"”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://site.wandb.ai/wp-content/uploads/2025/08/logomark.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FCBC32"
+          ],
+          "evidence": "contains #FCBC32: “logomark illustration on the brand page”"
+        }
+      ]
+    },
+    "wenxin": {
+      "primary": "#0A51C3",
+      "palette": [
+        "#0A51C3",
+        "#23A4FB",
+        "#012F8D"
+      ],
+      "reason": "The logo is all blue. This one ties with a lighter blue, #23A4FB, for the largest area.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://ernie.baidu.com/img/favicon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#0A51C3",
+            "#23A4FB",
+            "#012F8D"
+          ],
+          "evidence": "contains #0A51C3, #23A4FB, #012F8D: “three-blue mark, same fills as ours”"
+        }
+      ]
+    },
+    "yandex": {
+      "primary": "#FC3F1D",
+      "palette": [
+        "#FC3F1D"
+      ],
+      "reason": "Official red is #FC3F1D; the colour logo is the red circle inside the inline button SVGs, not a separate file.",
+      "sources": [
+        {
+          "kind": "guideline",
+          "url": "https://yandex.com/dev/id/doc/en/codes/buttons-design",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FC3F1D"
+          ],
+          "evidence": "contains #FC3F1D: “official sign-in button design: red circle, white letter”"
+        }
+      ]
+    },
+    "zed": {
+      "primary": "#1348DC",
+      "palette": [
+        "#1348DC"
+      ],
+      "reason": "Colour logo SVGs (blue with black or white wordmark) are inline on the brand page, no separate URL; the standalone logomark is black/white only.",
+      "sources": [
+        {
+          "kind": "website",
+          "url": "https://zed.dev/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#1348DC"
+          ],
+          "evidence": "its styles set --color-accent-blue to #1348DC; 3 links in #1348DC"
+        },
+        {
+          "kind": "guideline",
+          "url": "https://zed.dev/brand",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#1348DC"
+          ],
+          "evidence": "contains #1348DC: “\"Brand Blue (#1348DC) & Black\", \"Brand Blue (#1348DC) & White\"”"
+        }
+      ]
+    }
+  }
+}

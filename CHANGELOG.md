@@ -52,7 +52,7 @@
   New exports: `Agno` and `SpaceXSI`.
 - Brand colour metadata (`primaryColour`, `colourTheme`) now follows the
   artwork. Where a brand's own kit supplies the colour icon, they hold that
-  icon's colour (Greptile, LiteLLM, n8n and NagaAI). Where a kit replaced a logo that has no colour version
+  icon's colour (Deepgram, Greptile, LiteLLM, n8n and NagaAI). Where a kit replaced a logo that has no colour version
   (Cline, Devin, Ghast, Ideogram and MyShell), they are empty instead of
   describing the retired logo.
 - Add colour logos for light and dark backgrounds. Pass `theme: 'light'` or
@@ -63,7 +63,7 @@
   `deepagents` (linked to `langchain`, `langgraph` and `langsmith`), from the
   brands' own files. New exports: `Helmway`, `Cognition` and `DeepAgents`. Helmway
   has no wordmark, because its kit draws it with a font.
-- Add wordmarks for Deepgram and LiteLLM, LiteLLM's colour icon, and Greptile's
+- Add wordmarks and colour icons for Deepgram (fuchsia) and LiteLLM, and Greptile's
   green tile as its `brand` artwork (`Greptile.BrandColor`). OpenRouter's lime
   colour icon now comes from its own file.
 - Add an optional logo history: `@agenticdriver/provider-icons-history`

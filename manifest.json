@@ -2751,11 +2751,15 @@
         "Deepgram"
       ],
       "upstreamUrl": "https://deepgram.com/company/newsroom",
-      "colourTheme": [],
+      "primaryColour": "#E042FF",
+      "colourTheme": [
+        "#E042FF"
+      ],
       "monochromeColours": {
         "black": "#1D1D1D",
         "white": "#FCFAF8"
       },
+      "color": "deepgram-color.svg",
       "artworks": {
         "text": {
           "monochrome": "deepgram-text.svg"

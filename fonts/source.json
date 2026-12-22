@@ -1,5 +1,5 @@
 {
-  "manifest.json": "a73b4da38a308d373e22cb8f253be09bd139ca4f796003f439816de83ddf3b09",
+  "manifest.json": "2a4446b9e507331a83f22dd516a822ab5afa0e625d86e35388519b25d07b654c",
   "fonts/glyphs.json": "79685d7e11bde51224b4fde3a8ff7b9f537bcf9bbae5d2fdfc5be374822293fb",
   "fonts/UsageStatProviderIcons.ttf": "62842e73bfbd93a4c8f86952f752a732e3aa0292e1ea927c8caf4695eda29def",
   "scripts/build_font.py": "6968276d79b89486b0c5f713f88eb62316b7a71dd8ca330b76c63e1aeb200d13",

@@ -31,9 +31,10 @@ Values it could not find are listed under `unproven`.
 - The [website scan](2026-12-22-websites.json) records the button, link and named style
   colours of 79 brands' live sites and apps. It helps choose a main colour when a
   brand names none; a guideline or kit that names one still comes first.
-- Choose a main colour in this order: one its guideline or kit names, then one
-  its own site names as primary or brand, then one that leads its logo. A button, link
-  or highlight colour alone is an accent, not a main colour. Ignore cookie banners:
+- A main colour must be in the brand's own logo, guideline or kit. Use the one it
+  names, or else the one that leads its logo. A website colour is only a hint for
+  choosing between those colours; it never adds a new one. If nothing leads, record
+  no main colour and keep the palette. Ignore cookie banners:
   the scan's `#1863DC` on Langfuse is one.
 - `proposed` marks colours put forward for review with `npm run review`.
 

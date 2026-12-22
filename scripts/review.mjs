@@ -181,10 +181,10 @@ async function checkSources(sources) {
   }
 }
 
-/** Whether a replaced logo is kept in the history add-on. */
+/** Whether a replaced logo is kept in the logo history. */
 export function oldLogoFate(part, records = [], corrects = undefined) {
-  if (records.some(record => record.sources[part.file]?.sha256 === hash(part.before))) return 'kept in the history add-on';
-  return corrects ? `not kept: ${corrects}` : 'NOT kept in the history add-on';
+  if (records.some(record => record.sources[part.file]?.sha256 === hash(part.before))) return 'kept in the logo history';
+  return corrects ? `not kept: ${corrects}` : 'NOT kept in the logo history';
 }
 
 function releaseItems(before, after) {

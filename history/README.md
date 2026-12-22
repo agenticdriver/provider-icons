@@ -1,11 +1,8 @@
-# @agenticdriver/provider-icons-history
+# Logo history
 
-Retired logos from [`@agenticdriver/provider-icons`](https://www.npmjs.com/package/@agenticdriver/provider-icons).
-This package is optional. Install it only if you need the artwork a brand used before a rebrand. The main package always ships each brand's current logo.
-
-```sh
-npm install @agenticdriver/provider-icons-history
-```
+Logos that brands retired, kept in `@agenticdriver/provider-icons` under `history/`.
+They never appear in lookups, search, components or the icon font, which always use each
+brand's current logo. An app that does not import them does not bundle them.
 
 `history.json` lists, for each icon ID, every retired version, newest first. Each version records:
 
@@ -14,12 +11,12 @@ npm install @agenticdriver/provider-icons-history
 - where each file came from (`sources`): the original source and commit, and the file's SHA-256 hash.
 
 ```js
-import history from '@agenticdriver/provider-icons-history/history.json' with { type: 'json' };
+import history from '@agenticdriver/provider-icons/history.json' with { type: 'json' };
 
 const [previous] = history.icons.ideogram;
-const url = new URL(previous.files.icon.monochrome, import.meta.resolve('@agenticdriver/provider-icons-history/history.json'));
+const url = import.meta.resolve(`@agenticdriver/provider-icons/history/${previous.files.icon.monochrome}`);
 ```
 
-Archived files keep their original bytes. Monochrome files use `currentColor`, and they pass the same SVG allowlist as the main package: no scripts, external references or embedded images.
+Archived files keep their original bytes. Monochrome files use `currentColor`, and they pass the same SVG allowlist as the current logos: no scripts, external references or embedded images.
 
-Logos remain the trademarks of their owners. See `LICENSE` and `licenses/` for the artwork licences.
+Logos remain the trademarks of their owners. See `LICENSE`, `NOTICE` and `licenses/` in the package for the artwork licences.

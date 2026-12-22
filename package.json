@@ -19,6 +19,8 @@
     },
     "./manifest.json": "./manifest.json",
     "./assets/*": "./assets/*",
+    "./history.json": "./history/history.json",
+    "./history/*": "./history/*",
     "./dom": {
       "types": "./dom.d.ts",
       "default": "./dom.js"
@@ -30,6 +32,7 @@
   },
   "files": [
     "assets",
+    "history",
     "manifest.json",
     "manifest.js",
     "index.js",
@@ -65,8 +68,8 @@
     "sync:inspiration": "python3 scripts/sync_inspiration.py",
     "sync:official": "python3 scripts/sync_official.py",
     "build": "python3 scripts/build.py",
-    "build:history": "python3 scripts/build_history.py",
-    "test": "python3 scripts/build.py --check && python3 scripts/build_history.py --check && python3 -m unittest discover -s tests -p 'test_*.py' && node --test tests/*.test.mjs",
+    "check:history": "python3 scripts/check_history.py",
+    "test": "python3 scripts/build.py --check && python3 scripts/check_history.py && python3 -m unittest discover -s tests -p 'test_*.py' && node --test tests/*.test.mjs",
     "prepack": "npm test",
     "sync:colours": "python3 scripts/sync_colours.py",
     "sync:lobehub-prs": "python3 scripts/sync_lobehub_prs.py",

@@ -79,8 +79,8 @@
   LobeHub, Magpie, Opper, PaLM, Perceptron, Pika, PixVerse, Railway and Sync.
   `primaryColour` is `undefined` for these. Artwork is unchanged.
 - Bring outdated artwork up to date from the brands' own files. File names, exports
-  and font codepoints are unchanged, and every replaced design is in the history
-  add-on, except Gemma's, which stays as its `brand` artwork, and
+  and font codepoints are unchanged, and every replaced design is in the logo
+  history, except Gemma's, which stays as its `brand` artwork, and
   ClawRouter's, which was never the brand's own logo.
   - Redrawn logos: AI21, ClawRouter, Crusoe, Exa, Featherless, Fireworks, Gemma, HeFu,
     Infinigence, LlamaIndex, Perplexity, Pydantic AI, Qoder, Qwen, Replit,
@@ -113,10 +113,12 @@
 - Add the app icons of Tabbit and Tripo as their `brand` artwork (`Tabbit.BrandColor`,
   `Tripo.BrandColor`). Their main logos are unchanged; their main colours now come from
   these official files.
-- Add an optional logo history: `@agenticdriver/provider-icons-history`
-  archives logos retired after a rebrand, with the retirement date, reason,
-  original source and hashes in `history.json`. Ideogram's previous symbol and
-  wordmark are its first entries. The main package is unchanged by it.
+- Add a logo history: `@agenticdriver/provider-icons/history.json` lists logos retired
+  after a rebrand, with the date, reason, original source and hashes. The files are under
+  `history/`. Lookups, search, components and the font never use them, and an app that
+  does not import them does not bundle them.
+- `scripts/vendor.py` now accepts archives up to 8 MB, twice this release's size. A copy
+  saved from an earlier release stops at 4 MB.
 
 ## 1.2.1 — 2026-12-09
 

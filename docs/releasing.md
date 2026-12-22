@@ -43,13 +43,12 @@ Preparation runs the complete test suite, packs committed files using their Git
 file modes, checks the archive's included files and installs it into isolated consumers without React and with
 React 18/19. It also runs the packed native vendor with Python optimization enabled
 and verifies every vendored asset. CI covers Node 22/24 and Python 3.10/3.12.
-It also packs the history add-on at the same version, checks that it holds exactly
-the recorded retired logos, and installs it.
-`work/release/` contains both archives, `SHA256SUMS`, and a candidate
+It also checks that the package holds exactly the recorded retired logos.
+`work/release/` contains the archive, `SHA256SUMS`, and a candidate
 record with the exact source commit and SHA-256/SHA-512 digests. Generated drift,
-uncommitted inputs and an archive exceeding the native vendor limit fail the check.
+uncommitted inputs and a `scripts/vendor.py` size limit below twice this archive's size fail the check.
 `package.json` leaves the brands' original downloads and the review records in
-`sources/` out of the archive to stay within that limit; they remain in the repository.
+`sources/` out of the archive to keep it small; they remain in the repository.
 Use the workflow's Node 24 and npm 11.20.0 when reproducing archive bytes locally.
 
 ## Publish

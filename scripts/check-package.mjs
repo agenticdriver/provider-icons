@@ -6,10 +6,8 @@ import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 
 const archive = resolve(process.argv[2] ?? '');
-const history = resolve(process.argv[3] ?? '');
 const version = JSON.parse(readFileSync(new URL('../package.json', import.meta.url))).version;
 assert.ok(archive.endsWith('.tgz') && existsSync(archive), 'Pass the exact packed archive');
-assert.ok(history.endsWith('.tgz') && existsSync(history), 'Pass the packed history add-on too');
 const directory = mkdtempSync(join(tmpdir(), 'provider-icons-installed-'));
 const run = (program, args) => execFileSync(program, args, {cwd: directory, stdio: 'inherit', timeout: 120_000});
 try {
@@ -48,19 +46,18 @@ console.log('PASS packed core, SVG and DOM exports without React');`);
     for (const file of Object.values(entry.colorThemes ?? {}).flatMap(pair => Object.values(pair))) assert.ok(existsSync(join(vendored, file)), file);
   }
   console.log('PASS packed native vendor under optimized Python, with all manifest assets');
-  run('npm', ['install', '--ignore-scripts', '--no-audit', '--no-fund', history]);
   writeFileSync(join(directory, 'history.mjs'), `import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
-import history from '@agenticdriver/provider-icons-history/history.json' with {type: 'json'};
+import history from '@agenticdriver/provider-icons/history.json' with {type: 'json'};
 let count = 0;
 for (const record of Object.values(history.icons).flat()) for (const files of Object.values(record.files)) for (const file of Object.values(files)) {
-  const data = readFileSync(new URL(import.meta.resolve('@agenticdriver/provider-icons-history/' + file)));
+  const data = readFileSync(new URL(import.meta.resolve('@agenticdriver/provider-icons/history/' + file)));
   assert.equal(createHash('sha256').update(data).digest('hex'), record.sources[file.split('/').at(-1)].sha256, file);
   count++;
 }
 assert.ok(count);
-console.log('PASS packed history add-on: ' + count + ' retired logos match their recorded hashes');`);
+console.log('PASS packed history: ' + count + ' retired logos match their recorded hashes');`);
   run(process.execPath, ['history.mjs']);
   for (const version of ['18.3.1', '19.3.0']) {
     run('npm', ['install', '--ignore-scripts', '--no-audit', '--no-fund', `react@${version}`, `react-dom@${version}`]);

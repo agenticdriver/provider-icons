@@ -17,7 +17,9 @@
     "./react": {
       "types": "./react.d.ts",
       "default": "./react.js"
-    }
+    },
+    "./history.json": "./history/history.json",
+    "./history/*": "./history/*"
   },
   "exports": {
     ".": {

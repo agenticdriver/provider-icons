@@ -41,8 +41,7 @@ listed in sources/official.json. That file holds the original downloads, so it i
 kept in the repository and left out of the npm package:
 https://github.com/agenticdriver/provider-icons/blob/main/sources/official.json
 
-history/ holds logos retired after a rebrand, published separately as the
-optional @agenticdriver/provider-icons-history package. Each archived file
+history/ holds logos retired after a rebrand. Each archived file
 keeps its original bytes; history/history.json records its retirement date,
 reason, original source and SHA-256 hash, so the licence and attribution of the
 source it came from still apply.

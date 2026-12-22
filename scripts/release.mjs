@@ -86,6 +86,13 @@ async function verifyPublished(value, wait = false) {
   console.log(`Verified npm ${value.name}@${value.version}: exact archive bytes match.`);
 }
 
+/** The vendor helper a release ships accepts archives up to twice that release's size, so later releases have room. */
+export function checkVendorLimit(size, vendor) {
+  const limit = Number(vendor.match(/^MAX_ARCHIVE = ([\d_]+)/m)?.[1].replaceAll('_', ''));
+  const needed = Math.ceil(2 * size / 1_000_000) * 1_000_000;
+  assert.ok(limit >= 2 * size, `Raise MAX_ARCHIVE in scripts/vendor.py to ${needed}: twice this ${size}-byte archive`);
+}
+
 async function prepare() {
   const value = releaseIdentity(json(join(root, 'package.json')), cleanCommit());
   assert.equal(json(join(root, 'manifest.json')).packageVersion, value.version);
@@ -96,14 +103,13 @@ async function prepare() {
   // Pack tracked, committed inputs with Git's file modes. Shared filesystems may
   // report every working-tree file as executable even when Git records 100644.
   const staging = mkdtempSync(join(tmpdir(), 'provider-icons-pack-'));
-  let packed, history;
+  let packed;
   try {
     const source = join(staging, 'source');
     mkdirSync(source);
     run('git', ['archive', '--format=tar', `--output=${join(staging, 'source.tar')}`, value.commit]);
     run('tar', ['--no-same-owner', '--same-permissions', '-xf', join(staging, 'source.tar'), '-C', source]);
     [packed] = JSON.parse(capture('npm', ['pack', '--ignore-scripts', '--json', '--pack-destination', directory], source));
-    [history] = JSON.parse(capture('npm', ['pack', '--ignore-scripts', '--json', '--pack-destination', directory], join(source, 'history')));
   } finally {
     rmSync(staging, {recursive: true, force: true});
   }
@@ -111,24 +117,20 @@ async function prepare() {
   assert.ok(packed.files.every(file => file.path.split('/').every(part =>
     !['.npmrc', '.env', '.git', 'node_modules', 'work', 'research'].includes(part) && !part.startsWith('.env.'))),
   'Unexpected private/development package file');
-  for (const path of ['README.md', 'LICENSE', 'NOTICE', 'manifest.json', 'index.d.ts', 'react.d.ts', 'docs/api.md']) {
+  for (const path of ['README.md', 'LICENSE', 'NOTICE', 'manifest.json', 'index.d.ts', 'react.d.ts', 'docs/api.md', 'history/history.json']) {
     assert.ok(packed.files.some(file => file.path === path), `Missing ${path}`);
   }
   const archived = Object.values(json(join(root, 'history/history.json')).icons).flat()
     .flatMap(record => Object.values(record.files).flatMap(files => Object.values(files)));
-  assert.equal(history.version, value.version, 'The history add-on ships with the same version');
-  assert.deepEqual(history.files.map(file => file.path).filter(path => path.endsWith('.svg')).sort(), archived.sort(), 'The history add-on must hold exactly the recorded logos');
-  for (const path of ['README.md', 'LICENSE', 'history.json', 'package.json']) assert.ok(history.files.some(file => file.path === path), `History add-on is missing ${path}`);
-  assert.ok(!packed.files.some(file => file.path.startsWith('history/')), 'The main package never includes the history');
+  assert.deepEqual(packed.files.map(file => file.path).filter(path => /^history\/.*\.svg$/.test(path)).sort(), archived.map(path => `history/${path}`).sort(), 'The package must hold exactly the recorded retired logos');
   const archive = join(directory, value.filename);
-  run(process.execPath, ['scripts/check-package.mjs', archive, join(directory, history.filename)]);
+  run(process.execPath, ['scripts/check-package.mjs', archive]);
   const data = readFileSync(archive);
-  assert.ok(data.length <= 4_000_000, 'Archive exceeds the native vendor helper limit');
+  checkVendorLimit(data.length, readFileSync(join(root, 'scripts/vendor.py'), 'utf8'));
   assert.equal(cleanCommit(), value.commit);
   const result = {...value, schemaVersion: 1, sha256: hash(data), integrity: packed.integrity, size: data.length};
   writeFileSync(join(directory, 'candidate.json'), `${JSON.stringify(result, null, 2)}\n`);
   writeFileSync(join(directory, 'SHA256SUMS'), `${result.sha256}  ${value.filename}\n`);
-  console.log(`Prepared ${history.filename}: ${archived.length} retired logos`);
   console.log(`Prepared ${value.filename} from ${value.commit}; SHA-256 ${result.sha256}`);
 }
 

@@ -88,7 +88,7 @@ Agents can read the [usage guide](https://agenticdriver.dev/icons/skill.md) or
 | [API reference](docs/api.md) | React, DOM, SVG, search, colour metadata and fallbacks |
 | [Installation](docs/installation.md) | Package managers, CDNs, archives, updates and removal |
 | [Stability and support](docs/stability.md) | 1.x compatibility, supported runtimes and manifest schema |
-| [Logo history](history/README.md) | Optional add-on package of logos retired after rebrands |
+| [Logo history](history/README.md) | Logos retired after rebrands, kept apart from the current ones |
 | [Changelog](CHANGELOG.md) | Release notes and migration guidance |
 | [Contributing](CONTRIBUTING.md) | Development, source updates and verification |
 | [Releasing](docs/releasing.md) | Tested archives, npm trusted publishing and distribution |

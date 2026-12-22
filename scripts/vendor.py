@@ -8,7 +8,7 @@ from pathlib import Path, PurePosixPath
 import tarfile
 import urllib.request
 
-MAX_ARCHIVE = 4_000_000
+MAX_ARCHIVE = 8_000_000  # Twice this release's size; release.mjs checks it.
 MAX_FILE = 8_000_000
 MAX_UNPACKED = 32_000_000
 MAX_MEMBERS = 10_000

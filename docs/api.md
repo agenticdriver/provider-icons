@@ -133,6 +133,12 @@ The SVG helper also supports `combine` (logo plus actual vector wordmark) and
 IDs are generated automatically; a stable explicit `prefix` is available for
 manual hydration or deterministic exports. React components manage this for you.
 
+## Logo history
+
+`@agenticdriver/provider-icons/history.json` lists the logos each icon had before a
+rebrand, newest first, and `@agenticdriver/provider-icons/history/*` serves the files. No
+lookup, search, component or font uses them. See [the format](../history/README.md).
+
 ## Catalogue lookup
 
 ```js

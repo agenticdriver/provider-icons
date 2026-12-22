@@ -134,25 +134,6 @@
         }
       }
     ],
-    "clawrouter": [
-      {
-        "retired": "2026-12-22",
-        "name": "ClawRouter",
-        "reason": "ClawRouter's own icon is an S-shaped route, not the three-node branch we shipped.",
-        "files": {
-          "icon": {
-            "monochrome": "clawrouter/2026-12-22/clawrouter.svg"
-          }
-        },
-        "sources": {
-          "clawrouter.svg": {
-            "provenance": "inspiration",
-            "sourceSnapshot": "sources/inspiration.json",
-            "sha256": "68427b54a4cdf37dda2ec86bed40441b3df604d47a4bd8c754365611e6ce3e5a"
-          }
-        }
-      }
-    ],
     "cline": [
       {
         "retired": "2026-12-21",

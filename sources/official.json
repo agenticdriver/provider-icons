@@ -301,7 +301,8 @@
             "viewBox": "8 12 48 48",
             "reason": "The brand publishes this mark only inside a larger file; its own shapes are kept unchanged and the rest is left out."
           },
-          "flatten": "The brand draws this route in off-white with orange ends; it is painted in one ink and the tile is left out."
+          "flatten": "The brand draws this route in off-white with orange ends; it is painted in one ink and the tile is left out.",
+          "corrects": "The earlier three-node icon was not ClawRouter's own logo, so there is no retired logo to keep."
         },
         "clawrouter-color.svg": {
           "url": "https://raw.githubusercontent.com/openclaw/clawrouter/HEAD/admin/index.html",

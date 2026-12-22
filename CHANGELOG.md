@@ -80,7 +80,8 @@
   `primaryColour` is `undefined` for these. Artwork is unchanged.
 - Bring outdated artwork up to date from the brands' own files. File names, exports
   and font codepoints are unchanged, and every replaced design is in the history
-  add-on, except Gemma's, which stays as its `brand` artwork.
+  add-on, except Gemma's, which stays as its `brand` artwork, and
+  ClawRouter's, which was never the brand's own logo.
   - Redrawn logos: AI21, ClawRouter, Crusoe, Exa, Featherless, Fireworks, Gemma, HeFu,
     Infinigence, LlamaIndex, Perplexity, Pydantic AI, Qoder, Qwen, Replit,
     SambaNova, StepFun, Tavily, Zhipu and ZoomMate. AiHubMix and Luma have new wordmarks.

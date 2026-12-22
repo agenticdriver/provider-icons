@@ -104,6 +104,19 @@ archive artwork that was only corrected, not retired.
 `history/` is the optional `@agenticdriver/provider-icons-history` package.
 The main package never includes it.
 
+### Show every logo change
+
+Any change to a logo's artwork, whether a rebrand, a correction, a new icon or
+an ink, must come with a before-and-after render for review before it is
+committed. Show the whole relevant catalogue, not only the file you edited:
+
+- every file the icon ships: the monochrome, colour and wordmark versions and
+  any `black` or `white` ink;
+- every icon linked to it, such as `xai`, `grok` and `spacexsi`;
+- each one on a light and a dark background, at a small size and a large size.
+
+A new icon has an empty "before" column.
+
 ## Review an upstream pull request
 
 ```sh

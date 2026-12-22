@@ -37,7 +37,9 @@ the change and its reason: a wordmark kept from a lockup with the symbol left
 out and the viewBox fitted to it, a two-colour mark made monochrome by cutting
 out one colour, or an unsupported drop shadow removed. Renderers apply a brand's
 black or white only when an app asks for that ink. Each brand's kit page is
-listed in sources/official.json.
+listed in sources/official.json. That file holds the original downloads, so it is
+kept in the repository and left out of the npm package:
+https://github.com/agenticdriver/provider-icons/blob/main/sources/official.json
 
 history/ holds logos retired after a rebrand, published separately as the
 optional @agenticdriver/provider-icons-history package. Each archived file

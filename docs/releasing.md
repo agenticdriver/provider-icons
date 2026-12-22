@@ -48,6 +48,8 @@ the recorded retired logos, and installs it.
 `work/release/` contains both archives, `SHA256SUMS`, and a candidate
 record with the exact source commit and SHA-256/SHA-512 digests. Generated drift,
 uncommitted inputs and an archive exceeding the native vendor limit fail the check.
+`package.json` leaves the brands' original downloads and the review records in
+`sources/` out of the archive to stay within that limit; they remain in the repository.
 Use the workflow's Node 24 and npm 11.20.0 when reproducing archive bytes locally.
 
 ## Publish

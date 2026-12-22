@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.3.0 — 2026-12-22
 
 - Ideogram's symbol and wordmark now use Ideogram's rebranded artwork: the
   symmetrical symbol and the serif wordmark from its official brand kit
@@ -80,7 +80,7 @@
   `primaryColour` is `undefined` for these. Artwork is unchanged.
 - Bring outdated artwork up to date from the brands' own files. File names, exports
   and font codepoints are unchanged, and every replaced design is in the history
-  add-on.
+  add-on, except Gemma's, which stays as its `brand` artwork.
   - Redrawn logos: AI21, ClawRouter, Crusoe, Exa, Featherless, Fireworks, Gemma, HeFu,
     Infinigence, LlamaIndex, Perplexity, Pydantic AI, Qoder, Qwen, Replit,
     SambaNova, StepFun, Tavily, Zhipu and ZoomMate. AiHubMix and Luma have new wordmarks.

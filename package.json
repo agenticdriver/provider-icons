@@ -1,6 +1,6 @@
 {
   "name": "@agenticdriver/provider-icons",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "description": "AI provider and product icons for React, JavaScript and native apps",
   "type": "module",
   "license": "MIT",
@@ -42,6 +42,9 @@
     "docs",
     "provenance.json",
     "sources",
+    "!sources/brand-colours.json",
+    "!sources/official.json",
+    "!sources/reviewed.json",
     "scripts/vendor.py",
     "svg-data.js",
     "render.js",

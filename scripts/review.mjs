@@ -259,7 +259,7 @@ export function summary({title, release, potential}, decisions) {
         for (const source of part.sources ?? []) {
           const inside = source.archivePath ? ` → ${source.archivePath}` : '';
           const where = source.archive ? `${source.url} (also ${source.archive}${inside})` : `${source.url}${inside}`;
-          lines.push(source.official ?
+          lines.push(source.evidence ? `  - ${source.label}: ${where} (${source.evidence}; found ${source.retrieved})` : source.official ?
             `  - ${source.label}: ${where} (page ${source.page}, taken ${source.retrieved}; ${CHECKS[source.check] ?? 'not re-checked'}${source.problem ? `, ${source.problem}` : ''})` :
             `  - ${source.label}: ${where} (${source.owner}, not the brand's own file)`);
         }

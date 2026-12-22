@@ -105,6 +105,7 @@ function list(){
 }
 function source(s){
   const dl=el('dl'),row=(k,...v)=>dl.append(el('dt',{},k),el('dd',{},...v)),link=u=>el('a',{href:u,target:'_blank',rel:'noreferrer noopener'},u);
+  if(s.evidence){row('Proof',s.evidence);row('Source',link(s.url),s.archivePath?` → ${s.archivePath} (inside the zip)`:'');row('Found on',s.retrieved);return el('div',{},el('strong',{},s.label),dl)}
   if(!s.official){row('Source',link(s.url));row('Taken from',el('span',{className:'meh'},s.owner+', not the brand’s own file'));return el('div',{},dl)}
   row('Brand page',link(s.page));row('File',link(s.url),s.archivePath&&!s.archive?` → ${s.archivePath} (inside the zip)`:'');
   if(s.archive)row('Also in',link(s.archive),` → ${s.archivePath}`);
@@ -115,14 +116,15 @@ function source(s){
   row('Checked now',s.check==='match'?el('span',{className:'ok'},'Matches: the brand still serves exactly this file'):s.check==='changed'?el('span',{className:'bad'},'Different from what the brand serves now'):el('span',{className:'meh'},s.check?`Could not be fetched (${s.problem})`:'Not checked'));
   row('Our edits',s.steps.length?s.steps.join(' '):'Only the paint: shapes and proportions are the brand’s');
   row('SHA-256',el('code',{},s.sha256));return el('div',{},s.label.startsWith('Brand ')?el('strong',{},s.label):'',dl)}
-const hexes=c=>el('div',{className:'hex'},...[['black',c?.black],['white',c?.white],...(c?.primaries?Object.entries(c.primaries).map(([k,v])=>[`primary on ${k}${v===c.primary?' (default)':''}`,v]):[['primary',c?.primary]])].map(([k,v])=>el('span',{},v?el('i',{style:`background:${v}`}):'',`${k} ${v??(k==='primary'?'none':'pure')}`)));
+const hexes=c=>el('div',{className:'hex'},...[['black',c?.black],['white',c?.white],...(c?.primaries?Object.entries(c.primaries).map(([k,v])=>[`primary on ${k}${v===c.primary?' (default)':''}`,v]):[['primary',c?.primary]])].map(([k,v])=>el('span',{},v?el('i',{style:`background:${v}`}):'',`${k} ${v??(k==='primary'?'none':'pure')}`)),
+  ...(c?.theme?.length>1?[el('span',{},'palette ',...c.theme.map(v=>el('i',{style:`background:${v}`,title:v})))]:[]));
 function part(i,p){
   const wide=/Wordmark|Combine|-text/i.test(p.role),mono=i.parts.find(x=>x.file&&x.role==='Icon'),head=el('div',{className:'ph'},el('h3',{},p.role,p.file?el('span',{},' '+p.file):'',p.changed?'':el('span',{},' · unchanged')),p.changed?choices([p],mode(i),p.file??'colours'):'');
   const cmp=el('div',{className:'cmp'}),old=p.oldSource;
   if(!p.file){
-    const view=(c,svg)=>c&&svg?[pair(svg,c.black??'#000',c.white??'#fff'),hexes(c)]:[none('No earlier version')];
+    const view=(c,svg)=>c&&svg?[pair(svg,c.black??'#000',c.white??'#fff'),...(c.primary&&p.before?.primary!==p.after?.primary?[pair(svg,c.primaries?.light??c.primary,c.primaries?.dark??c.primary)]:[]),hexes(c)]:[none('No earlier version')];
     cmp.append(fig('Before',...view(p.before,mono?.before??mono?.after)),fig('After',...view(p.after,mono?.after??mono?.before)));
-    for(const s of p.sources??[])cmp.append(fig('The brand’s own file: '+s.label.toLowerCase(),pair(s.original)));
+    for(const s of p.sources??[])if(s.original)cmp.append(fig('The brand’s own file: '+s.label.toLowerCase(),pair(s.original)));
   }else if(!p.changed)cmp.append(fig('Now',pair(p.after)));
   else{cmp.append(fig('Before',p.before?pair(p.before):none('No earlier version')),fig('After',p.after?pair(p.after):none('Removed')));
     for(const s of p.sources??[])if(s.original)cmp.append(fig('The brand’s original file',pair(s.original)))}

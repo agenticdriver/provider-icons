@@ -65,4 +65,7 @@ test('the summary gives every decision with its source and flags unofficial or c
   assert.match(text, /Note: use \/ the tile/);
   item.parts[0].sources = [{label: 'a.svg', official: false, owner: 'LobeHub', url: 'https://github.com/x'}];
   assert.match(summary({title: 'T', release: [item], potential: []}, {}), /UNDECIDED[^]*not the brand's own file/);
+  const colours = {id: 'c', name: 'C', kind: 'Potential changes', parts: [{key: 'potential:c:colours', changed: true, hash: 'x', before: null, after: {primary: '#FF0000'},
+    sources: [{label: 'Brand guideline', url: 'https://c.example/brand', evidence: 'names #FF0000 as primary', retrieved: '2026-12-22'}]}]};
+  assert.match(summary({title: 'T', release: [], potential: [colours]}, {}), /Brand guideline: https:\/\/c\.example\/brand \(names #FF0000 as primary; found 2026-12-22\)/);
 });

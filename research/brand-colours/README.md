@@ -1,4 +1,36 @@
-# Brand colour source audit
+# Brand colour source audits
+
+- [2026-12-22](2026-12-22.json): all 460 icons, before 1.3.0. Summarised below.
+- [2026-09-29](2026-09-29.json): 352 icons, at v0.1.0-alpha.4. Its [notes](#2026-09-29-audit) follow.
+
+Both are research for review. Neither changes the package by itself.
+
+## 2026-12-22 audit
+
+Every icon was looked up on its brand's own guideline, kit, logo files and website.
+A second, separate pass fetched each cited address again and searched it for the
+cited colour. That proves the colour is there, not that it is the brand's main one.
+Values it could not find are listed under `unproven`.
+
+| `result` | Icons | Meaning |
+| --- | ---: | --- |
+| `recorded-colour-correct` | 84 | Our main colour matches the brand's. |
+| `monochrome` | 112 | The brand's logo has no main colour beyond its black and white. |
+| `several-colours` | 94 | The logo uses several colours and none is named as the main one. |
+| `different` | 59 | A guideline, kit or logo file shows another main colour. |
+| `missing` | 20 | We record no main colour and the brand has one. |
+| `different-weak-evidence` | 18 | Only website styles suggest another colour. |
+| `not-found` | 73 | No official colour was found. This does not prove there is none. |
+
+- `recorded` is our value at the time and `main` is what the brand's sources show.
+  `light` and `dark` are set when the brand publishes one for each background.
+- Many recorded values came from LobeHub's avatar tile, which is why some colourful
+  logos had black or white as their main colour.
+- `logoOutdated` notes a changed logo, a rename or a closed product. Change the
+  artwork and its colour together; don't recolour an old logo.
+- `proposed` marks colours put forward for review with `npm run review`.
+
+## 2026-09-29 audit
 
 Checked 2026-09-29 against **v0.1.0-alpha.4**. The [searchable dataset](2026-09-29.json) covers that release's **352 catalogue IDs**, with official numerical colour evidence for **90**. It predates the 28 icons added in alpha.5. Every audited ID records attempted searches or source visits. Make also has official named-colour guidance without verified numeric values. The remaining entries are unresolved, blocked, or supported only by historical third-party metadata; they are not presented as official palettes.
 
@@ -12,7 +44,7 @@ Checked 2026-09-29 against **v0.1.0-alpha.4**. The [searchable dataset](2026-09-
 
 This research does **not** change the released icon artwork, `primaryColour`, `colourTheme`, package version or live website. The current runtime metadata still comes from its pinned LobeHub snapshot. This file is a source audit for a subsequent reviewed catalogue update, not a new package API.
 
-## Reading the data
+### Reading the data
 
 - `sources` records owner pages, direct asset or guide URLs, evidence scope, retrieval date and available SHA-256 digests. Downloads on a third-party host are tied to an owner backlink.
 - `colourTheme` is present where a flat set is meaningful. `palettes` preserves light/dark, primary/secondary, historical/current and gradient groups; do not flatten unrelated groups into one brand theme.
@@ -20,7 +52,7 @@ This research does **not** change the released icon artwork, `primaryColour`, `c
 - `existingCatalogue` is the unchanged library snapshot for comparison. `candidatePalette`, `candidatePalettes` and discovery leads are explicitly unverified.
 - A `not-found` result describes this search, not proof that a guide does not exist. A source being official also does not make its logo colours a complete corporate palette.
 
-## Findings that affect adoption
+### Findings that affect adoption
 
 - [Anthropic’s brand instructions](https://github.com/anthropics/skills/blob/ef740771ac901e03fbca3ce4e1c453a96010f30a/skills/brand-guidelines/SKILL.md) and its [press kit](https://anthropic.com/press-kit) distinguish the company palette from Claude and Claude Code. Corporate Slate is `#141413`; the supplied Claude product wordmark uses `#151514`.
 - [LiveKit](https://livekit.com/brand) publishes different light and dark pairs. [Hugging Face](https://huggingface.co/brand) lists three colours without designating a single primary. Those distinctions are retained.
@@ -30,7 +62,7 @@ This research does **not** change the released icon artwork, `primaryColour`, `c
 - Some published guides disagree internally: Figma and Manus have inconsistent HEX/RGB labels; Snowflake and Hyperbolic also have flagged numeric discrepancies. The dataset preserves the explicit published hex and records the conflict.
 - The current catalogue labels ID `microsoft` as “Azure” although its artwork is the Microsoft four-square symbol. That identity issue is recorded without changing public IDs or runtime behaviour.
 
-## Gaps and review limits
+### Gaps and review limits
 
 Mistral’s official brand-kit downloads returned HTTP 403. Full Adobe and Google partner guidance requires approved access. Bing’s current guide supplied usage rules without a verified numeric palette. The Perplexity guide on Standards contains useful colours, but its publisher ownership was not independently confirmed by an owner backlink, so its values remain a candidate.
 

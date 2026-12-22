@@ -1,1 +1,11 @@
-<svg height="1em" style="flex:none;line-height:1" viewBox="0 0 24 24" width="1em" xmlns="http://www.w3.org/2000/svg"><title>Jotaid</title><path d="M23 23H1V7.783h6.783v8.434h8.434V7.783H7.783L1 1h22z" fill="url(#jotaid-0)"></path><defs><linearGradient gradientUnits="userSpaceOnUse" id="jotaid-0" x1="1" x2="23" y1="23" y2="1"><stop stop-color="#F0C64E"></stop><stop offset=".5" stop-color="#E6AC23"></stop><stop offset="1" stop-color="#D98E04"></stop></linearGradient></defs></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5.455 -5.455 130.909 130.909" fill="none">
+  <title>Jotaid</title><defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2C53D" stop-opacity="0.67" />
+      <stop offset="100%" stop-color="#D68E04" stop-opacity="1" />
+    </linearGradient>
+  </defs>
+
+  
+  <path d="M120 120H0V52.459L0.000976562 52.46V37H37V83H83V37H37.1348L0.133789 0H120V120Z" fill="url(#logoGradient)" />
+</svg>

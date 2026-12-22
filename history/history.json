@@ -1,6 +1,76 @@
 {
   "version": 1,
   "icons": {
+    "ai21": [
+      {
+        "retired": "2026-12-22",
+        "name": "AI21",
+        "reason": "Rebrand: AI21 Labs became AI21 with a new lower-case wordmark and tile (ai21.com, February 2026).",
+        "files": {
+          "icon": {
+            "monochrome": "ai21/2026-12-22/ai21.svg"
+          },
+          "brand": {
+            "color": "ai21/2026-12-22/ai21-brand-color.svg",
+            "monochrome": "ai21/2026-12-22/ai21-brand.svg"
+          },
+          "text": {
+            "monochrome": "ai21/2026-12-22/ai21-text.svg"
+          }
+        },
+        "sources": {
+          "ai21.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/ai21.svg",
+            "sha256": "6c80f2c0d8b11d1bee179666049b00e0ab7f58f5ee8c307ca0dd3327bb49f282"
+          },
+          "ai21-brand-color.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/ai21-brand-color.svg",
+            "sha256": "216cba0127d9a1cf4ec6da5a95ec1a2744f04c30caa59489b5b8a8cae2930701"
+          },
+          "ai21-brand.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/ai21-brand.svg",
+            "sha256": "05e25222bc4285105f7450619e8285c50602e72311189371849e3e0ac707bb5f"
+          },
+          "ai21-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/ai21-text.svg",
+            "sha256": "05e25222bc4285105f7450619e8285c50602e72311189371849e3e0ac707bb5f"
+          }
+        }
+      }
+    ],
+    "aihubmix": [
+      {
+        "retired": "2026-12-22",
+        "name": "AiHubMix",
+        "reason": "New wordmark: the brand now writes AIHubMix with a capital I (aihubmix.com header).",
+        "files": {
+          "text": {
+            "monochrome": "aihubmix/2026-12-22/aihubmix-text.svg"
+          }
+        },
+        "sources": {
+          "aihubmix-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/aihubmix-text.svg",
+            "sha256": "d50feab72952826ac1f1680e6a875e4b5a5c38e3712ac424e6be140dae277c37"
+          }
+        }
+      }
+    ],
     "apertis": [
       {
         "retired": "2026-12-21",
@@ -18,6 +88,67 @@
             "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
             "path": "packages/static-svg/icons/apertis-text.svg",
             "sha256": "00d3ff2bb3102e25c26c2b3ebcf25219d0ae6995f029565f0225cd4adf3deb21"
+          }
+        }
+      }
+    ],
+    "assemblyai": [
+      {
+        "retired": "2026-12-22",
+        "name": "AssemblyAI",
+        "reason": "Rebrand: AssemblyAI replaced its blue logo with neutral tones, one version for light and one for dark backgrounds.",
+        "files": {
+          "icon": {
+            "color": "assemblyai/2026-12-22/assemblyai-color.svg"
+          }
+        },
+        "sources": {
+          "assemblyai-color.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/assemblyai-color.svg",
+            "sha256": "77b042c7432be780de00d431e27e1226f08bcc772663bd187fd05783c39fee22"
+          }
+        }
+      }
+    ],
+    "bedrock": [
+      {
+        "retired": "2026-12-22",
+        "name": "Bedrock",
+        "reason": "AWS now publishes the Bedrock icon in white on a teal tile (Architecture Icons, July 2026); the blue-violet gradient is gone.",
+        "files": {
+          "icon": {
+            "color": "bedrock/2026-12-22/bedrock-color.svg"
+          }
+        },
+        "sources": {
+          "bedrock-color.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/bedrock-color.svg",
+            "sha256": "a149a5678ce2b5d821759aabca7b815867027a8231a76723b3673580e8177a60"
+          }
+        }
+      }
+    ],
+    "clawrouter": [
+      {
+        "retired": "2026-12-22",
+        "name": "ClawRouter",
+        "reason": "ClawRouter's own icon is an S-shaped route, not the three-node branch we shipped.",
+        "files": {
+          "icon": {
+            "monochrome": "clawrouter/2026-12-22/clawrouter.svg"
+          }
+        },
+        "sources": {
+          "clawrouter.svg": {
+            "provenance": "inspiration",
+            "sourceSnapshot": "sources/inspiration.json",
+            "sha256": "68427b54a4cdf37dda2ec86bed40441b3df604d47a4bd8c754365611e6ce3e5a"
           }
         }
       }
@@ -72,6 +203,27 @@
         }
       }
     ],
+    "cloudflare": [
+      {
+        "retired": "2026-12-22",
+        "name": "Cloudflare",
+        "reason": "Cloudflare changed its logo oranges to #FF5F08 and #FF9910 (cloudflare.com).",
+        "files": {
+          "icon": {
+            "color": "cloudflare/2026-12-22/cloudflare-color.svg"
+          }
+        },
+        "sources": {
+          "cloudflare-color.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/cloudflare-color.svg",
+            "sha256": "cee35d3f0ecb7925ce0a89aeaff8b907cadae7c3fe44a23e4001cc8d5ee57502"
+          }
+        }
+      }
+    ],
     "coderabbit": [
       {
         "retired": "2026-12-21",
@@ -87,6 +239,45 @@
             "provenance": "inspiration",
             "sourceSnapshot": "sources/inspiration.json",
             "sha256": "6b49b8ef0602f15f79c3d4ccdbb41e230d8a24d6b8f89aee712591608d4074c6"
+          }
+        }
+      }
+    ],
+    "crusoe": [
+      {
+        "retired": "2026-12-22",
+        "name": "Crusoe",
+        "reason": "Rebrand: Crusoe replaced its flame with a sunburst and publishes it only in one ink (media kit).",
+        "files": {
+          "icon": {
+            "monochrome": "crusoe/2026-12-22/crusoe.svg",
+            "color": "crusoe/2026-12-22/crusoe-color.svg"
+          },
+          "text": {
+            "monochrome": "crusoe/2026-12-22/crusoe-text.svg"
+          }
+        },
+        "sources": {
+          "crusoe.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/crusoe.svg",
+            "sha256": "186eb55326510e34ed5d91a13a223dc5b35622cd268983ccac4efa79deb70ddc"
+          },
+          "crusoe-color.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/crusoe-color.svg",
+            "sha256": "4aaec4fa4b003d63d03ec9f2ab14d4c1fb94bb40d919cd57d7194f0d4f6bf2e8"
+          },
+          "crusoe-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/crusoe-text.svg",
+            "sha256": "5fc27283bdcf2ddf1cd7c7a8180049ab09758ffa059aa0488ca3012ab2b97763"
           }
         }
       }
@@ -145,6 +336,123 @@
             "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
             "path": "packages/static-svg/icons/devin-text.svg",
             "sha256": "7d1ccf1935bf76dca0032b05f28e69dc3d1d251c501f2639c88d739f781ee540"
+          }
+        }
+      }
+    ],
+    "exa": [
+      {
+        "retired": "2026-12-22",
+        "name": "Exa",
+        "reason": "Rebrand: Exa replaced its E mark with a pyramid and redrew its wordmark (brand kit, December 2026).",
+        "files": {
+          "icon": {
+            "monochrome": "exa/2026-12-22/exa.svg",
+            "color": "exa/2026-12-22/exa-color.svg"
+          },
+          "text": {
+            "monochrome": "exa/2026-12-22/exa-text.svg"
+          }
+        },
+        "sources": {
+          "exa.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/exa.svg",
+            "sha256": "b1ae01ccce6798d7b9a129807e0fb9b0629cc035f4ead27d6300ab2adde792bb"
+          },
+          "exa-color.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/exa-color.svg",
+            "sha256": "8d8113b2d6796bc680cccba6578a1487e49407adf08bbe20fccd949b59a8371a"
+          },
+          "exa-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/exa-text.svg",
+            "sha256": "b53fc220c72dad8674ba989874ed1cb1fecc63622ff6fbb8cb6144465223528c"
+          }
+        }
+      }
+    ],
+    "featherless": [
+      {
+        "retired": "2026-12-22",
+        "name": "featherless.ai",
+        "reason": "Rebrand: Featherless replaced its quill with a stepped feather and a new wordmark (featherless.ai).",
+        "files": {
+          "icon": {
+            "monochrome": "featherless/2026-12-22/featherless.svg",
+            "color": "featherless/2026-12-22/featherless-color.svg"
+          },
+          "text": {
+            "monochrome": "featherless/2026-12-22/featherless-text.svg"
+          }
+        },
+        "sources": {
+          "featherless.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/featherless.svg",
+            "sha256": "22f864afda9bf71b9295825d0f737fdf99b74574e1ce0c219f296260341dac69"
+          },
+          "featherless-color.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/featherless-color.svg",
+            "sha256": "45efbd887b9cfbef1bcef24c202df762ea2fa71a8fa5d96903cdad72a23a0965"
+          },
+          "featherless-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/featherless-text.svg",
+            "sha256": "9075b9dcbcb82ca37d00e1c7f8b459de06621d3921764efdcd714913f8411c85"
+          }
+        }
+      }
+    ],
+    "fireworks": [
+      {
+        "retired": "2026-12-22",
+        "name": "Fireworks",
+        "reason": "Rebrand: Fireworks replaced its purple logo with Ember, almost black, and a serif wordmark (brand-v2 files).",
+        "files": {
+          "icon": {
+            "monochrome": "fireworks/2026-12-22/fireworks.svg",
+            "color": "fireworks/2026-12-22/fireworks-color.svg"
+          },
+          "text": {
+            "monochrome": "fireworks/2026-12-22/fireworks-text.svg"
+          }
+        },
+        "sources": {
+          "fireworks.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/fireworks.svg",
+            "sha256": "9991ab2a8331096d3f408e07a5f2e1cb54c369143dd9fc7a97f6458478b33fe3"
+          },
+          "fireworks-color.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/fireworks-color.svg",
+            "sha256": "f1c4782b86bc03a36323fd68ad6cc376c6b2ebe57b701cc958ebd6b8d37effd6"
+          },
+          "fireworks-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/fireworks-text.svg",
+            "sha256": "f5e3630ec03f2992b5895f2d18ab355fb36bdfa7e190228347b5b1e19ba634ea"
           }
         }
       }
@@ -246,6 +554,33 @@
         }
       }
     ],
+    "hefu": [
+      {
+        "retired": "2026-12-22",
+        "name": "HeFu",
+        "reason": "Rebrand: HeFu replaced its H mark with a folded HF ribbon (hefu.hk).",
+        "files": {
+          "icon": {
+            "monochrome": "hefu/2026-12-22/hefu.svg",
+            "color": "hefu/2026-12-22/hefu-color.svg"
+          }
+        },
+        "sources": {
+          "hefu.svg": {
+            "provenance": "lobehubPullRequests",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "sourceSnapshot": "sources/lobehub-prs.json",
+            "sha256": "f00e866cc71fb974bea24fe5752bccc9ad680bffd7b40ee3cfa4911008bcaed1"
+          },
+          "hefu-color.svg": {
+            "provenance": "lobehubPullRequests",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "sourceSnapshot": "sources/lobehub-prs.json",
+            "sha256": "87c952beeabf697219f08b1526437669c6b56a08b5c72411b9371170ecd21591"
+          }
+        }
+      }
+    ],
     "hopbase": [
       {
         "retired": "2026-12-21",
@@ -296,6 +631,55 @@
           }
         },
         "archivedFrom": "f38a77e87bd49d835bc121eb044a3960cbcf0e20"
+      }
+    ],
+    "infinigence": [
+      {
+        "retired": "2026-12-22",
+        "name": "Infinigence",
+        "reason": "Rebrand: Infinigence replaced its letter i with a fan mark and new lettering (infinigence-ai.com).",
+        "files": {
+          "icon": {
+            "monochrome": "infinigence/2026-12-22/infinigence.svg",
+            "color": "infinigence/2026-12-22/infinigence-color.svg"
+          },
+          "text": {
+            "monochrome": "infinigence/2026-12-22/infinigence-text.svg"
+          },
+          "text-cn": {
+            "monochrome": "infinigence/2026-12-22/infinigence-text-cn.svg"
+          }
+        },
+        "sources": {
+          "infinigence.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/infinigence.svg",
+            "sha256": "c1b34b9873722c8f9f2b8f11a2bf0f017ac0c7a920e88f3e68cdf514b372b056"
+          },
+          "infinigence-color.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/infinigence-color.svg",
+            "sha256": "4b9f3e7da2bfa38bfad46906c821520d6dfc36f77886d746a4b40a0cc9b60f84"
+          },
+          "infinigence-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/infinigence-text.svg",
+            "sha256": "be05a06ef7374cb6fb5ed6990e0c548af755a9b3dcec619749744e045a0800c5"
+          },
+          "infinigence-text-cn.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/infinigence-text-cn.svg",
+            "sha256": "75a314fa671b5b314c74ee1bcf786694c9caab697525ebbe955c6e65b56f55e1"
+          }
+        }
       }
     ],
     "langgraph": [
@@ -391,6 +775,97 @@
             "provenance": "inspiration",
             "sourceSnapshot": "sources/inspiration.json",
             "sha256": "3915e0efec90bb2b5851e4aaa15bde3dd37ca8f92848cbdf631666a6291401e5"
+          }
+        }
+      }
+    ],
+    "llamaindex": [
+      {
+        "retired": "2026-12-22",
+        "name": "LlamaIndex",
+        "reason": "Rebrand: LlamaIndex changed its gradient, placed the llama on a black tile and redrew its wordmark (llamaindex.ai/brand).",
+        "files": {
+          "icon": {
+            "monochrome": "llamaindex/2026-12-22/llamaindex.svg",
+            "color": "llamaindex/2026-12-22/llamaindex-color.svg"
+          },
+          "text": {
+            "monochrome": "llamaindex/2026-12-22/llamaindex-text.svg"
+          }
+        },
+        "sources": {
+          "llamaindex.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/llamaindex.svg",
+            "sha256": "a55fdac8fc62b224bb116d659bf0710ccfea8936b6decc99750bafa586107604"
+          },
+          "llamaindex-color.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/llamaindex-color.svg",
+            "sha256": "3cf3cfd62c9ad6b687f9486dc0403d74de4b0a6616190297255b32764e2248cd"
+          },
+          "llamaindex-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/llamaindex-text.svg",
+            "sha256": "541bacf3a0e54310af6374e24d3cd87fcc6b08bac70c43724744b6551607a3ec"
+          }
+        }
+      }
+    ],
+    "luma": [
+      {
+        "retired": "2026-12-22",
+        "name": "Luma",
+        "reason": "Luma dropped its blue and violet gradient and shortened its wordmark from LUMA AI to Luma (lumalabs.ai).",
+        "files": {
+          "icon": {
+            "color": "luma/2026-12-22/luma-color.svg"
+          },
+          "text": {
+            "monochrome": "luma/2026-12-22/luma-text.svg"
+          }
+        },
+        "sources": {
+          "luma-color.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/luma-color.svg",
+            "sha256": "84b5c8214fd89a8b46e33eeb15f02d266c3d49e0716664a82fb2e3711e1ceec6"
+          },
+          "luma-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/luma-text.svg",
+            "sha256": "d58e3983aae2f8b1001e5f4a4a24735d44af905089818bc22a586887f9270171"
+          }
+        }
+      }
+    ],
+    "make": [
+      {
+        "retired": "2026-12-22",
+        "name": "Make",
+        "reason": "Make replaced its magenta-to-purple gradient with a flat purple tile (help.make.com).",
+        "files": {
+          "icon": {
+            "color": "make/2026-12-22/make-color.svg"
+          }
+        },
+        "sources": {
+          "make-color.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/make-color.svg",
+            "sha256": "d259980db0fe9cf65fc592779942f7bb411f33f636c8ca5ffd0801dc04837dbf"
           }
         }
       }
@@ -559,6 +1034,68 @@
         }
       }
     ],
+    "nplcloud": [
+      {
+        "retired": "2026-12-22",
+        "name": "NPLCloud",
+        "reason": "NLP Cloud now paints its two mountains teal and blue (nlpcloud.com).",
+        "files": {
+          "icon": {
+            "color": "nplcloud/2026-12-22/nplcloud-color.svg"
+          }
+        },
+        "sources": {
+          "nplcloud-color.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/nplcloud-color.svg",
+            "sha256": "c77cd413880fbfb1a1cf5115d1b75959de9805b6db6af3ce81b106e267d84069"
+          }
+        }
+      }
+    ],
+    "openference": [
+      {
+        "retired": "2026-12-22",
+        "name": "Openference",
+        "reason": "Openference now shows its mascot in white on a muted blue tile (openference.com).",
+        "files": {
+          "icon": {
+            "color": "openference/2026-12-22/openference-color.svg"
+          }
+        },
+        "sources": {
+          "openference-color.svg": {
+            "provenance": "lobehubPullRequests",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "sourceSnapshot": "sources/lobehub-prs.json",
+            "sha256": "2537ea479738f5aa2bec57b8757007c66f2d4177a8e95811cf893791a6922794"
+          }
+        }
+      }
+    ],
+    "openhands": [
+      {
+        "retired": "2026-12-22",
+        "name": "OpenHands",
+        "reason": "OpenHands now publishes its line-drawn hands in one ink only; the yellow version is gone (openhands.dev).",
+        "files": {
+          "icon": {
+            "color": "openhands/2026-12-22/openhands-color.svg"
+          }
+        },
+        "sources": {
+          "openhands-color.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/openhands-color.svg",
+            "sha256": "bd25a937147d458634203f802bb3d92a361696b3e62d9e77dd23a3682c048b02"
+          }
+        }
+      }
+    ],
     "openrouter": [
       {
         "retired": "2026-12-21",
@@ -586,6 +1123,464 @@
             "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
             "path": "packages/static-svg/icons/openrouter-text.svg",
             "sha256": "26e4752223e07d51e6b8495b27a0b0595518003f763a923395ceef9c24d345b1"
+          }
+        }
+      }
+    ],
+    "perplexity": [
+      {
+        "retired": "2026-12-22",
+        "name": "Perplexity",
+        "reason": "Perplexity redrew its symbol and now publishes it only in off-black and off-white, not turquoise (brand page, October 2026).",
+        "files": {
+          "icon": {
+            "monochrome": "perplexity/2026-12-22/perplexity.svg",
+            "color": "perplexity/2026-12-22/perplexity-color.svg"
+          }
+        },
+        "sources": {
+          "perplexity.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/perplexity.svg",
+            "sha256": "c66c64e9e3c273ef6c235f743808d67ffa7d482e8cbe4a79496a42b60333e1fe"
+          },
+          "perplexity-color.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/perplexity-color.svg",
+            "sha256": "8353f3ab20822f1a933224b0ea32cc39f0c32d5740f4af8c254b0f418e0a3a70"
+          }
+        }
+      }
+    ],
+    "pydanticai": [
+      {
+        "retired": "2026-12-22",
+        "name": "PydanticAI",
+        "reason": "Rebrand: Pydantic AI now uses the Pydantic pyramid and a new wordmark (pydantic.dev).",
+        "files": {
+          "icon": {
+            "monochrome": "pydanticai/2026-12-22/pydanticai.svg",
+            "color": "pydanticai/2026-12-22/pydanticai-color.svg"
+          },
+          "text": {
+            "monochrome": "pydanticai/2026-12-22/pydanticai-text.svg"
+          }
+        },
+        "sources": {
+          "pydanticai.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/pydanticai.svg",
+            "sha256": "ffb210b28d18e397d6f6fac11bec7be0c8bfce11dab70a2671ed33dd93360999"
+          },
+          "pydanticai-color.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/pydanticai-color.svg",
+            "sha256": "c01456b3818dffe22efc16362575f3ff61ff0b29f2ffb583c6f37dad2a3eca9e"
+          },
+          "pydanticai-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/pydanticai-text.svg",
+            "sha256": "390d17da4c0cdbd93b0860ca442dc4d34dd92e9ea45fa0c1c6bb6b7bc17d3980"
+          }
+        }
+      }
+    ],
+    "qoder": [
+      {
+        "retired": "2026-12-22",
+        "name": "Qoder",
+        "reason": "Rebrand: Qoder replaced its green Q with an outlined one in near-black (qoder.com).",
+        "files": {
+          "icon": {
+            "monochrome": "qoder/2026-12-22/qoder.svg",
+            "color": "qoder/2026-12-22/qoder-color.svg"
+          }
+        },
+        "sources": {
+          "qoder.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/qoder.svg",
+            "sha256": "f8503aacc41a58e723430488d082f6730c8a6a9ffecdd0a00c522e6bcdb4abb9"
+          },
+          "qoder-color.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/qoder-color.svg",
+            "sha256": "396596d247477e2a036c141a16ec266df7b14c0130b777a68fd04bc89af50bc8"
+          }
+        }
+      }
+    ],
+    "qwen": [
+      {
+        "retired": "2026-12-22",
+        "name": "Qwen",
+        "reason": "Rebrand: Qwen simplified its mark and paints it solid blue, or white on dark, instead of a purple gradient (chat.qwen.ai).",
+        "files": {
+          "icon": {
+            "monochrome": "qwen/2026-12-22/qwen.svg",
+            "color": "qwen/2026-12-22/qwen-color.svg"
+          },
+          "text": {
+            "monochrome": "qwen/2026-12-22/qwen-text.svg"
+          }
+        },
+        "sources": {
+          "qwen.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/qwen.svg",
+            "sha256": "dcb3ba2f2b55ccbacbade0ca0bf98921fbaf8a07848972974b4a9bf8077376cf"
+          },
+          "qwen-color.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/qwen-color.svg",
+            "sha256": "77f5768c66d08ce1d3d14e73373975c1bc0454be88c81523ddd0ffd7e2974029"
+          },
+          "qwen-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/qwen-text.svg",
+            "sha256": "d2f72b4e26eb7c6fb8beb915f1e8ed15a637ebae592bf3f32c86bf82bfd72cf2"
+          }
+        }
+      }
+    ],
+    "replit": [
+      {
+        "retired": "2026-12-22",
+        "name": "Replit",
+        "reason": "Rebrand: Replit joined the three blocks of its symbol, changed its orange and redrew its wordmark (replit.com/brand).",
+        "files": {
+          "icon": {
+            "monochrome": "replit/2026-12-22/replit.svg",
+            "color": "replit/2026-12-22/replit-color.svg"
+          },
+          "text": {
+            "monochrome": "replit/2026-12-22/replit-text.svg"
+          }
+        },
+        "sources": {
+          "replit.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/replit.svg",
+            "sha256": "1bb3665be60c5d155f73c4fbc3fcd71d3f7946bd6172724fdc6276f52b4c44fa"
+          },
+          "replit-color.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/replit-color.svg",
+            "sha256": "7d803ffdfc0d46aec134f656fd3c8815ee936a6726295eea5173d7122007eae5"
+          },
+          "replit-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/replit-text.svg",
+            "sha256": "bfb243e6f0b390c7ff7bd18a39d9fe570abee78d270eaa81b65b36e59973f8ca"
+          }
+        }
+      }
+    ],
+    "sambanova": [
+      {
+        "retired": "2026-12-22",
+        "name": "SambaNova",
+        "reason": "Rebrand: SambaNova replaced its orange SN lines with a purple ribbon and a new wordmark (cloud.sambanova.ai).",
+        "files": {
+          "icon": {
+            "monochrome": "sambanova/2026-12-22/sambanova.svg",
+            "color": "sambanova/2026-12-22/sambanova-color.svg"
+          },
+          "text": {
+            "monochrome": "sambanova/2026-12-22/sambanova-text.svg"
+          }
+        },
+        "sources": {
+          "sambanova.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/sambanova.svg",
+            "sha256": "4f82732325bba2496cb91f2e72636d05c03276763562b75795c37f764ae4357f"
+          },
+          "sambanova-color.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/sambanova-color.svg",
+            "sha256": "411ab881318738b7689e5fc6c4e0879a22913aabb9bc2125e3fc03f24e3214d5"
+          },
+          "sambanova-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/sambanova-text.svg",
+            "sha256": "32d1896336fc783823853c0d7d9388066ab8bd4f361a9b5e87d93453bf9953e3"
+          }
+        }
+      }
+    ],
+    "stability": [
+      {
+        "retired": "2026-12-22",
+        "name": "Stability",
+        "reason": "Rebrand: Stability AI replaced the purple gradient and red dot with one-ink logos (platform.stability.ai/brand).",
+        "files": {
+          "icon": {
+            "color": "stability/2026-12-22/stability-color.svg"
+          },
+          "brand": {
+            "color": "stability/2026-12-22/stability-brand-color.svg",
+            "monochrome": "stability/2026-12-22/stability-brand.svg"
+          }
+        },
+        "sources": {
+          "stability-color.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/stability-color.svg",
+            "sha256": "61c4593effe20b4fa1f0811861bb6ac199348d955b21a5c3f719bc07c9d27d3a"
+          },
+          "stability-brand-color.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/stability-brand-color.svg",
+            "sha256": "ea850d08ad997a1b70cab219c1fcc27313a08fa507ab108bc4a61cbb2968031a"
+          },
+          "stability-brand.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/stability-brand.svg",
+            "sha256": "64a8c08c5042e582ea1726d562cba4056273c8d2a50134dee82325df1734da1d"
+          }
+        }
+      }
+    ],
+    "stepfun": [
+      {
+        "retired": "2026-12-22",
+        "name": "Stepfun",
+        "reason": "Rebrand: StepFun replaced its blue staircase with black blocks in a circle (stepfun.com and platform.stepfun.com headers).",
+        "files": {
+          "icon": {
+            "monochrome": "stepfun/2026-12-22/stepfun.svg",
+            "color": "stepfun/2026-12-22/stepfun-color.svg"
+          }
+        },
+        "sources": {
+          "stepfun.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/stepfun.svg",
+            "sha256": "f46fbd1eee00a3dc7874395484bcc3e25a803e9eb4b79f07b7eec377a1e2f25c"
+          },
+          "stepfun-color.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/stepfun-color.svg",
+            "sha256": "f55afc0e6004c8854f76bd5bbcc0fce9fc0ed9316691d54fb02d088c24fab40d"
+          }
+        }
+      }
+    ],
+    "targon": [
+      {
+        "retired": "2026-12-22",
+        "name": "Targon",
+        "reason": "Targon changed its tile to a deeper blue (targon.com).",
+        "files": {
+          "icon": {
+            "color": "targon/2026-12-22/targon-color.svg"
+          }
+        },
+        "sources": {
+          "targon-color.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/targon-color.svg",
+            "sha256": "bf5408cb3d59fc0046db6eb41bdc1cf18058e742a664731d6722bdd3f343d3a7"
+          }
+        }
+      }
+    ],
+    "tavily": [
+      {
+        "retired": "2026-12-22",
+        "name": "Tavily",
+        "reason": "Rebrand: Tavily replaced its multi-colour arrows with a one-ink tile (tavily.com/brand).",
+        "files": {
+          "icon": {
+            "monochrome": "tavily/2026-12-22/tavily.svg",
+            "color": "tavily/2026-12-22/tavily-color.svg"
+          }
+        },
+        "sources": {
+          "tavily.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/tavily.svg",
+            "sha256": "a701298ee19fd81a87fc07abe9adc944de8caf8083f194d58d9b8ee21811f7d4"
+          },
+          "tavily-color.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/tavily-color.svg",
+            "sha256": "2dec98b9ce5a9dd1edc52d4f8a4de7bbabe82f710dd224931f19c6bf5e3ccaff"
+          }
+        }
+      }
+    ],
+    "trustedrouter": [
+      {
+        "retired": "2026-12-22",
+        "name": "TrustedRouter",
+        "reason": "TrustedRouter now uses sage green, with one version for light and one for dark backgrounds (media kit).",
+        "files": {
+          "icon": {
+            "color": "trustedrouter/2026-12-22/trustedrouter-color.svg"
+          }
+        },
+        "sources": {
+          "trustedrouter-color.svg": {
+            "provenance": "lobehubPullRequests",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "sourceSnapshot": "sources/lobehub-prs.json",
+            "sha256": "0725fa897d7a2820cb655724fc28b86966101b972909865ecf2b67ba2c78619b"
+          }
+        }
+      }
+    ],
+    "venice": [
+      {
+        "retired": "2026-12-22",
+        "name": "Venice",
+        "reason": "Venice's brand kit allows its keys only in deep blue, off-white, black or white; the orange version is gone.",
+        "files": {
+          "icon": {
+            "color": "venice/2026-12-22/venice-color.svg"
+          }
+        },
+        "sources": {
+          "venice-color.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/venice-color.svg",
+            "sha256": "a4a909b289b05d3b4cc716452d0c744619b23e110d2853bafd81bfba7c8c165f"
+          }
+        }
+      }
+    ],
+    "warp": [
+      {
+        "retired": "2026-12-22",
+        "name": "Warp",
+        "reason": "Warp's current logo is one-ink, near-black or off-white; the cyan and blue version is gone.",
+        "files": {
+          "icon": {
+            "color": "warp/2026-12-22/warp-color.svg"
+          }
+        },
+        "sources": {
+          "warp-color.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/warp-color.svg",
+            "sha256": "aa07416df773b0c4d1920891d1a9761eaf5d19eff2aa422a5fdacaab75f44430"
+          }
+        }
+      }
+    ],
+    "zhipu": [
+      {
+        "retired": "2026-12-22",
+        "name": "Zhipu",
+        "reason": "Rebrand: Zhipu replaced its blue dots with a black Z and new lettering (zhipuai.cn).",
+        "files": {
+          "icon": {
+            "monochrome": "zhipu/2026-12-22/zhipu.svg",
+            "color": "zhipu/2026-12-22/zhipu-color.svg"
+          },
+          "text": {
+            "monochrome": "zhipu/2026-12-22/zhipu-text.svg"
+          }
+        },
+        "sources": {
+          "zhipu.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/zhipu.svg",
+            "sha256": "d4c3fe5ff92820b2ae5e3ddaaa30e6fc622cb746b75baad97f4bb2428fa25c5d"
+          },
+          "zhipu-color.svg": {
+            "provenance": "original",
+            "repository": "https://github.com/hashimkarim/usagestat-bar",
+            "commit": "f73f1d60e77ec857dfa27e97804efbba59b7ae33",
+            "path": "assets/provider-icons/zhipu-color.svg",
+            "sha256": "8174e65ff71647d5c705c920c953a82bd723d9e3e42887bdd4ffc9dfe51207a0"
+          },
+          "zhipu-text.svg": {
+            "provenance": "lobehub",
+            "repository": "https://github.com/lobehub/lobe-icons",
+            "commit": "5034719d101444e1e5931831bdc1a858c9111f8a",
+            "path": "packages/static-svg/icons/zhipu-text.svg",
+            "sha256": "59aacfc8f51f4afecd33e0b1d354afaf66b36bfebdfdb550cbb55f3cff6e8944"
+          }
+        }
+      }
+    ],
+    "zoommate": [
+      {
+        "retired": "2026-12-22",
+        "name": "ZoomMate",
+        "reason": "Zoom redrew ZoomMate as a star inside a ring in one blue.",
+        "files": {
+          "icon": {
+            "monochrome": "zoommate/2026-12-22/zoommate.svg",
+            "color": "zoommate/2026-12-22/zoommate-color.svg"
+          }
+        },
+        "sources": {
+          "zoommate.svg": {
+            "provenance": "inspiration",
+            "sourceSnapshot": "sources/inspiration.json",
+            "sha256": "428c63e93512755bb0601c419ed10251491be961114ee57fbc5199968d4fa7b0"
+          },
+          "zoommate-color.svg": {
+            "provenance": "inspiration",
+            "sourceSnapshot": "sources/inspiration.json",
+            "sha256": "d6e7cf16485c115778cad59fea0910e60907e93f277221a0b0125fbadbd43ab5"
           }
         }
       }

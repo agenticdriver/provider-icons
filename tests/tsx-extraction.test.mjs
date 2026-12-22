@@ -64,7 +64,7 @@ test('every reviewed PR icon exposes its source name, colour metadata and React 
   }
   assert.equal(providerIcons.happyhorse.name, 'HappyHorse');
   assert.equal(resolveProviderIcon('5dive').id, 'fivedive');
-  assert.deepEqual(providerIconTheme('hefu').colourTheme, ['#0D9488','#06B6D4']);
+  assert.deepEqual(providerIconTheme('aionly').colourTheme, ['#2272FC','#00E5E5']);
   assert.match(providerIconSvg('hubris'), /<line\b/);
   assert.equal(providerIconSvg('personastack', {artwork: 'text'}), undefined, 'Font-dependent wordmark is explicitly omitted');
   assert.ok(providerIconSvg('personastack', {style: 'color'}));

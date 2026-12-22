@@ -11,11 +11,12 @@ from discovery import discovery_metadata
 ROOT = Path(__file__).resolve().parent.parent
 ET.register_namespace('', 'http://www.w3.org/2000/svg')
 TAGS = set('svg path title stop linearGradient defs g feBlend filter feFlood feGaussianBlur polygon radialGradient circle rect feColorMatrix clipPath feOffset feComposite ellipse mask line'.split())
-ATTRS = set('d fill width height viewBox stop-color fill-rule offset id clip-rule x2 x1 y2 y1 gradientUnits result fill-opacity cx cy x y r in2 transform stroke stop-opacity in stroke-width stroke-dasharray stroke-opacity filter color-interpolation-filters filterUnits flood-opacity stdDeviation gradientTransform points rx stroke-linecap values fx fy vector-effect stroke-linejoin clip-path k2 k3 operator ry maskUnits mask opacity shape-rendering'.split())
+ATTRS = set('d fill width height viewBox stop-color fill-rule offset id clip-rule x2 x1 y2 y1 gradientUnits result fill-opacity cx cy x y r in2 transform stroke stop-opacity in stroke-width stroke-dasharray stroke-opacity filter color-interpolation-filters filterUnits flood-opacity stdDeviation gradientTransform points rx stroke-linecap values fx fy vector-effect stroke-linejoin clip-path k2 k3 operator ry maskUnits mask opacity shape-rendering clipPathUnits type dy mode'.split())
 ALIASES = {'chatgpt':'openai', 'openai-api':'openai', 'claude-code':'claudecode', 'gemini-cli':'gemini', 'opencodego':'opencode-go', 'kimi-k2':'kimi', 'jetbrains':'jetbrains-ai-assistant', 'xai-responses':'xai', '5dive':'fivedive',
            'claudeplatform':'claude', 'googledeveloper':'google', 'siliconflow':'siliconcloud', 'traecn':'trae'}
 GROUPS = [('openai', 'codex'), ('anthropic', 'claude', 'claudecode'), ('copilot', 'githubcopilot'), ('xai', 'grok', 'spacexsi'), ('opencode-go', 'opencode'),
           ('phidata', 'agno'),  # Renamed brands stay linked to their successors.
+          ('codebuff', 'freebuff'), ('slock', 'raft'), ('giteeai', 'moark'), ('venice', 'vvv', 'diem'),
           ('apertis', 'helmway'), ('devin', 'cognition'), ('langchain', 'langgraph', 'langsmith', 'deepagents'),
           ('google', 'gemini', 'geminicli', 'vertexai', 'googlecloud', 'aistudio', 'gemma', 'colab', 'notebooklm', 'deepmind'),
           ('muse', 'meta', 'metaai'), ('qwen', 'qwencloud')]
@@ -110,6 +111,8 @@ def paint_hex(value, current=False):
         if len(set(p3.groups())) != 1 or not 0 <= float(p3.group(1)) <= 1:
             raise ValueError(f'Only neutral display-p3 greys are supported: {value}')
         return '#' + f'{round(float(p3.group(1)) * 255):02X}' * 3
+    if rgb := re.fullmatch(r'rgb\((\d{1,3}), ?(\d{1,3}), ?(\d{1,3})\)', value):
+        value = '#' + ''.join(f'{int(part):02x}' for part in rgb.groups())
     match = re.fullmatch(r'#([0-9a-f]{3}|[0-9a-f]{6})', value)
     if not match: raise ValueError(f'Unsupported logo paint: {value}')
     digits = match.group(1)
@@ -121,6 +124,7 @@ def _declarations(text):
 def logo_tree(source):
     """Parse a logo file and resolve each node's own fill/stroke from attributes, classes and style."""
     source = re.sub(r'<!--.*?-->', '', re.sub(r'<\?xml [^?]*\?>', '', source), flags=re.S)
+    source = re.sub(r'<!DOCTYPE svg PUBLIC [^<>\[\]]*>', '', source)
     if '<!' in source: raise ValueError('SVG declarations are not supported')
     root = ET.fromstring(source)
     rules = {}
@@ -133,7 +137,9 @@ def logo_tree(source):
     def own(node):
         declared = {k: node.get(k) for k in ('fill', 'stroke', 'clip-path', 'opacity', 'fill-opacity') if node.get(k)}
         for name in node.get('class', '').split(): declared.update(rules.get(name, {}))
-        declared.update(_declarations(node.get('style', '')))
+        styled = _declarations(node.get('style', ''))
+        # Figma writes the sRGB colour as an attribute and the same colour again in display-p3; use the first.
+        declared.update({k: v for k, v in styled.items() if k not in declared or not v.startswith('color(display-p3')})
         return declared
     return root, own
 
@@ -237,6 +243,11 @@ def colour_file_themes(stem, files):
 def one_fill(file):
     fills = set(re.findall(r'fill="(#[0-9A-F]{6})"', (ROOT / 'assets' / file).read_text()))
     return fills.pop() if len(fills) == 1 else None
+
+def painted(file):
+    """Every colour a logo file paints, as #RRGGBB."""
+    values = re.findall(r'(?:fill|stroke|stop-color)="(#[0-9A-Fa-f]{3,6}|white|black)"', (ROOT / 'assets' / file).read_text())
+    return {paint_hex(value) for value in values}
 
 def reviewed_colours(brands):
     """Main colours approved from each brand's own sources, replacing the ones LobeHub records."""
@@ -358,9 +369,15 @@ def outputs():
                  if (pair := colour_file_themes(stem, files))}
         if pairs and 'icon' not in pairs: raise ValueError(f'{id} needs light and dark colour icons too')
         if pair := pairs.get('icon'):
-            primaries = {theme: one_fill(file) for theme, file in pair.items()}
-            if not all(primaries.values()): raise ValueError(f'{id} light and dark colour files must each paint one colour')
+            # Files that paint several colours name their main one, which must be in the file.
+            chosen = brand.get('mainColours', {})
+            primaries = {theme: chosen.get(theme) or one_fill(file) for theme, file in pair.items()}
+            for theme, file in pair.items():
+                if primaries[theme] not in painted(file): raise ValueError(f'{id} {theme} colour file needs a main colour it paints')
             themes[id] = {**themes[id], 'primaryColours': primaries, 'colorThemes': pairs}
+            if chosen:
+                default = primaries[next(theme for theme, file in pair.items() if file == f'{id}-color.svg')]
+                themes[id].update(primaryColour=default, colourTheme=[default, *sorted(painted(f'{id}-color.svg') - {default})])
         if colours := monochrome_colours(brand):
             themes[id] = {**themes.get(id, {'colourTheme': []}), 'monochromeColours': colours}
     for id, theme in reviewed_colours(json.loads((ROOT / 'sources/brand-colours.json').read_text())['brands']).items():

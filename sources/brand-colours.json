@@ -92,6 +92,36 @@
         }
       ]
     },
+    "aihubmix": {
+      "primary": "#2563EB",
+      "palette": [
+        "#2563EB",
+        "#0049DF"
+      ],
+      "reason": "The logo gradient starts with this blue, and the website names it as its primary.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://docs.aihubmix.com/favicon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#2563EB",
+            "#0049DF"
+          ],
+          "evidence": "contains #2563EB, #0049DF"
+        },
+        {
+          "kind": "website",
+          "url": "https://aihubmix.com",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#2563EB",
+            "#0049DF"
+          ],
+          "evidence": "contains #2563EB, #0049DF: “--ah-primary: #2563eb”"
+        }
+      ]
+    },
     "aixy": {
       "primary": "#123650",
       "palette": [
@@ -247,6 +277,25 @@
         }
       ]
     },
+    "bedrock": {
+      "primary": "#01A88D",
+      "palette": [
+        "#01A88D"
+      ],
+      "reason": "The one colour of the current AWS service icon.",
+      "sources": [
+        {
+          "kind": "kit",
+          "url": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip",
+          "archivePath": "Architecture-Service-Icons_07312026/Arch_Artificial-Intelligence/64/Arch_Amazon-Bedrock_64.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#01A88D"
+          ],
+          "evidence": "contains #01A88D: “Arch_Amazon-Bedrock”"
+        }
+      ]
+    },
     "bifrost": {
       "primary": "#33C19E",
       "palette": [
@@ -390,6 +439,44 @@
         }
       ]
     },
+    "clawrouter": {
+      "primary": "#FF7847",
+      "palette": [
+        "#FF7847"
+      ],
+      "reason": "The brand names this as its accent and its icon uses it for the route ends.",
+      "sources": [
+        {
+          "kind": "guideline",
+          "url": "https://raw.githubusercontent.com/openclaw/clawrouter/HEAD/DESIGN.md",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF7847"
+          ],
+          "evidence": "contains #FF7847: “Light surfaces use --accent: #bc3c08. Dark surfaces use ... #ff7847”"
+        }
+      ]
+    },
+    "cloudflare": {
+      "primary": "#FF5F08",
+      "palette": [
+        "#FF5F08",
+        "#FF9910"
+      ],
+      "reason": "The larger, leading orange of the current logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.cloudflare.com/press/press-kit/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF9910",
+            "#FF5F08"
+          ],
+          "evidence": "contains #FF9910, #FF5F08: “inline viewBox=\"0 0 341 156\"”"
+        }
+      ]
+    },
     "coderabbit": {
       "primary": "#FF570A",
       "palette": [
@@ -507,6 +594,74 @@
         }
       ]
     },
+    "cohere": {
+      "primary": "#355146",
+      "palette": [
+        "#355146",
+        "#D18EE2",
+        "#FF7759"
+      ],
+      "reason": "The logo's largest shape and the wordmark use this green.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://cohere.com/logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#355146",
+            "#D18EE2",
+            "#FF7759"
+          ],
+          "evidence": "contains #355146, #D18EE2, #FF7759"
+        },
+        {
+          "kind": "kit",
+          "url": "https://cdn.sanity.io/files/rjtqmwfu/web3-prod/0671b7ad97014967e69e3f7be10acc9a8b0a577b.zip",
+          "archivePath": "Cohere Logos/Symbol/Digital (RGB)/Color/cohere_symbol_colour_rgb.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#355146",
+            "#D18EE2",
+            "#FF7759"
+          ],
+          "evidence": "contains #355146, #D18EE2, #FF7759: “colour symbol”"
+        }
+      ]
+    },
+    "commanda": {
+      "primary": "#355146",
+      "palette": [
+        "#355146",
+        "#D18EE2",
+        "#FF7759"
+      ],
+      "reason": "The logo's largest shape and the wordmark use this green.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://cohere.com/logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#355146",
+            "#D18EE2",
+            "#FF7759"
+          ],
+          "evidence": "contains #355146, #D18EE2, #FF7759"
+        },
+        {
+          "kind": "kit",
+          "url": "https://cdn.sanity.io/files/rjtqmwfu/web3-prod/0671b7ad97014967e69e3f7be10acc9a8b0a577b.zip",
+          "archivePath": "Cohere Logos/Symbol/Digital (RGB)/Color/cohere_symbol_colour_rgb.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#355146",
+            "#D18EE2",
+            "#FF7759"
+          ],
+          "evidence": "contains #355146, #D18EE2, #FF7759: “colour symbol”"
+        }
+      ]
+    },
     "copilot": {
       "primary": null,
       "palette": [
@@ -616,6 +771,33 @@
         }
       ]
     },
+    "coze": {
+      "primary": "#4D53E8",
+      "palette": [
+        "#4D53E8"
+      ],
+      "reason": "The tile of the official logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://raw.githubusercontent.com/coze-dev/coze-studio/main/frontend/packages/components/bot-icons/src/assets/icons/icon-agent-logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#4D53E8"
+          ],
+          "evidence": "contains #4D53E8: “rect fill=\"#4D53E8\" behind white mark”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://raw.githubusercontent.com/coze-dev/coze-studio/main/frontend/packages/components/bot-icons/src/assets/icons/icon-menu-logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#4D53E8"
+          ],
+          "evidence": "contains #4D53E8"
+        }
+      ]
+    },
     "deepagents": {
       "primary": "#7FC8FF",
       "palette": [
@@ -682,6 +864,24 @@
             "#5699DB"
           ],
           "evidence": "contains #5699DB: “dark-background version”"
+        }
+      ]
+    },
+    "diem": {
+      "primary": "#125DA3",
+      "palette": [
+        "#125DA3"
+      ],
+      "reason": "The blue of the token; its other colour is white.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://venice.ai/brand/diem-sea-mid.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#125DA3"
+          ],
+          "evidence": "contains #125DA3"
         }
       ]
     },
@@ -801,6 +1001,26 @@
         }
       ]
     },
+    "featherless": {
+      "primary": "#FEF47A",
+      "palette": [
+        "#FEF47A",
+        "#141413"
+      ],
+      "reason": "The yellow tile of the current icon.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://featherless.ai/favicon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FEF47A",
+            "#141413"
+          ],
+          "evidence": "contains #FEF47A, #141413: “yellow tile, near-black mark”"
+        }
+      ]
+    },
     "figma": {
       "primary": null,
       "palette": [
@@ -838,6 +1058,33 @@
             "#FF7237"
           ],
           "evidence": "contains #00B6FF, #24CB71, #874FFF, #FF3737, #FF7237"
+        }
+      ]
+    },
+    "fireworks": {
+      "primary": "#280016",
+      "palette": [
+        "#280016"
+      ],
+      "reason": "Ember, the ink of the current logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://mintcdn.com/fireworksai/2WsCTZ_nnr7BBD_a/brand-v2/logos/Fireworks_Logo_Lockup_Core_Ember_RGB.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#280016"
+          ],
+          "evidence": "contains #280016: “\"Core Ember\" logo for light mode”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://fireworks.ai/icon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#280016"
+          ],
+          "evidence": "contains #280016"
         }
       ]
     },
@@ -990,6 +1237,28 @@
         }
       ]
     },
+    "gemma": {
+      "primary": "#3186FF",
+      "palette": [
+        "#3186FF",
+        "#346BF1",
+        "#4FA0FF"
+      ],
+      "reason": "The gradient of the star starts with this blue.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://storage.googleapis.com/gdm-deepmind-com-prod-public/media/original_images/nav__dm__gemma__large.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#3186FF",
+            "#346BF1",
+            "#4FA0FF"
+          ],
+          "evidence": "contains #3186FF, #346BF1, #4FA0FF"
+        }
+      ]
+    },
     "github": {
       "primary": "#0FBF3E",
       "palette": [
@@ -1099,6 +1368,34 @@
         }
       ]
     },
+    "hefu": {
+      "primary": null,
+      "palette": [
+        "#001B95",
+        "#0058E6",
+        "#0085FB",
+        "#00C7E2",
+        "#05E9CE",
+        "#46FA99"
+      ],
+      "reason": "The logo uses several colours and none leads, so no main colour is recorded.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://hefu.hk/logos/hefu.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#001B95",
+            "#0058E6",
+            "#0085FB",
+            "#00C7E2",
+            "#05E9CE",
+            "#46FA99"
+          ],
+          "evidence": "contains #001B95, #0058E6, #0085FB, #00C7E2, #05E9CE, #46FA99"
+        }
+      ]
+    },
     "helmcode": {
       "primary": "#4934E1",
       "palette": [
@@ -1159,6 +1456,28 @@
             "#32343D"
           ],
           "evidence": "contains #FFD21E, #FF9D00, #FF323D, #32343D"
+        }
+      ]
+    },
+    "hunyuan": {
+      "primary": "#0053E0",
+      "palette": [
+        "#0053E0",
+        "#2AB9FF",
+        "#B3DDF2"
+      ],
+      "reason": "The dominant blue of the logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://hunyuan.tencent.com/logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#0053E0",
+            "#2AB9FF",
+            "#B3DDF2"
+          ],
+          "evidence": "contains #0053E0, #2AB9FF, #B3DDF2"
         }
       ]
     },
@@ -1229,6 +1548,24 @@
         }
       ]
     },
+    "infinigence": {
+      "primary": "#5D2BFE",
+      "palette": [
+        "#5D2BFE"
+      ],
+      "reason": "The website paints the logo file, which has no colour of its own, in this purple.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.infinigence-ai.com/static/home/css/style.min.css?v=v1.0.2",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#5D2BFE"
+          ],
+          "evidence": "the header logo is painted by .logo-icon{fill:var(--color)} with --color:#5D2BFE"
+        }
+      ]
+    },
     "internlm": {
       "primary": "#858599",
       "palette": [
@@ -1281,6 +1618,26 @@
             "#009191"
           ],
           "evidence": "contains #009191: “--q-primary: #009191”"
+        }
+      ]
+    },
+    "jotaid": {
+      "primary": "#D68E04",
+      "palette": [
+        "#D68E04",
+        "#F2C53D"
+      ],
+      "reason": "The logo gradient ends in this full-strength gold.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://jotaid.com/images/logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#F2C53D",
+            "#D68E04"
+          ],
+          "evidence": "contains #F2C53D, #D68E04"
         }
       ]
     },
@@ -1612,6 +1969,35 @@
         }
       ]
     },
+    "lg": {
+      "primary": "#A50034",
+      "palette": [
+        "#A50034",
+        "#707070"
+      ],
+      "reason": "The red of the symbol, which LG calls Heritage Red.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.lg.com/content/dam/lge/common/logo/logo-lg-100-44.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#A50034",
+            "#707070"
+          ],
+          "evidence": "contains #A50034, #707070: “red symbol, grey LG letters”"
+        },
+        {
+          "kind": "website",
+          "url": "https://www.lgresearch.ai/_nuxt/ac972b1.js",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#A50034"
+          ],
+          "evidence": "contains #A50034: “error page heading and primary button”"
+        }
+      ]
+    },
     "livekit": {
       "primary": "#1FD5F9",
       "palette": [
@@ -1654,6 +2040,69 @@
             "#1FD5F9"
           ],
           "evidence": "contains #1FD5F9: “for dark backgrounds”"
+        }
+      ]
+    },
+    "llamaindex": {
+      "primary": null,
+      "palette": [
+        "#FEA13C",
+        "#FE80C6",
+        "#7391FD",
+        "#63DFFA"
+      ],
+      "reason": "The logo uses several colours and none leads, so no main colour is recorded.",
+      "sources": [
+        {
+          "kind": "guideline",
+          "url": "https://www.llamaindex.ai/brand",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FEA13C",
+            "#FE80C6",
+            "#7391FD",
+            "#63DFFA"
+          ],
+          "evidence": "contains #FEA13C, #FE80C6, #7391FD, #63DFFA: “Logo gradient #FEA13C 0% · #FE80C6 33% · #7391FD 67% · #63DFFA 100%”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://www.llamaindex.ai/assets/brand/kit/llamaindex-mark.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FEA13C",
+            "#FE80C6",
+            "#7391FD",
+            "#63DFFA"
+          ],
+          "evidence": "contains #FEA13C, #FE80C6, #7391FD, #63DFFA: “gradient mark on black tile”"
+        }
+      ]
+    },
+    "llmapi": {
+      "primary": "#3578FF",
+      "palette": [
+        "#3578FF"
+      ],
+      "reason": "The blue tile of the current logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://llmapi.ai/favicon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#3578FF"
+          ],
+          "evidence": "contains #3578FF: “blue tile with black and white mark”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://llmapi.ai/logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#3578FF"
+          ],
+          "evidence": "contains #3578FF"
         }
       ]
     },
@@ -1729,6 +2178,42 @@
         }
       ]
     },
+    "lovable": {
+      "primary": null,
+      "palette": [
+        "#4B73FF",
+        "#FF66F4",
+        "#FF0105",
+        "#FE7B02"
+      ],
+      "reason": "The logo uses several colours and none leads, so no main colour is recorded.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://lovable.dev/img/logo/lovable-logo-icon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#4B73FF",
+            "#FF66F4",
+            "#FF0105",
+            "#FE7B02"
+          ],
+          "evidence": "contains #4B73FF, #FF66F4, #FF0105, #FE7B02: “logomark”"
+        },
+        {
+          "kind": "guideline",
+          "url": "https://lovable.dev/brand",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#4B73FF",
+            "#FF66F4",
+            "#FF0105",
+            "#FE7B02"
+          ],
+          "evidence": "contains #4B73FF, #FF66F4, #FF0105, #FE7B02: “Logomark, color: Full color, default usage”"
+        }
+      ]
+    },
     "magpie": {
       "primary": null,
       "palette": [],
@@ -1750,6 +2235,33 @@
           "retrieved": "2026-12-22",
           "colours": [],
           "evidence": "the logo’s ink: no fill set"
+        }
+      ]
+    },
+    "make": {
+      "primary": "#8200FA",
+      "palette": [
+        "#8200FA"
+      ],
+      "reason": "The purple tile of the current logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://archbee-image-uploads.s3.amazonaws.com/oAyFj2GHlBeBVWF5OAir2/fusG_siDOOc8FuhsGgjDU_logo-light-mode.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#8200FA"
+          ],
+          "evidence": "contains #8200FA: “Make Help Center, light mode”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://archbee-image-uploads.s3.amazonaws.com/oAyFj2GHlBeBVWF5OAir2/jwjZGGJ0x3cM0tkVcM1Wb_logo-dark-mode.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#8200FA"
+          ],
+          "evidence": "contains #8200FA: “Make Help Center, dark mode”"
         }
       ]
     },
@@ -1965,6 +2477,28 @@
         }
       ]
     },
+    "museai": {
+      "primary": null,
+      "palette": [
+        "#0082FB",
+        "#0064E0",
+        "#0040DC"
+      ],
+      "reason": "The logo uses several colours and none leads, so no main colour is recorded.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://muse.ai/images/hatch/muse-logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#0082FB",
+            "#0064E0",
+            "#0040DC"
+          ],
+          "evidence": "contains #0082FB, #0064E0, #0040DC: “blue gradient”"
+        }
+      ]
+    },
     "nebius": {
       "primary": "#E0FF4F",
       "palette": [
@@ -2047,6 +2581,38 @@
         }
       ]
     },
+    "newapi": {
+      "primary": null,
+      "palette": [
+        "#FF8AB6",
+        "#FA76C8",
+        "#CF80FA",
+        "#32E7EA",
+        "#43BEFF",
+        "#9B6FFF",
+        "#64DCFF",
+        "#9C7FFF"
+      ],
+      "reason": "The logo uses several colours and none leads, so no main colour is recorded.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.newapi.ai/logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF8AB6",
+            "#FA76C8",
+            "#CF80FA",
+            "#32E7EA",
+            "#43BEFF",
+            "#9B6FFF",
+            "#64DCFF",
+            "#9C7FFF"
+          ],
+          "evidence": "contains #FF8AB6, #FA76C8, #CF80FA, #32E7EA, #43BEFF, #9B6FFF, #64DCFF, #9C7FFF"
+        }
+      ]
+    },
     "nousresearch": {
       "primary": "#0000F2",
       "palette": [
@@ -2126,6 +2692,86 @@
             "#F5F3C2"
           ],
           "evidence": "contains #F5F3C2"
+        }
+      ]
+    },
+    "nplcloud": {
+      "primary": "#14B8A6",
+      "palette": [
+        "#14B8A6",
+        "#0EA5E9"
+      ],
+      "reason": "The larger mountain; the website also names this teal as the brand colour.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://nlpcloud.com/assets/images/logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#14B8A6",
+            "#0EA5E9"
+          ],
+          "evidence": "contains #14B8A6, #0EA5E9: “teal and blue mountains”"
+        },
+        {
+          "kind": "website",
+          "url": "https://nlpcloud.com/assets/css/modern.css",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#14B8A6"
+          ],
+          "evidence": "contains #14B8A6: “--nc-brand-500: #14b8a6”"
+        }
+      ]
+    },
+    "openclaw": {
+      "primary": "#FF4D4D",
+      "palette": [
+        "#FF4D4D",
+        "#991B1B",
+        "#181A1F",
+        "#DDE2E9"
+      ],
+      "reason": "The red the mascot starts with.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://openclaw.ai/favicon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF4D4D",
+            "#991B1B",
+            "#181A1F",
+            "#DDE2E9"
+          ],
+          "evidence": "contains #FF4D4D, #991B1B, #181A1F, #DDE2E9: “red gradient”"
+        }
+      ]
+    },
+    "openference": {
+      "primary": "#5C74B8",
+      "palette": [
+        "#5C74B8"
+      ],
+      "reason": "The tile of the current icon; the website names it as the brand colour.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://openference.com/brand/favicon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#5C74B8"
+          ],
+          "evidence": "contains #5C74B8"
+        },
+        {
+          "kind": "website",
+          "url": "https://openference.com/assets/index-bLInXkTo.css",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#5C74B8"
+          ],
+          "evidence": "contains #5C74B8: “--brand:#5c74b8”"
         }
       ]
     },
@@ -2269,6 +2915,57 @@
         }
       ]
     },
+    "perplexity": {
+      "primary": "#20808D",
+      "palette": [
+        "#20808D"
+      ],
+      "reason": "The brand page calls Turquoise the anchor of the palette. The logo itself is one-ink.",
+      "sources": [
+        {
+          "kind": "guideline",
+          "url": "https://www.perplexity.ai/hub/brand",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#20808D"
+          ],
+          "evidence": "contains #20808D: “Turquoise 500 is the anchor”"
+        }
+      ]
+    },
+    "pi": {
+      "primary": null,
+      "palette": [
+        "#F08F88",
+        "#4D9ABF",
+        "#F1BE58"
+      ],
+      "reason": "The logo uses several colours and none leads, so no main colour is recorded.",
+      "sources": [
+        {
+          "kind": "kit",
+          "url": "https://elanor.earendil.com/api/logos/files/press-kits/pi-press-kit.zip",
+          "archivePath": "pi-press-kit/pi/logo/on-light/pi-logo-on-light.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#F08F88",
+            "#4D9ABF",
+            "#F1BE58"
+          ],
+          "evidence": "contains #F08F88, #4D9ABF, #F1BE58"
+        },
+        {
+          "kind": "logo",
+          "url": "https://pi.dev/logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#4D9ABF",
+            "#F1BE58"
+          ],
+          "evidence": "contains #4D9ABF, #F1BE58: “site copy has a slightly different coral”"
+        }
+      ]
+    },
     "pika": {
       "primary": null,
       "palette": [],
@@ -2350,6 +3047,33 @@
             "#CF4BFF"
           ],
           "evidence": "contains #46A6F7, #8364FF, #FF44D3, #CF4BFF"
+        }
+      ]
+    },
+    "prunaai": {
+      "primary": "#AC51FF",
+      "palette": [
+        "#AC51FF",
+        "#7A2293",
+        "#3A1451",
+        "#FF94FB",
+        "#8FD376"
+      ],
+      "reason": "The bright purple of the kit's coloured mascot.",
+      "sources": [
+        {
+          "kind": "kit",
+          "url": "https://framerusercontent.com/assets/0wKVgY0NLb55IFcFwUV6RsY28.zip",
+          "archivePath": "Pruna Logo kit/SVG/Pruna.monogramcolored.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#3A1451",
+            "#7A2293",
+            "#AC51FF",
+            "#FF94FB",
+            "#8FD376"
+          ],
+          "evidence": "contains #3A1451, #7A2293, #AC51FF, #FF94FB, #8FD376"
         }
       ]
     },
@@ -2505,6 +3229,38 @@
             "#2C4681"
           ],
           "evidence": "contains #2C4681: “--sail-brand-blue:#2c4681”"
+        }
+      ]
+    },
+    "sambanova": {
+      "primary": null,
+      "palette": [
+        "#250E36",
+        "#412AA0",
+        "#4B2FA5",
+        "#5431A8",
+        "#6F3DB7",
+        "#894AC6",
+        "#A75BD8",
+        "#CD90F4"
+      ],
+      "reason": "The logo uses several colours and none leads, so no main colour is recorded.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://cloud.sambanova.ai/image/sidebar-logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#412AA0",
+            "#4B2FA5",
+            "#5431A8",
+            "#6F3DB7",
+            "#894AC6",
+            "#A75BD8",
+            "#CD90F4",
+            "#250E36"
+          ],
+          "evidence": "contains #412AA0, #4B2FA5, #5431A8, #6F3DB7, #894AC6, #A75BD8, #CD90F4, #250E36: “purple gradient mark, #303030 wordmark”"
         }
       ]
     },
@@ -2671,6 +3427,53 @@
         }
       ]
     },
+    "tabbit": {
+      "primary": "#FF8928",
+      "palette": [
+        "#FF8928"
+      ],
+      "reason": "The one colour of the current app icon.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.tabbit.ai/favicon-yewen.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF8928"
+          ],
+          "evidence": "contains #FF8928"
+        },
+        {
+          "kind": "logo",
+          "url": "https://www.tabbit.com/home/newtab-logo-flat.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#FF8928"
+          ],
+          "evidence": "contains #FF8928"
+        }
+      ]
+    },
+    "targon": {
+      "primary": "#51ABFF",
+      "palette": [
+        "#51ABFF",
+        "#22242E"
+      ],
+      "reason": "The tile of the current logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://targon.com/targon-logo.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#51ABFF",
+            "#22242E"
+          ],
+          "evidence": "contains #51ABFF, #22242E: “current main-site logo”"
+        }
+      ]
+    },
     "tencentcloud": {
       "primary": "#0052D9",
       "palette": [
@@ -2793,6 +3596,33 @@
         }
       ]
     },
+    "tripo": {
+      "primary": "#F8CF00",
+      "palette": [
+        "#F8CF00"
+      ],
+      "reason": "The only colour in the logo besides black and white.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://studio.tripo3d.ai/favicon.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#F8CF00"
+          ],
+          "evidence": "contains #F8CF00: “white mark with one yellow part on black”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://developers.tripo3d.ai/assets/icons/logo-light.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#F8CF00"
+          ],
+          "evidence": "contains #F8CF00: “white + yellow lockup”"
+        }
+      ]
+    },
     "upstage": {
       "primary": "#805CFB",
       "palette": [
@@ -2891,6 +3721,24 @@
         }
       ]
     },
+    "vvv": {
+      "primary": "#DD3300",
+      "palette": [
+        "#DD3300"
+      ],
+      "reason": "The red of the token; its other colour is white.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://venice.ai/brand/vvv-token-red.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#DD3300"
+          ],
+          "evidence": "contains #DD3300"
+        }
+      ]
+    },
     "wandb": {
       "primary": "#FCBC32",
       "palette": [
@@ -2982,6 +3830,33 @@
             "#1348DC"
           ],
           "evidence": "contains #1348DC: “\"Brand Blue (#1348DC) & Black\", \"Brand Blue (#1348DC) & White\"”"
+        }
+      ]
+    },
+    "zoommate": {
+      "primary": "#0B5CFF",
+      "palette": [
+        "#0B5CFF"
+      ],
+      "reason": "The one colour of the current logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://st1.zoom.us/fe-static/synora-fe/assets/zoommate-logo-mlND08rH.svg",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#0B5CFF"
+          ],
+          "evidence": "contains #0B5CFF: “only chromatic colour”"
+        },
+        {
+          "kind": "logo",
+          "url": "https://www.zoom.com/en/about/media-kit/",
+          "retrieved": "2026-12-22",
+          "colours": [
+            "#0B5CFF"
+          ],
+          "evidence": "contains #0B5CFF: “same blue in the Zoom header logo”"
         }
       ]
     }

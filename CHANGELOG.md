@@ -15,12 +15,12 @@
   brand and Lobot) keep them.
   Without `ink`, output is unchanged. The inks are exposed as `monochromeColours`
   in the manifest, catalogue entries, `providerIconTheme` and React components.
-- Brands may publish both inks, only one or neither. 26 brands besides
+- Brands may publish both inks, only one or neither. 32 brands besides
   Ideogram get theirs from the owner's own one-ink logo files:
   - Black and white: Anthropic, Cursor, Inference, Lambda, OpenCode,
-    OpenCode Go, Parallel and Tavily.
-  - Black only: Antigravity, Black Forest Labs, Cohere, ComfyUI, Deyin, Firecrawl,
-    Friendli, GitKraken, Glif, Grok, Manus, NovelAI, PrunaAI, SayGM,
+    OpenCode Go, Parallel, Perplexity, Pi, Stability AI, Tavily and Warp.
+  - Black only: Antigravity, Black Forest Labs, Cohere, ComfyUI, Crusoe, Deyin, Firecrawl,
+    Fireworks, Friendli, GitKraken, Glif, Grok, Manus, NovelAI, PrunaAI, SayGM,
     SearchApi and Windsurf.
   - White only: Venice and Zapier.
 - Six more marks now use their owners' rebranded artwork, from each brand's
@@ -56,8 +56,9 @@
   (Cline, Devin, Ghast, Ideogram and MyShell), they are empty instead of
   describing the retired logo.
 - Add colour logos for light and dark backgrounds. Pass `theme: 'light'` or
-  `theme: 'dark'` with the colour style, for the three brands that publish both:
-  OpenRouter (violet, lime), LiteLLM (blue, white) and Helmway (two teals). Their
+  `theme: 'dark'` with the colour style, for the nine brands that publish both:
+  AssemblyAI, Exa, Helmway, LiteLLM, Modelflare, OpenRouter, Qwen, TrustedRouter
+  and Venice. Their
   `primaryColours` hold both main colours. Without `theme`, output is unchanged.
 - Add `helmway` (linked to `apertis`), `cognition` (linked to `devin`) and
   `deepagents` (linked to `langchain`, `langgraph` and `langsmith`), from the
@@ -77,6 +78,40 @@
   Inference, CogVideo, CogView, Copilot, CopilotKit, Figma, FlexAI, Langfuse,
   LobeHub, Magpie, Opper, PaLM, Perceptron, Pika, PixVerse, Railway and Sync.
   `primaryColour` is `undefined` for these. Artwork is unchanged.
+- Bring outdated artwork up to date from the brands' own files. File names, exports
+  and font codepoints are unchanged, and every replaced design is in the history
+  add-on.
+  - Redrawn logos: AI21, ClawRouter, Crusoe, Exa, Featherless, Fireworks, Gemma, HeFu,
+    Infinigence, LlamaIndex, Perplexity, Pydantic AI, Qoder, Qwen, Replit,
+    SambaNova, StepFun, Tavily, Zhipu and ZoomMate. AiHubMix and Luma have new wordmarks.
+  - New colours or tiles: AssemblyAI, Bedrock, Cloudflare, Luma, Make, NLP Cloud,
+    Openference, OpenHands, Stability AI, Targon, TrustedRouter, Venice and Warp.
+  - The same logo in the brand's exact colours: AiHubMix, Anyscale, Autolith, Cohere,
+    ComfyUI, Command A, DBRX, Firecrawl, Hailuo, Hunyuan, Jotaid, Junie, LG, LLM API,
+    Lovable, Modelflare, New API, NVIDIA, Obsidian, OpenClaw, PPIO, PrunaAI, Qiniu,
+    Search1API and Snowflake. Pi's wordmark file held its symbol and now
+    holds its wordmark.
+  - Colour icons for ClawRouter, Coze, Friendli, Kilo Code, Muse (muse.ai) and Pi.
+  - Perplexity, OpenHands, Luma, Crusoe, AI21, Tavily, Infinigence, StepFun, Warp and Zhipu
+    now publish one-ink logos, so their colour icons match the monochrome mark.
+  - Main colours follow the new artwork. AI21, Crusoe, HeFu, LlamaIndex, Lovable, Luma,
+    New API, OpenHands, Pi, Qoder, SambaNova, Stability AI, StepFun, Tavily and Zhipu no
+    longer have one.
+  - The default colour logo of AssemblyAI, Modelflare, TrustedRouter and Venice is drawn
+    for light backgrounds. Pass `theme: 'dark'` on dark ones.
+- Add `freebuff` (formerly Codebuff), `raft` (formerly Slock) and `moark` (formerly
+  Gitee AI), linked to the earlier icons, which are unchanged. New exports: `Freebuff`,
+  `Raft` and `Moark`.
+- Add `vvv` and `diem`, the two tokens of Venice, from its brand page. They are linked to
+  `venice`. New exports: `VVV` and `DIEM`.
+- Gemma's main logo is now Google's plain outlined star. The detailed star with its
+  construction lines stays as the `brand` artwork (`Gemma.Brand`, `Gemma.BrandColor`),
+  now from Google's own file.
+- Add Higress's H tile as its `brand` artwork (`Higress.Brand`, `Higress.BrandColor`).
+  Its main logo is unchanged.
+- Add the app icons of Tabbit and Tripo as their `brand` artwork (`Tabbit.BrandColor`,
+  `Tripo.BrandColor`). Their main logos are unchanged; their main colours now come from
+  these official files.
 - Add an optional logo history: `@agenticdriver/provider-icons-history`
   archives logos retired after a rebrand, with the retirement date, reason,
   original source and hashes in `history.json`. Ideogram's previous symbol and

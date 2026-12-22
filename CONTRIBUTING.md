@@ -48,7 +48,11 @@ Two recorded operations cover files that cannot be used whole, each with a
 `reason`. A `knockout` colour makes a two-colour mark monochrome by cutting
 shapes of that colour out of the ink beneath them. A `crop` keeps only the listed shapes, unchanged, and sets the viewBox:
 use it for a wordmark a brand publishes only inside a lockup, choosing the
-shapes and fitting the viewBox to their exact bounds. `remove` drops named
+shapes and fitting the viewBox to their exact bounds. When the lockup is one path,
+`subpaths` lists which of its outlines to keep. When a colour file joins an existing
+one-colour icon of the same shape, set the viewBox so the mark has the same size and
+place in both. `flatten`, with a reason, paints a mark published only in several
+colours or gradients in one ink; look at the result, as overlapping parts merge. `remove` drops named
 effect elements from a colour file that is otherwise copied verbatim, such as a
 drop shadow the SVG allowlist does not support; an empty list copies a file the
 conversion cannot rebuild, such as one with a mask. Never redraw or retouch paths.
@@ -60,7 +64,8 @@ the brand colour metadata from the kit's colour file (its one fill, or none),
 so a replaced logo never keeps its old colours.
 Where a brand publishes one colour logo for light backgrounds and another for
 dark ones, keep the default under `-color` and add the other as `-color-light` or
-`-color-dark`. `<id>-brand` and `<id>-brand-color` add an alternate mark, such as
+`-color-dark`. If those files paint several colours, name each one's main colour in
+`mainColours`; the build checks that the file paints it. `<id>-brand` and `<id>-brand-color` add an alternate mark, such as
 an app tile. `outlineFill` handles a file that shows flat one-colour pictures
 through exact outlines: the outlines are kept and painted that colour. Add
 `corrects`, with a reason, to a file that replaces another source's copy of the

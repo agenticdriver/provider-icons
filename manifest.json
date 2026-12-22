@@ -232,11 +232,8 @@
         "Ai21Labs (Jamba)",
         "AI21"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/ai21",
-      "primaryColour": "#E91E63",
-      "colourTheme": [
-        "#E91E63"
-      ],
+      "upstreamUrl": "https://www.ai21.com/",
+      "colourTheme": [],
       "artworks": {
         "brand": {
           "color": "ai21-brand-color.svg",
@@ -321,10 +318,11 @@
         "AiHubMix (\u63a8\u7406\u65f6\u4ee3)",
         "AiHubMix"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/ai-hub-mix",
-      "primaryColour": "#006FFB",
+      "upstreamUrl": "https://docs.aihubmix.com/",
+      "primaryColour": "#2563EB",
       "colourTheme": [
-        "#006FFB"
+        "#2563EB",
+        "#0049DF"
       ],
       "color": "aihubmix-color.svg",
       "artworks": {
@@ -816,10 +814,10 @@
       "searchTerms": [
         "Anyscale"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/anyscale",
-      "primaryColour": "#0163FB",
+      "upstreamUrl": "https://docs.anyscale.com/",
+      "primaryColour": "#0066FF",
       "colourTheme": [
-        "#0163FB"
+        "#0066FF"
       ],
       "color": "anyscale-color.svg",
       "artworks": {
@@ -1000,11 +998,22 @@
       "searchTerms": [
         "AssemblyAI"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/assembly-ai",
-      "primaryColour": "#2545D3",
+      "upstreamUrl": "https://www.assemblyai.com/",
       "colourTheme": [
-        "#2545D3"
+        "#1D1B16",
+        "#777673"
       ],
+      "primaryColours": {
+        "light": "#1D1B16",
+        "dark": "#FFFFFF"
+      },
+      "colorThemes": {
+        "icon": {
+          "light": "assemblyai-color.svg",
+          "dark": "assemblyai-color-dark.svg"
+        }
+      },
+      "primaryColour": "#1D1B16",
       "color": "assemblyai-color.svg",
       "artworks": {
         "text": {
@@ -1052,10 +1061,10 @@
       "searchTerms": [
         "Autolith"
       ],
-      "upstreamUrl": "https://github.com/lobehub/lobe-icons/pull/433",
-      "primaryColour": "#42B28A",
+      "upstreamUrl": "https://autolith.org/",
+      "primaryColour": "#3FB68B",
       "colourTheme": [
-        "#42B28A"
+        "#3FB68B"
       ],
       "color": "autolith-color.svg",
       "artworks": {
@@ -1349,10 +1358,10 @@
         "Bedrock (AWS)",
         "Bedrock"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/bedrock",
-      "primaryColour": "#222F3E",
+      "upstreamUrl": "https://aws.amazon.com/architecture/icons/",
+      "primaryColour": "#01A88D",
       "colourTheme": [
-        "#222F3E"
+        "#01A88D"
       ],
       "color": "bedrock-color.svg",
       "artworks": {
@@ -1934,8 +1943,12 @@
       "searchTerms": [
         "ClawRouter"
       ],
-      "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-clawrouter.svg",
-      "colourTheme": []
+      "upstreamUrl": "https://github.com/openclaw/clawrouter",
+      "primaryColour": "#FF7847",
+      "colourTheme": [
+        "#FF7847"
+      ],
+      "color": "clawrouter-color.svg"
     },
     "cline": {
       "name": "Cline",
@@ -2013,10 +2026,11 @@
       "searchTerms": [
         "Cloudflare"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/cloudflare",
-      "primaryColour": "#F38020",
+      "upstreamUrl": "https://www.cloudflare.com/press/press-kit/",
+      "primaryColour": "#FF5F08",
       "colourTheme": [
-        "#F38020"
+        "#FF5F08",
+        "#FF9910"
       ],
       "color": "cloudflare-color.svg",
       "artworks": {
@@ -2052,7 +2066,8 @@
       "name": "Codebuff",
       "monochrome": "codebuff.svg",
       "alternatives": [
-        "codebuff"
+        "codebuff",
+        "freebuff"
       ],
       "searchTerms": [],
       "colourTheme": []
@@ -2236,10 +2251,12 @@
       "searchTerms": [
         "Cohere"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/cohere",
-      "primaryColour": "#39594D",
+      "upstreamUrl": "https://cohere.com/newsroom",
+      "primaryColour": "#355146",
       "colourTheme": [
-        "#39594D"
+        "#355146",
+        "#D18EE2",
+        "#FF7759"
       ],
       "monochromeColours": {
         "black": "#17171C"
@@ -2319,10 +2336,10 @@
       "searchTerms": [
         "ComfyUI"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/comfy-ui",
-      "primaryColour": "#F0FF41",
+      "upstreamUrl": "https://comfy.org/brand",
+      "primaryColour": "#F2FF59",
       "colourTheme": [
-        "#F0FF41"
+        "#F2FF59"
       ],
       "monochromeColours": {
         "black": "#201926"
@@ -2346,10 +2363,12 @@
         "CommandA (Cohere)",
         "CommandA"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/command-a",
-      "primaryColour": "#39594D",
+      "upstreamUrl": "https://cohere.com/newsroom",
+      "primaryColour": "#355146",
       "colourTheme": [
-        "#39594D"
+        "#355146",
+        "#D18EE2",
+        "#FF7759"
       ],
       "color": "commanda-color.svg",
       "artworks": {
@@ -2489,11 +2508,12 @@
       "searchTerms": [
         "Coze"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/coze",
+      "upstreamUrl": "https://github.com/coze-dev/coze-studio",
       "primaryColour": "#4D53E8",
       "colourTheme": [
         "#4D53E8"
       ],
+      "color": "coze-color.svg",
       "artworks": {
         "text": {
           "monochrome": "coze-text.svg"
@@ -2571,11 +2591,11 @@
       "searchTerms": [
         "Crusoe"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/crusoe",
-      "primaryColour": "#FFFFFF",
-      "colourTheme": [
-        "#FFFFFF"
-      ],
+      "upstreamUrl": "https://www.crusoe.ai/resources/media-kit",
+      "colourTheme": [],
+      "monochromeColours": {
+        "black": "#181717"
+      },
       "color": "crusoe-color.svg",
       "artworks": {
         "text": {
@@ -2667,10 +2687,10 @@
         "DBRX (Databricks)",
         "DBRX"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/dbrx",
-      "primaryColour": "#EE3D2C",
+      "upstreamUrl": "https://www.databricks.com/company/newsroom/press-kit",
+      "primaryColour": "#FF3621",
       "colourTheme": [
-        "#EE3D2C"
+        "#FF3621"
       ],
       "color": "dbrx-color.svg",
       "artworks": {
@@ -2992,6 +3012,25 @@
           "monochrome": "deyin-text.svg"
         }
       }
+    },
+    "diem": {
+      "name": "DIEM",
+      "monochrome": "diem.svg",
+      "alternatives": [
+        "venice",
+        "vvv",
+        "diem"
+      ],
+      "fullName": "DIEM (Venice token)",
+      "searchTerms": [
+        "DIEM"
+      ],
+      "upstreamUrl": "https://venice.ai/brand",
+      "primaryColour": "#125DA3",
+      "colourTheme": [
+        "#125DA3"
+      ],
+      "color": "diem-color.svg"
     },
     "dify": {
       "name": "Dify",
@@ -3372,11 +3411,21 @@
       "searchTerms": [
         "Exa"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/exa",
-      "primaryColour": "#1F40ED",
+      "upstreamUrl": "https://exa.ai/brand",
+      "primaryColour": "#1018EB",
       "colourTheme": [
-        "#1F40ED"
+        "#1018EB"
       ],
+      "primaryColours": {
+        "light": "#1018EB",
+        "dark": "#FFFFFF"
+      },
+      "colorThemes": {
+        "icon": {
+          "light": "exa-color.svg",
+          "dark": "exa-color-dark.svg"
+        }
+      },
       "color": "exa-color.svg",
       "artworks": {
         "text": {
@@ -3452,10 +3501,11 @@
         "Featherless.ai",
         "featherless.ai"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/featherless",
-      "primaryColour": "#FFE184",
+      "upstreamUrl": "https://featherless.ai/",
+      "primaryColour": "#FEF47A",
       "colourTheme": [
-        "#FFE184"
+        "#FEF47A",
+        "#141413"
       ],
       "color": "featherless-color.svg",
       "artworks": {
@@ -3501,10 +3551,10 @@
       "searchTerms": [
         "Firecrawl"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/firecrawl",
-      "primaryColour": "#FF4D00",
+      "upstreamUrl": "https://www.firecrawl.dev/press-brand",
+      "primaryColour": "#FA5D19",
       "colourTheme": [
-        "#FF4D00"
+        "#FA5D19"
       ],
       "monochromeColours": {
         "black": "#262626"
@@ -3527,11 +3577,14 @@
       "searchTerms": [
         "Fireworks"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/fireworks",
-      "primaryColour": "#5019C5",
+      "upstreamUrl": "https://fireworks.ai/",
+      "primaryColour": "#280016",
       "colourTheme": [
-        "#5019C5"
+        "#280016"
       ],
+      "monochromeColours": {
+        "black": "#280016"
+      },
       "color": "fireworks-color.svg",
       "artworks": {
         "text": {
@@ -3671,6 +3724,25 @@
         }
       }
     },
+    "freebuff": {
+      "name": "Freebuff",
+      "monochrome": "freebuff.svg",
+      "alternatives": [
+        "codebuff",
+        "freebuff"
+      ],
+      "searchTerms": [
+        "Freebuff"
+      ],
+      "upstreamUrl": "https://freebuff.com/",
+      "colourTheme": [],
+      "color": "freebuff-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "freebuff-text.svg"
+        }
+      }
+    },
     "friendli": {
       "name": "Friendli",
       "monochrome": "friendli.svg",
@@ -3682,7 +3754,7 @@
       "searchTerms": [
         "Friendli"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/friendli",
+      "upstreamUrl": "https://friendli.ai/brand-resources",
       "primaryColour": "#2A62DB",
       "colourTheme": [
         "#2A62DB",
@@ -3691,6 +3763,7 @@
       "monochromeColours": {
         "black": "#03121E"
       },
+      "color": "friendli-color.svg",
       "artworks": {
         "text": {
           "monochrome": "friendli-text.svg"
@@ -3808,15 +3881,21 @@
         "Gemma (Google)",
         "Gemma"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/gemma",
-      "primaryColour": "#2E96FF",
+      "upstreamUrl": "https://deepmind.google/models/gemma/",
+      "primaryColour": "#3186FF",
       "colourTheme": [
-        "#2E96FF"
+        "#3186FF",
+        "#346BF1",
+        "#4FA0FF"
       ],
       "color": "gemma-color.svg",
       "artworks": {
         "text": {
           "monochrome": "gemma-text.svg"
+        },
+        "brand": {
+          "color": "gemma-brand-color.svg",
+          "monochrome": "gemma-brand.svg"
         }
       }
     },
@@ -3847,7 +3926,8 @@
       "name": "GiteeAI",
       "monochrome": "giteeai.svg",
       "alternatives": [
-        "giteeai"
+        "giteeai",
+        "moark"
       ],
       "fullName": "GiteeAI",
       "category": "provider",
@@ -4293,7 +4373,7 @@
         "Hailuo (\u6d77\u87ba)",
         "Hailuo"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/hailuo",
+      "upstreamUrl": "https://hailuoai.video/",
       "primaryColour": "#7264F4",
       "colourTheme": [
         "#7264F4",
@@ -4386,11 +4466,14 @@
       "searchTerms": [
         "HeFu"
       ],
-      "upstreamUrl": "https://github.com/lobehub/lobe-icons/pull/409",
-      "primaryColour": "#0D9488",
+      "upstreamUrl": "https://hefu.hk/",
       "colourTheme": [
-        "#0D9488",
-        "#06B6D4"
+        "#001B95",
+        "#0058E6",
+        "#0085FB",
+        "#00C7E2",
+        "#05E9CE",
+        "#46FA99"
       ],
       "color": "hefu-color.svg",
       "artworks": {
@@ -4477,7 +4560,7 @@
       "searchTerms": [
         "Higress"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/higress",
+      "upstreamUrl": "https://higress.ai/",
       "primaryColour": "#3E5CF4",
       "colourTheme": [
         "#3E5CF4"
@@ -4486,6 +4569,10 @@
       "artworks": {
         "text": {
           "monochrome": "higress-text.svg"
+        },
+        "brand": {
+          "color": "higress-brand-color.svg",
+          "monochrome": "higress-brand.svg"
         }
       }
     },
@@ -4626,10 +4713,12 @@
         "Hunyuan (\u817e\u8baf\u6df7\u5143)",
         "Hunyuan"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/hunyuan",
+      "upstreamUrl": "https://hunyuan.tencent.com/",
       "primaryColour": "#0053E0",
       "colourTheme": [
-        "#0053E0"
+        "#0053E0",
+        "#2AB9FF",
+        "#B3DDF2"
       ],
       "color": "hunyuan-color.svg",
       "artworks": {
@@ -4883,10 +4972,10 @@
         "Infinigence (\u65e0\u95ee\u82af\u7a79)",
         "Infinigence"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/infinigence",
-      "primaryColour": "#7952EA",
+      "upstreamUrl": "https://www.infinigence-ai.com/",
+      "primaryColour": "#5D2BFE",
       "colourTheme": [
-        "#7952EA"
+        "#5D2BFE"
       ],
       "color": "infinigence-color.svg",
       "artworks": {
@@ -5057,10 +5146,11 @@
       "searchTerms": [
         "Jotaid"
       ],
-      "upstreamUrl": "https://github.com/lobehub/lobe-icons/pull/420",
-      "primaryColour": "#D98E04",
+      "upstreamUrl": "https://jotaid.com/",
+      "primaryColour": "#D68E04",
       "colourTheme": [
-        "#D98E04"
+        "#D68E04",
+        "#F2C53D"
       ],
       "color": "jotaid-color.svg",
       "artworks": {
@@ -5080,10 +5170,10 @@
       "searchTerms": [
         "Junie"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/junie",
-      "primaryColour": "#47E054",
+      "upstreamUrl": "https://www.jetbrains.com/company/brand/",
+      "primaryColour": "#48E054",
       "colourTheme": [
-        "#47E054"
+        "#48E054"
       ],
       "color": "junie-color.svg",
       "artworks": {
@@ -5137,11 +5227,12 @@
       "searchTerms": [
         "Kilo Code"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/kilo-code",
+      "upstreamUrl": "https://kilo.ai/",
       "primaryColour": "#FFDD00",
       "colourTheme": [
         "#FFDD00"
       ],
+      "color": "kilocode-color.svg",
       "artworks": {
         "text": {
           "monochrome": "kilocode-text.svg"
@@ -5546,10 +5637,11 @@
         "LG AI (KMMLU/EXAONE)",
         "LG AI"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/lg",
-      "primaryColour": "#C00C3F",
+      "upstreamUrl": "https://www.lg.com/global/",
+      "primaryColour": "#A50034",
       "colourTheme": [
-        "#C00C3F"
+        "#A50034",
+        "#707070"
       ],
       "color": "lg-color.svg",
       "artworks": {
@@ -5720,10 +5812,12 @@
       "searchTerms": [
         "LlamaIndex"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/llama-index",
-      "primaryColour": "#000000",
+      "upstreamUrl": "https://www.llamaindex.ai/brand",
       "colourTheme": [
-        "#000000"
+        "#FEA13C",
+        "#FE80C6",
+        "#7391FD",
+        "#63DFFA"
       ],
       "color": "llamaindex-color.svg",
       "artworks": {
@@ -5766,10 +5860,10 @@
       "searchTerms": [
         "LLM API"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/llm-api",
-      "primaryColour": "#3F35FF",
+      "upstreamUrl": "https://llmapi.ai/",
+      "primaryColour": "#3578FF",
       "colourTheme": [
-        "#3F35FF"
+        "#3578FF"
       ],
       "color": "llmapi-color.svg",
       "artworks": {
@@ -5946,10 +6040,12 @@
       "searchTerms": [
         "Lovable"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/lovable",
-      "primaryColour": "#000000",
+      "upstreamUrl": "https://lovable.dev/brand",
       "colourTheme": [
-        "#000000"
+        "#4B73FF",
+        "#FF66F4",
+        "#FF0105",
+        "#FE7B02"
       ],
       "color": "lovable-color.svg",
       "artworks": {
@@ -5991,11 +6087,8 @@
       "searchTerms": [
         "Luma"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/luma",
-      "primaryColour": "#000000",
-      "colourTheme": [
-        "#000000"
-      ],
+      "upstreamUrl": "https://lumalabs.ai/",
+      "colourTheme": [],
       "color": "luma-color.svg",
       "artworks": {
         "text": {
@@ -6055,10 +6148,10 @@
       "searchTerms": [
         "Make"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/make",
-      "primaryColour": "#FF009A",
+      "upstreamUrl": "https://help.make.com/",
+      "primaryColour": "#8200FA",
       "colourTheme": [
-        "#FF009A"
+        "#8200FA"
       ],
       "color": "make-color.svg",
       "artworks": {
@@ -6401,6 +6494,24 @@
         }
       }
     },
+    "moark": {
+      "name": "Moark",
+      "monochrome": "moark.svg",
+      "alternatives": [
+        "giteeai",
+        "moark"
+      ],
+      "searchTerms": [
+        "Moark"
+      ],
+      "upstreamUrl": "https://moark.com/",
+      "colourTheme": [],
+      "artworks": {
+        "text": {
+          "monochrome": "moark-text.svg"
+        }
+      }
+    },
     "modelflare": {
       "name": "Modelflare",
       "monochrome": "modelflare.svg",
@@ -6412,11 +6523,26 @@
       "searchTerms": [
         "Modelflare"
       ],
-      "upstreamUrl": "https://github.com/lobehub/lobe-icons/pull/439",
-      "primaryColour": "#FF6512",
+      "upstreamUrl": "https://modelflare.dev/",
       "colourTheme": [
-        "#FF6512"
+        "#FF3D12",
+        "#000000",
+        "#3431FF",
+        "#7CACFF",
+        "#FFDA7C",
+        "#FFFFFF"
       ],
+      "primaryColours": {
+        "light": "#FF3D12",
+        "dark": "#FF3D12"
+      },
+      "colorThemes": {
+        "icon": {
+          "light": "modelflare-color.svg",
+          "dark": "modelflare-color-dark.svg"
+        }
+      },
+      "primaryColour": "#FF3D12",
       "color": "modelflare-color.svg",
       "artworks": {
         "text": {
@@ -6619,8 +6745,13 @@
       "searchTerms": [
         "Muse (muse.ai)"
       ],
-      "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-museai.svg",
-      "colourTheme": []
+      "upstreamUrl": "https://muse.ai/",
+      "colourTheme": [
+        "#0082FB",
+        "#0064E0",
+        "#0040DC"
+      ],
+      "color": "museai-color.svg"
     },
     "myshell": {
       "name": "MyShell",
@@ -6785,10 +6916,16 @@
       "searchTerms": [
         "New API"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/new-api",
-      "primaryColour": "#DD2E57",
+      "upstreamUrl": "https://www.newapi.ai/",
       "colourTheme": [
-        "#DD2E57"
+        "#FF8AB6",
+        "#FA76C8",
+        "#CF80FA",
+        "#32E7EA",
+        "#43BEFF",
+        "#9B6FFF",
+        "#64DCFF",
+        "#9C7FFF"
       ],
       "color": "newapi-color.svg",
       "artworks": {
@@ -6980,10 +7117,11 @@
       "searchTerms": [
         "NPLCloud"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/npl-cloud",
-      "primaryColour": "#00D1B2",
+      "upstreamUrl": "https://nlpcloud.com/",
+      "primaryColour": "#14B8A6",
       "colourTheme": [
-        "#00D1B2"
+        "#14B8A6",
+        "#0EA5E9"
       ],
       "color": "nplcloud-color.svg",
       "artworks": {
@@ -7004,10 +7142,10 @@
         "Nvidia (Nemotron)",
         "Nvidia"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/nvidia",
-      "primaryColour": "#74B71B",
+      "upstreamUrl": "https://www.nvidia.com/en-us/about-nvidia/legal-info/logo-brand-usage/",
+      "primaryColour": "#76B900",
       "colourTheme": [
-        "#74B71B"
+        "#76B900"
       ],
       "color": "nvidia-color.svg",
       "artworks": {
@@ -7027,10 +7165,10 @@
       "searchTerms": [
         "Obsidian"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/obsidian",
-      "primaryColour": "#A88BFA",
+      "upstreamUrl": "https://obsidian.md/brand",
+      "primaryColour": "#A079FF",
       "colourTheme": [
-        "#A88BFA"
+        "#A079FF"
       ],
       "color": "obsidian-color.svg",
       "artworks": {
@@ -7148,10 +7286,13 @@
         "OpenClaw (MoltBot/ClawdBot)",
         "OpenClaw"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/open-claw",
+      "upstreamUrl": "https://openclaw.ai/",
       "primaryColour": "#FF4D4D",
       "colourTheme": [
-        "#FF4D4D"
+        "#FF4D4D",
+        "#991B1B",
+        "#181A1F",
+        "#DDE2E9"
       ],
       "color": "openclaw-color.svg",
       "artworks": {
@@ -7224,10 +7365,10 @@
       "searchTerms": [
         "Openference"
       ],
-      "upstreamUrl": "https://github.com/lobehub/lobe-icons/pull/375",
-      "primaryColour": "#6366F1",
+      "upstreamUrl": "https://openference.com/",
+      "primaryColour": "#5C74B8",
       "colourTheme": [
-        "#6366F1"
+        "#5C74B8"
       ],
       "color": "openference-color.svg",
       "artworks": {
@@ -7247,11 +7388,8 @@
       "searchTerms": [
         "OpenHands"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/open-hands",
-      "primaryColour": "#FFFFFF",
-      "colourTheme": [
-        "#FFFFFF"
-      ],
+      "upstreamUrl": "https://www.openhands.dev/",
+      "colourTheme": [],
       "color": "openhands-color.svg",
       "artworks": {
         "text": {
@@ -7482,11 +7620,15 @@
       "searchTerms": [
         "Perplexity"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/perplexity",
-      "primaryColour": "#22B8CD",
+      "upstreamUrl": "https://www.perplexity.ai/hub/brand",
+      "primaryColour": "#20808D",
       "colourTheme": [
-        "#22B8CD"
+        "#20808D"
       ],
+      "monochromeColours": {
+        "black": "#121516",
+        "white": "#FAF8F5"
+      },
       "color": "perplexity-color.svg",
       "artworks": {
         "text": {
@@ -7596,11 +7738,17 @@
         "Pi Agent",
         "Pi"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/pi",
-      "primaryColour": "#000000",
+      "upstreamUrl": "https://pi.dev/",
       "colourTheme": [
-        "#000000"
+        "#F08F88",
+        "#4D9ABF",
+        "#F1BE58"
       ],
+      "monochromeColours": {
+        "black": "#111111",
+        "white": "#F6F6F6"
+      },
+      "color": "pi-color.svg",
       "artworks": {
         "text": {
           "monochrome": "pi-text.svg"
@@ -7781,10 +7929,10 @@
       "searchTerms": [
         "PPIO"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/ppio",
-      "primaryColour": "#2874FF",
+      "upstreamUrl": "https://ppio.com/",
+      "primaryColour": "#1161FE",
       "colourTheme": [
-        "#2874FF"
+        "#1161FE"
       ],
       "color": "ppio-color.svg",
       "artworks": {
@@ -7808,10 +7956,14 @@
         "Pruna AI",
         "PrunaAI"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/pruna-ai",
+      "upstreamUrl": "https://www.pruna.ai/logokit",
       "primaryColour": "#AC51FF",
       "colourTheme": [
-        "#AC51FF"
+        "#AC51FF",
+        "#7A2293",
+        "#3A1451",
+        "#FF94FB",
+        "#8FD376"
       ],
       "monochromeColours": {
         "black": "#120B1B"
@@ -7834,10 +7986,10 @@
       "searchTerms": [
         "PydanticAI"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/pydantic-ai",
-      "primaryColour": "#E92063",
+      "upstreamUrl": "https://pydantic.dev/docs/ai/",
+      "primaryColour": "#E520E9",
       "colourTheme": [
-        "#E92063"
+        "#E520E9"
       ],
       "color": "pydanticai-color.svg",
       "artworks": {
@@ -7882,10 +8034,10 @@
         "Qiniu (\u4e03\u725b\u4e91)",
         "Qiniu"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/qiniu",
-      "primaryColour": "#06AEEF",
+      "upstreamUrl": "https://www.qiniu.com/",
+      "primaryColour": "#1570EF",
       "colourTheme": [
-        "#06AEEF"
+        "#1570EF"
       ],
       "color": "qiniu-color.svg",
       "artworks": {
@@ -7905,11 +8057,8 @@
       "searchTerms": [
         "Qoder"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/qoder",
-      "primaryColour": "#FFFFFF",
-      "colourTheme": [
-        "#FFFFFF"
-      ],
+      "upstreamUrl": "https://qoder.com/",
+      "colourTheme": [],
       "color": "qoder-color.svg",
       "artworks": {
         "text": {
@@ -7930,11 +8079,21 @@
         "Qwen (\u5343\u95ee)",
         "Qwen"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/qwen",
+      "upstreamUrl": "https://chat.qwen.ai/",
       "primaryColour": "#082DFF",
       "colourTheme": [
         "#082DFF"
       ],
+      "primaryColours": {
+        "light": "#082DFF",
+        "dark": "#FFFFFF"
+      },
+      "colorThemes": {
+        "icon": {
+          "light": "qwen-color.svg",
+          "dark": "qwen-color-dark.svg"
+        }
+      },
       "color": "qwen-color.svg",
       "artworks": {
         "text": {
@@ -7954,6 +8113,25 @@
       ],
       "upstreamUrl": "https://github.com/steipete/CodexBar/blob/a26ca57b518667a659d69524c473af2735069612/Sources/CodexBar/Resources/ProviderIcon-qwencloud.svg",
       "colourTheme": []
+    },
+    "raft": {
+      "name": "Raft",
+      "monochrome": "raft.svg",
+      "alternatives": [
+        "slock",
+        "raft"
+      ],
+      "searchTerms": [
+        "Raft"
+      ],
+      "upstreamUrl": "https://raft.build/",
+      "colourTheme": [],
+      "color": "raft-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "raft-text.svg"
+        }
+      }
     },
     "railway": {
       "name": "Railway",
@@ -8114,10 +8292,10 @@
       "searchTerms": [
         "Replit"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/replit",
-      "primaryColour": "#FD5402",
+      "upstreamUrl": "https://replit.com/brand",
+      "primaryColour": "#FF3C00",
       "colourTheme": [
-        "#FD5402"
+        "#FF3C00"
       ],
       "color": "replit-color.svg",
       "artworks": {
@@ -8315,10 +8493,16 @@
       "searchTerms": [
         "SambaNova"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/samba-nova",
-      "primaryColour": "#EE7624",
+      "upstreamUrl": "https://cloud.sambanova.ai/",
       "colourTheme": [
-        "#EE7624"
+        "#250E36",
+        "#412AA0",
+        "#4B2FA5",
+        "#5431A8",
+        "#6F3DB7",
+        "#894AC6",
+        "#A75BD8",
+        "#CD90F4"
       ],
       "color": "sambanova-color.svg",
       "artworks": {
@@ -8364,10 +8548,10 @@
       "searchTerms": [
         "Search1API"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/search1-api",
-      "primaryColour": "#0066FF",
+      "upstreamUrl": "https://s1.dev/",
+      "primaryColour": "#007BFF",
       "colourTheme": [
-        "#0066FF"
+        "#007BFF"
       ],
       "color": "search1api-color.svg",
       "artworks": {
@@ -8528,7 +8712,8 @@
       "name": "Slock",
       "monochrome": "slock.svg",
       "alternatives": [
-        "slock"
+        "slock",
+        "raft"
       ],
       "fullName": "Slock",
       "category": "application",
@@ -8580,10 +8765,10 @@
       "searchTerms": [
         "Snowflake"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/snowflake",
-      "primaryColour": "#249EDC",
+      "upstreamUrl": "https://www.snowflake.com/brand-guidelines/",
+      "primaryColour": "#29B5E8",
       "colourTheme": [
-        "#249EDC"
+        "#29B5E8"
       ],
       "color": "snowflake-color.svg",
       "artworks": {
@@ -8748,11 +8933,12 @@
         "Stability (StableDiffusion)",
         "Stability"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/stability",
-      "primaryColour": "#330066",
-      "colourTheme": [
-        "#330066"
-      ],
+      "upstreamUrl": "https://platform.stability.ai/",
+      "colourTheme": [],
+      "monochromeColours": {
+        "black": "#1E1E1E",
+        "white": "#EEEEEE"
+      },
       "color": "stability-color.svg",
       "artworks": {
         "brand": {
@@ -8840,11 +9026,8 @@
         "Stepfun (\u9636\u8dc3\u661f\u8fb0)",
         "StepFun"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/stepfun",
-      "primaryColour": "#000000",
-      "colourTheme": [
-        "#000000"
-      ],
+      "upstreamUrl": "https://platform.stepfun.com/",
+      "colourTheme": [],
       "color": "stepfun-color.svg",
       "artworks": {
         "text": {
@@ -9040,15 +9223,19 @@
       "searchTerms": [
         "Tabbit"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/tabbit",
-      "primaryColour": "#FC9832",
+      "upstreamUrl": "https://www.tabbit.ai/",
+      "primaryColour": "#FF8928",
       "colourTheme": [
-        "#FC9832"
+        "#FF8928"
       ],
       "color": "tabbit-color.svg",
       "artworks": {
         "text": {
           "monochrome": "tabbit-text.svg"
+        },
+        "brand": {
+          "color": "tabbit-brand-color.svg",
+          "monochrome": "tabbit-brand.svg"
         }
       }
     },
@@ -9063,10 +9250,11 @@
       "searchTerms": [
         "Targon"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/targon",
-      "primaryColour": "#68C3FF",
+      "upstreamUrl": "https://targon.com/",
+      "primaryColour": "#51ABFF",
       "colourTheme": [
-        "#68C3FF"
+        "#51ABFF",
+        "#22242E"
       ],
       "color": "targon-color.svg",
       "artworks": {
@@ -9086,11 +9274,8 @@
       "searchTerms": [
         "Tavily"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/tavily",
-      "primaryColour": "#FFFFFF",
-      "colourTheme": [
-        "#FFFFFF"
-      ],
+      "upstreamUrl": "https://www.tavily.com/brand",
+      "colourTheme": [],
       "monochromeColours": {
         "black": "#1F1E1E",
         "white": "#FFFCF6"
@@ -9326,15 +9511,19 @@
       "searchTerms": [
         "Tripo"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/tripo",
-      "primaryColour": "#000000",
+      "upstreamUrl": "https://studio.tripo3d.ai/",
+      "primaryColour": "#F8CF00",
       "colourTheme": [
-        "#000000"
+        "#F8CF00"
       ],
       "color": "tripo-color.svg",
       "artworks": {
         "text": {
           "monochrome": "tripo-text.svg"
+        },
+        "brand": {
+          "color": "tripo-brand-color.svg",
+          "monochrome": "tripo-brand.svg"
         }
       }
     },
@@ -9349,11 +9538,22 @@
       "searchTerms": [
         "TrustedRouter"
       ],
-      "upstreamUrl": "https://github.com/lobehub/lobe-icons/pull/484",
-      "primaryColour": "#0F9D58",
+      "upstreamUrl": "https://trustedrouter.com/media-kit",
+      "primaryColour": "#46705C",
       "colourTheme": [
-        "#0F9D58"
+        "#46705C",
+        "#171C16"
       ],
+      "primaryColours": {
+        "light": "#46705C",
+        "dark": "#A9CDB9"
+      },
+      "colorThemes": {
+        "icon": {
+          "light": "trustedrouter-color.svg",
+          "dark": "trustedrouter-color-dark.svg"
+        }
+      },
       "color": "trustedrouter-color.svg",
       "artworks": {
         "text": {
@@ -9567,18 +9767,30 @@
       "name": "Venice",
       "monochrome": "venice.svg",
       "alternatives": [
-        "venice"
+        "venice",
+        "vvv",
+        "diem"
       ],
       "fullName": "Venice",
       "category": "application",
       "searchTerms": [
         "Venice"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/venice",
-      "primaryColour": "#E05A2D",
+      "upstreamUrl": "https://venice.ai/brand",
+      "primaryColour": "#0E2942",
       "colourTheme": [
-        "#E05A2D"
+        "#0E2942"
       ],
+      "primaryColours": {
+        "light": "#0E2942",
+        "dark": "#F7F5ED"
+      },
+      "colorThemes": {
+        "icon": {
+          "light": "venice-color.svg",
+          "dark": "venice-color-dark.svg"
+        }
+      },
       "monochromeColours": {
         "white": "#F7F5ED"
       },
@@ -9788,6 +10000,25 @@
         }
       }
     },
+    "vvv": {
+      "name": "VVV",
+      "monochrome": "vvv.svg",
+      "alternatives": [
+        "venice",
+        "vvv",
+        "diem"
+      ],
+      "fullName": "VVV (Venice token)",
+      "searchTerms": [
+        "VVV"
+      ],
+      "upstreamUrl": "https://venice.ai/brand",
+      "primaryColour": "#DD3300",
+      "colourTheme": [
+        "#DD3300"
+      ],
+      "color": "vvv-color.svg"
+    },
     "wafer": {
       "name": "Wafer",
       "monochrome": "wafer.svg",
@@ -9840,7 +10071,12 @@
         "warp"
       ],
       "searchTerms": [],
+      "upstreamUrl": "https://www.warp.dev/brand/rules",
       "colourTheme": [],
+      "monochromeColours": {
+        "black": "#121212",
+        "white": "#FAF9F6"
+      },
       "color": "warp-color.svg"
     },
     "wavespeed": {
@@ -10416,11 +10652,8 @@
         "Zhipu (\u667a\u8c31)",
         "Zhipu"
       ],
-      "upstreamUrl": "https://icons.lobehub.com/components/zhipu",
-      "primaryColour": "#3859FF",
-      "colourTheme": [
-        "#3859FF"
-      ],
+      "upstreamUrl": "https://www.zhipuai.cn/",
+      "colourTheme": [],
       "color": "zhipu-color.svg",
       "artworks": {
         "text": {
@@ -10437,8 +10670,11 @@
       "searchTerms": [
         "ZoomMate"
       ],
-      "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-zoommate.svg",
-      "colourTheme": [],
+      "upstreamUrl": "https://www.zoom.com/en/products/ai-assistant/",
+      "primaryColour": "#0B5CFF",
+      "colourTheme": [
+        "#0B5CFF"
+      ],
       "color": "zoommate-color.svg"
     }
   },

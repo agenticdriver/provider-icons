@@ -1,1 +1,64 @@
-<svg height="1em" style="flex:none;line-height:1" viewBox="0 0 24 24" width="1em" xmlns="http://www.w3.org/2000/svg"><title>HeFu</title><path d="M2.8 3.6h3.2v16.8H2.8Z M6 10.4h6v3.2H6Z M12 3.6h3.2v16.8H12Z M15.2 11.3h2.6v1.4h-2.6Z M19.3 5.6h1.4v12.8h-1.4Z" fill="#0D9488"></path><path d="M17.9 5.6a2.1 2.1 0 1 0 4.2 0a2.1 2.1 0 1 0-4.2 0Z M17.9 12a2.1 2.1 0 1 0 4.2 0a2.1 2.1 0 1 0-4.2 0Z M17.9 18.4a2.1 2.1 0 1 0 4.2 0a2.1 2.1 0 1 0-4.2 0Z" fill="#06B6D4"></path></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="55 37.758 300.483 300.483" role="img" aria-labelledby="title">
+  <title>HeFu</title><title id="title">HeFu</title>
+  <defs>
+    <linearGradient id="left-top" gradientUnits="userSpaceOnUse" x1="113" y1="58" x2="78" y2="173">
+      <stop stop-color="#05e9ce" />
+      <stop offset=".26" stop-color="#00c7e2" />
+      <stop offset=".65" stop-color="#0085fb" />
+      <stop offset=".86" stop-color="#0058e6" />
+      <stop offset="1" stop-color="#0033b1" />
+    </linearGradient>
+    <linearGradient id="left-bottom" gradientUnits="userSpaceOnUse" x1="95" y1="231" x2="121" y2="308">
+      <stop stop-color="#001b95" />
+      <stop offset=".46" stop-color="#0031d3" />
+      <stop offset=".82" stop-color="#0065fc" />
+      <stop offset="1" stop-color="#009af6" />
+    </linearGradient>
+    <linearGradient id="middle" gradientUnits="userSpaceOnUse" x1="54" y1="218" x2="159" y2="171">
+      <stop stop-color="#001ee5" />
+      <stop offset=".28" stop-color="#0053f9" />
+      <stop offset=".6" stop-color="#0089fa" />
+      <stop offset=".72" stop-color="#00abef" />
+      <stop offset=".86" stop-color="#0082ec" />
+      <stop offset="1" stop-color="#0031bf" />
+    </linearGradient>
+    <linearGradient id="right-middle" gradientUnits="userSpaceOnUse" x1="221" y1="233" x2="329" y2="170">
+      <stop stop-color="#003ebd" />
+      <stop offset=".34" stop-color="#009eea" />
+      <stop offset=".69" stop-color="#00cfd4" />
+      <stop offset=".9" stop-color="#10efb7" />
+      <stop offset="1" stop-color="#43f89b" />
+    </linearGradient>
+    <linearGradient id="right-top" gradientUnits="userSpaceOnUse" x1="172" y1="152" x2="348" y2="75">
+      <stop stop-color="#0069f3" />
+      <stop offset=".31" stop-color="#00b0e8" />
+      <stop offset=".61" stop-color="#00cfd4" />
+      <stop offset=".85" stop-color="#0cefb6" />
+      <stop offset="1" stop-color="#46fa99" />
+    </linearGradient>
+    <linearGradient id="right-stem" gradientUnits="userSpaceOnUse" x1="169" y1="315" x2="202" y2="201">
+      <stop stop-color="#007cf5" />
+      <stop offset=".41" stop-color="#00b4de" />
+      <stop offset=".74" stop-color="#00e3b5" />
+      <stop offset="1" stop-color="#4bf99e" />
+    </linearGradient>
+    <linearGradient id="fold" gradientUnits="userSpaceOnUse" x1="185" y1="152" x2="211" y2="212">
+      <stop stop-color="#00667b" />
+      <stop offset=".48" stop-color="#00aeb7" />
+      <stop offset="1" stop-color="#00dec3" />
+    </linearGradient>
+    <linearGradient id="fold-edge" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#0adec6" />
+      <stop offset=".6" stop-color="#66fb99" />
+      <stop offset="1" stop-color="#abffa3" />
+    </linearGradient>
+  </defs>
+  <path fill="url(#left-top)" d="M55 115c0-13 5-22 16-29l48-29c4-3 10 0 10 5v127H55Z" />
+  <path fill="url(#left-bottom)" d="M55 205h74v99c0 5-5 8-10 5l-49-29c-10-6-15-14-15-25Z" />
+  <path fill="url(#middle)" d="M55 139c13 10 31 23 46 34 8 6 13 8 21 8h52v42h-45c-12 0-19 3-28 10l-42 36c-3-5-4-10-4-16Z" />
+  <path fill="url(#right-middle)" d="M221 184l9-6c6-4 11-5 18-5h80c7 0 9 6 4 11l-35 35c-6 6-13 9-22 9h-31c-9 0-16 4-23 13Z" />
+  <path fill="url(#right-stem)" d="M171.8 126c0-12 5-21 15-28l30-20c5-3 11-4 17-4h113c8 0 11 6 6 12l-40 42c-7 7-15 11-26 11H223v126c0 15-6 24-16 33l-26 20c-4 3-9 0-9-5Z" />
+  <path fill="url(#fold)" d="M171.8 168c9-19 24-27 51.2-29v34c0 10-4 15-11 21l-30 22c-5 4-8 8-10.2 13Z" />
+  <path fill="url(#fold-edge)" d="M171.8 166c7-20 23-28 42.2-28h14c-5 3-13 5-20 8-15 6-28 15-36.2 29Z" />
+  <path fill="url(#right-top)" d="M171.8 127c0-12 5-22 15.2-29l30-20c5-3 11-4 17-4h114c7 0 10 6 5 12l-39 42c-7 7-15 11-26 11h-72c-22 0-36 9-44.2 33Z" />
+</svg>

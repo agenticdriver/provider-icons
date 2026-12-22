@@ -145,8 +145,42 @@ class CatalogueTests(unittest.TestCase):
         inline(kept)
         snapshot = json.loads((ROOT / 'sources/official.json').read_text())
         snapshot['brands']['hopbase']['files']['hopbase-color.svg'].pop('style')
-        with self.assertRaisesRegex(ValueError, 'Only colour files'):
-            official_assets(snapshot)
+        with self.assertRaisesRegex(ValueError, 'Unsupported logo paint'):
+            official_assets(snapshot)  # Only colour files are copied verbatim; a gradient is never one ink.
+        # Trimming the margin of a verbatim file changes only its viewBox, and a blur of the backdrop draws nothing.
+        blur = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 9 9"><foreignObject><div xmlns="http://www.w3.org/1999/xhtml" '
+                'style="backdrop-filter:blur(2px)">{}</div></foreignObject><defs><linearGradient id="a"><stop style="stop-color:#112233;stop-opacity:1"/>'
+                '</linearGradient></defs><path d="M2 2H4V4Z" fill="url(#a)"/></svg>')
+        trimmed = verbatim(blur.format(''), 'X', {'foreignObject'}, {'viewBox': '2 2 2 2', 'reason': 'Margin'}).decode()
+        self.assertIn('viewBox="2 2 2 2"', trimmed)
+        self.assertIn('<stop stop-color="#112233" stop-opacity="1" />', trimmed)
+        self.assertNotIn('foreignObject', trimmed)
+        inline(trimmed)
+        with self.assertRaisesRegex(ValueError, 'identified'):
+            verbatim(blur.format('Text'), 'X', {'foreignObject'})
+        with self.assertRaisesRegex(ValueError, 'only a viewBox'):
+            verbatim(blur.format(''), 'X', {'foreignObject'}, {'keep': [0], 'viewBox': '2 2 2 2', 'reason': 'Margin'})
+
+    def test_one_path_lockups_keep_only_the_listed_outlines(self):
+        lockup = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 10"><path d="{}" fill="#111111"/></svg>'
+        crop = {'keep': [0], 'subpaths': [1, 2], 'viewBox': '15 0 15 10', 'reason': 'Wordmark only'}
+        cut = convert_kit(lockup.format('M0 0H10V10ZM15 0H20V9ZM21 0H30V9Z'), 'X', crop=crop).decode()
+        self.assertIn('d="M15 0H20V9ZM21 0H30V9Z"', cut)
+        for data in ('M0 0H10V10Zm15 0H20V9ZM21 0H30V9Z', 'M0 0H10V10ZM15 0H20V9Z'):  # Relative start; missing outline.
+            with self.assertRaisesRegex(ValueError, 'Subpaths'):
+                convert_kit(lockup.format(data), 'X', crop=crop)
+
+    def test_marks_published_only_in_colour_flatten_with_a_reason(self):
+        tile = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 9 9"><defs><linearGradient id="a"><stop stop-color="#3E5CF4"/></linearGradient></defs>'
+                '<rect width="9" height="9" fill="url(#a)"/><path d="M2 2H4V4Z" fill="#fff"/></svg>')
+        for reason in (None, ' '):
+            with self.assertRaises(ValueError):
+                convert_kit(tile, 'X', knockout='#FFFFFF', flatten=reason)
+        mono = convert_kit(tile, 'X', knockout='#FFFFFF', flatten='Published only with a gradient.').decode()
+        self.assertIn('<g mask="url(#knockout)"><rect width="9" height="9" /></g>', mono)
+        self.assertNotIn('Gradient', mono)
+        with self.assertRaises(ValueError):
+            convert_kit(tile, 'X', 'color', flatten='Colour files keep their colours.')
 
     def test_two_colour_kits_become_monochrome_by_cutting_out_a_colour(self):
         tile = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><rect width="10" height="10" fill="#161F34"/>'
@@ -160,12 +194,18 @@ class CatalogueTests(unittest.TestCase):
             convert_kit(tile, 'X')  # Two inks without a knockout stop the import.
         with self.assertRaises(ValueError):
             convert_kit(tile, 'X', knockout='#123456')  # Nothing to cut out still leaves two inks.
+        moved = ('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><rect width="10" height="10" fill="#fff"/>'
+                 '<g transform="translate(2 3)"><path fill="#d30" d="M0 0h1v1z"/></g></svg>')
+        self.assertIn('<g transform="translate(2 3)"><path d="M0 0h1v1z" fill="black" /></g></mask>',
+                      convert_kit(moved, 'X', knockout='#DD3300').decode())  # A hole stays where its group puts it.
 
     def test_renamed_brands_get_new_linked_icons_from_their_own_files(self):
         manifest = json.loads((ROOT / 'manifest.json').read_text())['icons']
         self.assertEqual(manifest['agno']['alternatives'], ['phidata', 'agno'])
         self.assertEqual(manifest['phidata']['monochrome'], 'phidata.svg')  # The old brand stays.
         self.assertIn('spacexsi', manifest['xai']['alternatives'])
+        for old, new in [('codebuff', 'freebuff'), ('slock', 'raft'), ('giteeai', 'moark')]:
+            self.assertEqual(manifest[old]['alternatives'], [old, new])
         self.assertEqual(manifest['spacexsi']['artworks'], {'text': {'monochrome': 'spacexsi-text.svg'}})
         self.assertEqual(manifest['spacexsi']['fullName'], 'SpaceX Super Intelligence')
         names = (ROOT / 'react-names.js').read_text()
@@ -180,6 +220,9 @@ class CatalogueTests(unittest.TestCase):
         self.assertEqual(manifest['openrouter']['colorThemes']['icon'], {'light': 'openrouter-color-light.svg', 'dark': 'openrouter-color.svg'})
         self.assertEqual(manifest['litellm']['colorThemes']['text']['dark'], 'litellm-text-color-dark.svg')
         self.assertNotIn('primaryColours', manifest['claude'])
+        # A pair drawn in several colours names its main ones; the build checks each file paints them.
+        self.assertEqual(manifest['assemblyai']['primaryColours'], {'light': '#1D1B16', 'dark': '#FFFFFF'})
+        self.assertEqual(manifest['assemblyai']['primaryColour'], '#1D1B16')
         self.assertEqual(colour_file_themes('x', {'x-color.svg'}), {})
         with self.assertRaises(ValueError):
             colour_file_themes('x', {'x-color.svg', 'x-color-light.svg', 'x-color-dark.svg'})

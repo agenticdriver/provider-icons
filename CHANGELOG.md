@@ -117,8 +117,9 @@
   after a rebrand, with the date, reason, original source and hashes. The files are under
   `history/`. Lookups, search, components and the font never use them, and an app that
   does not import them does not bundle them.
-- `scripts/vendor.py` now accepts archives up to 8 MB, twice this release's size. A copy
-  saved from an earlier release stops at 4 MB.
+- `scripts/vendor.py` has no fixed size limits. For a release URL it asks npm how large that
+  version is and refuses anything else; a local file is checked by its SHA-256 alone and
+  needs no network. A copy saved from an earlier release stops at 4 MB.
 
 ## 1.2.1 — 2026-12-09
 

@@ -45,8 +45,8 @@ React 18/19. It also runs the packed native vendor with Python optimization enab
 and verifies every vendored asset. CI covers Node 22/24 and Python 3.10/3.12.
 It also checks that the package holds exactly the recorded retired logos.
 `work/release/` contains the archive, `SHA256SUMS`, and a candidate
-record with the exact source commit and SHA-256/SHA-512 digests. Generated drift,
-uncommitted inputs and a `scripts/vendor.py` size limit below twice this archive's size fail the check.
+record with the exact source commit and SHA-256/SHA-512 digests. Generated drift
+and uncommitted inputs fail the check.
 `package.json` leaves the brands' original downloads and the review records in
 `sources/` out of the archive to keep it small; they remain in the repository.
 Use the workflow's Node 24 and npm 11.20.0 when reproducing archive bytes locally.

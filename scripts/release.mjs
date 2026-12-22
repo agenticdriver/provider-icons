@@ -86,13 +86,6 @@ async function verifyPublished(value, wait = false) {
   console.log(`Verified npm ${value.name}@${value.version}: exact archive bytes match.`);
 }
 
-/** The vendor helper a release ships accepts archives up to twice that release's size, so later releases have room. */
-export function checkVendorLimit(size, vendor) {
-  const limit = Number(vendor.match(/^MAX_ARCHIVE = ([\d_]+)/m)?.[1].replaceAll('_', ''));
-  const needed = Math.ceil(2 * size / 1_000_000) * 1_000_000;
-  assert.ok(limit >= 2 * size, `Raise MAX_ARCHIVE in scripts/vendor.py to ${needed}: twice this ${size}-byte archive`);
-}
-
 async function prepare() {
   const value = releaseIdentity(json(join(root, 'package.json')), cleanCommit());
   assert.equal(json(join(root, 'manifest.json')).packageVersion, value.version);
@@ -126,7 +119,6 @@ async function prepare() {
   const archive = join(directory, value.filename);
   run(process.execPath, ['scripts/check-package.mjs', archive]);
   const data = readFileSync(archive);
-  checkVendorLimit(data.length, readFileSync(join(root, 'scripts/vendor.py'), 'utf8'));
   assert.equal(cleanCommit(), value.commit);
   const result = {...value, schemaVersion: 1, sha256: hash(data), integrity: packed.integrity, size: data.length};
   writeFileSync(join(directory, 'candidate.json'), `${JSON.stringify(result, null, 2)}\n`);

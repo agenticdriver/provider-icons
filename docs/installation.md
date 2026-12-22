@@ -107,7 +107,9 @@ Bundle `LICENSE`, `NOTICE` and the upstream `licenses/` alongside the assets.
 On macOS, `shasum -a 256 -c SHA256SUMS` verifies the same checksum file.
 
 The repository's `scripts/vendor.py` can also copy a verified release into a
-dedicated generated directory using its `--sha256` and `--target` arguments.
+dedicated generated directory using its `--sha256` and `--target` arguments. Given
+a release URL, it asks npm how large that version is and refuses anything else.
+Given a downloaded file, it uses no network.
 That helper flattens `assets/` to match manifest filenames. It removes obsolete
 SVGs from its target, so use a directory reserved for this library. GJS can
 import the supplied `index.js` directly.

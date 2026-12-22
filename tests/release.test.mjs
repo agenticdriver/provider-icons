@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {checkVendorLimit, releaseIdentity, registryMetadata, verifyMetadata, waitForRegistryMetadata} from '../scripts/release.mjs';
+import {releaseIdentity, registryMetadata, verifyMetadata, waitForRegistryMetadata} from '../scripts/release.mjs';
 
 const pkg = {name: '@agenticdriver/provider-icons', version: '0.1.0-alpha.7'};
 const commit = 'a'.repeat(40);
@@ -49,10 +49,4 @@ test('accepted uploads wait for registry processing without retrying authenticat
     }}), /Registry lookup failed/);
     assert.equal(attempts, 1);
   }
-});
-
-test('the vendor helper must accept archives twice the size of the release it ships in', () => {
-  checkVendorLimit(3_967_000, 'MAX_ARCHIVE = 8_000_000  # note\n');
-  assert.throws(() => checkVendorLimit(4_100_000, 'MAX_ARCHIVE = 8_000_000\n'), /to 9000000/);
-  assert.throws(() => checkVendorLimit(1, 'no limit'), /Raise MAX_ARCHIVE/);
 });

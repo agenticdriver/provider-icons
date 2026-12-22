@@ -28,6 +28,9 @@ Values it could not find are listed under `unproven`.
   logos had black or white as their main colour.
 - `logoOutdated` notes a changed logo, a rename or a closed product. Change the
   artwork and its colour together; don't recolour an old logo.
+- The [website scan](2026-12-22-websites.json) records the button, link and named style
+  colours of 79 brands' live sites and apps. It helps choose a main colour when a
+  brand names none; a guideline or kit that names one still comes first.
 - `proposed` marks colours put forward for review with `npm run review`.
 
 ## 2026-09-29 audit

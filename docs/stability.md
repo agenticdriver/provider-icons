@@ -39,6 +39,8 @@ Display names, palettes, localized search terms, category assignments and search
 rankings may be corrected without changing icon identity. They are discovery
 content, not stable identifiers or a model/provider support matrix.
 
+Breaking changes under consideration are listed in [Prospective changes for 2.0](v2.md).
+
 ## Manifest v1
 
 `manifest.json` contains a numeric `version` (schema version, currently `1`), a
@@ -47,7 +49,10 @@ object mapping aliases to IDs. These fields and their types remain available.
 
 Each icon has `name` and `monochrome` strings, and `alternatives`, `searchTerms`
 and `colourTheme` arrays of strings. Optional fields are `color`, `fullName`,
-`primaryColour`, `monochromeColours`, `category`, `upstreamUrl` and `artworks`.
+`primaryColour`, `primaryColours`, `colorThemes`, `monochromeColours`, `category`,
+`upstreamUrl` and `artworks`. `primaryColours` holds `light` and `dark` `#RRGGBB`
+values for brands that publish a colour logo for each background; `colorThemes`
+then maps `icon`, `text` or `brand` to its `light` and `dark` filenames.
 `monochromeColours` holds a brand's published `black`, `white` or both as `#RRGGBB`;
 an absent ink means pure black or white. Category values are
 `model`, `provider` or `application`. Artwork keys are `brand`, `text` or

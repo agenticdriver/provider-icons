@@ -229,8 +229,9 @@ function potentialItems(tree) {
 const CHECKS = {match: 'the brand still serves this exact file', changed: 'DIFFERENT from what the brand serves now',
   unreachable: 'could not be re-checked'};
 
-const describe = value => value ? ['black', 'white', 'primary'].map(key => `${key} ${value[key] ?? (key === 'primary' ? 'none' : 'pure')}`)
-  .concat(Object.entries(value.primaries ?? {}).map(([theme, colour]) => `primary on ${theme} ${colour}`)).join(', ') : 'nothing';
+const describe = value => value ? [`black ${value.black ?? 'pure'}`, `white ${value.white ?? 'pure'}`,
+  ...(value.primaries ? Object.entries(value.primaries).map(([theme, colour]) => `primary on ${theme} ${colour}${colour === value.primary ? ' (default)' : ''}`) :
+    [`primary ${value.primary ?? 'none'}`])].join(', ') : 'nothing';
 
 export function summary({title, release, potential}, decisions) {
   const lines = [`# ${title}`, ''];

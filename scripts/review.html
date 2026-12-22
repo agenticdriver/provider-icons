@@ -115,7 +115,7 @@ function source(s){
   row('Checked now',s.check==='match'?el('span',{className:'ok'},'Matches: the brand still serves exactly this file'):s.check==='changed'?el('span',{className:'bad'},'Different from what the brand serves now'):el('span',{className:'meh'},s.check?`Could not be fetched (${s.problem})`:'Not checked'));
   row('Our edits',s.steps.length?s.steps.join(' '):'Only the paint: shapes and proportions are the brand’s');
   row('SHA-256',el('code',{},s.sha256));return el('div',{},s.label.startsWith('Brand ')?el('strong',{},s.label):'',dl)}
-const hexes=c=>el('div',{className:'hex'},...[['black',c?.black],['white',c?.white],['primary',c?.primary],...Object.entries(c?.primaries??{}).map(([k,v])=>['on '+k,v])].map(([k,v])=>el('span',{},v?el('i',{style:`background:${v}`}):'',`${k} ${v??(k==='primary'?'none':'pure')}`)));
+const hexes=c=>el('div',{className:'hex'},...[['black',c?.black],['white',c?.white],...(c?.primaries?Object.entries(c.primaries).map(([k,v])=>[`primary on ${k}${v===c.primary?' (default)':''}`,v]):[['primary',c?.primary]])].map(([k,v])=>el('span',{},v?el('i',{style:`background:${v}`}):'',`${k} ${v??(k==='primary'?'none':'pure')}`)));
 function part(i,p){
   const wide=/Wordmark|Combine|-text/i.test(p.role),mono=i.parts.find(x=>x.file&&x.role==='Icon'),head=el('div',{className:'ph'},el('h3',{},p.role,p.file?el('span',{},' '+p.file):'',p.changed?'':el('span',{},' · unchanged')),p.changed?choices([p],mode(i),p.file??'colours'):'');
   const cmp=el('div',{className:'cmp'}),old=p.oldSource;

@@ -53,6 +53,9 @@ test('source checks detect a file that differs from the recorded one', () => {
   assert.equal(compareSource({sha256}, Buffer.from('<svg/>')), 'match');
   assert.equal(compareSource({sha256}, Buffer.from('<svg />')), 'changed');
   assert.equal(compareSource({sha256, extractedFrom: 'header', original: '<svg/>'}, Buffer.from('<header><svg/></header>')), 'match');
+  const embedded = Buffer.from('<link href="data:image/svg+xml;base64,PHN2Zy8+">');
+  assert.equal(compareSource({sha256, extractedFrom: 'favicon', original: '<svg/>'}, embedded), 'match');
+  assert.equal(compareSource({sha256, extractedFrom: 'favicon', original: '<svg></svg>'}, embedded), 'changed');
   assert.equal(compareSource({sha256, archivePath: 'logo.svg'}, Buffer.from('not a zip')), 'changed');
 });
 

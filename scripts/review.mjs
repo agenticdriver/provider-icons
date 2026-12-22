@@ -29,10 +29,11 @@ export function iconFiles(entry) {
   const files = [];
   const add = (artwork, value, key) => {
     if (value.monochrome) files.push({file: value.monochrome, role: artwork});
-    if (value.color) files.push({file: value.color, role: `${artwork}, colour`});
-    for (const [theme, file] of Object.entries(entry.colorThemes?.[key] ?? {})) {
-      if (file !== value.color) files.push({file, role: `${artwork}, colour for ${theme} backgrounds`});
-    }
+    const themes = Object.entries(entry.colorThemes?.[key] ?? {}).map(([theme, file]) => ({file, theme, role: `${artwork}, colour for ${theme} backgrounds`}));
+    const main = themes.find(({file}) => file === value.color);
+    if (main) files.push({...main, role: `${main.role} (default)`});
+    else if (value.color) files.push({file: value.color, role: `${artwork}, colour`});
+    files.push(...themes.filter(theme => theme !== main));
   };
   add('Icon', entry, 'icon');
   for (const [artwork, value] of Object.entries(entry.artworks ?? {})) {
@@ -65,8 +66,8 @@ export function changes(before, after) {
   const items = [];
   for (const id of new Set([...Object.keys(before.icons), ...Object.keys(after.icons)])) {
     const [a, b] = [before.icons[id], after.icons[id]];
-    const files = new Map([...(a ? iconFiles(a) : []), ...(b ? iconFiles(b) : [])].map(value => [value.file, value.role]));
-    const parts = [...files].map(([file, role]) => ({key: file, file, role, hash: now[file] ?? 'removed',
+    const files = new Map([...(a ? iconFiles(a) : []), ...(b ? iconFiles(b) : [])].map(value => [value.file, value]));
+    const parts = [...files].map(([file, {role, theme}]) => ({key: file, file, role, theme, hash: now[file] ?? 'removed',
       changed: old[file] !== now[file], before: old[file] && before.read(file), after: now[file] && after.read(file)}));
     const key = `${id}:${COLOURS}`;
     parts.push({key, role: 'Colours', hash: now[key] ?? 'removed', changed: old[key] !== now[key] && Boolean(a || b?.monochromeColours || b?.primaryColour),
@@ -120,6 +121,7 @@ export function officialSource(brand, entry, label) {
   if (entry.crop) steps.push(`Cropped. ${entry.crop.reason}`);
   if (entry.knockout) steps.push(`Cut the ${entry.knockout} shapes out of the ink. ${entry.reason ?? ''}`.trim());
   if (entry.outlineFill) steps.push(entry.reason);
+  if (entry.flatten) steps.push(`Painted in one ink. ${entry.flatten}`);
   if (entry.remove?.length) steps.push(`Removed ${entry.remove.join(', ')}. ${entry.reason ?? ''}`.trim());
   return {label, official: true, page: brand.page, retrieved: brand.retrieved, url: entry.url, archivePath: entry.archivePath,
     archive: entry.archivePath && brand.archive?.url,
@@ -152,7 +154,9 @@ export function compareSource(source, body) {
       return 'changed';
     }
   }
-  return source.extractedFrom && body.toString('utf8').includes(source.original.trim()) ? 'match' : 'changed';
+  if (!source.extractedFrom) return 'changed';
+  const page = body.toString('utf8');
+  return page.includes(source.original.trim()) || page.includes(Buffer.from(source.original).toString('base64')) ? 'match' : 'changed';
 }
 
 async function checkSources(sources) {

@@ -14,12 +14,10 @@ TAGS = set('svg path title stop linearGradient defs g feBlend filter feFlood feG
 ATTRS = set('d fill width height viewBox stop-color fill-rule offset id clip-rule x2 x1 y2 y1 gradientUnits result fill-opacity cx cy x y r in2 transform stroke stop-opacity in stroke-width stroke-dasharray stroke-opacity filter color-interpolation-filters filterUnits flood-opacity stdDeviation gradientTransform points rx stroke-linecap values fx fy vector-effect stroke-linejoin clip-path k2 k3 operator ry maskUnits mask opacity shape-rendering clipPathUnits type dy mode'.split())
 ALIASES = {'chatgpt':'openai', 'openai-api':'openai', 'claude-code':'claudecode', 'gemini-cli':'gemini', 'opencodego':'opencode-go', 'kimi-k2':'kimi', 'jetbrains':'jetbrains-ai-assistant', 'xai-responses':'xai', '5dive':'fivedive',
            'claudeplatform':'claude', 'googledeveloper':'google', 'siliconflow':'siliconcloud', 'traecn':'trae'}
-GROUPS = [('openai', 'codex'), ('anthropic', 'claude', 'claudecode'), ('copilot', 'githubcopilot'), ('xai', 'grok', 'spacexsi'), ('opencode-go', 'opencode'),
+# Products of one company are linked in sources/companies.json; these are one brand under two names.
+GROUPS = [('opencode-go', 'opencode'), ('kilocode', 'kilo'),
           ('phidata', 'agno'),  # Renamed brands stay linked to their successors.
-          ('codebuff', 'freebuff'), ('slock', 'raft'), ('giteeai', 'moark'), ('venice', 'vvv', 'diem'),
-          ('apertis', 'helmway'), ('devin', 'cognition'), ('langchain', 'langgraph', 'langsmith', 'deepagents'),
-          ('google', 'gemini', 'geminicli', 'vertexai', 'googlecloud', 'aistudio', 'gemma', 'colab', 'notebooklm', 'deepmind'),
-          ('muse', 'meta', 'metaai'), ('qwen', 'qwencloud')]
+          ('codebuff', 'freebuff'), ('slock', 'raft'), ('giteeai', 'moark')]
 # Exact rendering declarations only; remove React's layout styles without losing
 # masks, intentional monochrome filters or colour blending in the original art.
 STYLES = {'mask-type': {'alpha', 'luminance'},
@@ -405,8 +403,15 @@ def outputs():
         artworks = {key: value for key, value in upstream.get(file.stem, {}).get('artworks', {}).items() if key != 'icon'}
         if artworks: entry['artworks'] = artworks
         icons[file.stem] = entry
-    for group in GROUPS:
+    companies = json.loads((ROOT / 'sources/companies.json').read_text())['companies']
+    groups = GROUPS + [company['icons'] for company in companies.values()]
+    linked = [key for group in groups for key in group]
+    assert len(linked) == len(set(linked)), 'An icon belongs to one group only'
+    for group in groups:
         for key in group: icons[key]['alternatives'] = list(group)
+    for name, company in companies.items():
+        assert set(company.get('sources', {})) <= set(company['icons']), f'{name}: a source must be for one of its icons'
+        for key in company['icons']: icons[key]['company'] = name
     assert all(value in icons for value in ALIASES.values())
     assert not set(ALIASES) & set(icons), 'Aliases must not shadow actual icons'
     referenced = {file for entry in icons.values()

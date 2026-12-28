@@ -1,5 +1,6 @@
 import hashlib
 import json
+import re
 import copy
 from pathlib import Path
 import sys
@@ -198,6 +199,19 @@ class CatalogueTests(unittest.TestCase):
                  '<g transform="translate(2 3)"><path fill="#d30" d="M0 0h1v1z"/></g></svg>')
         self.assertIn('<g transform="translate(2 3)"><path d="M0 0h1v1z" fill="black" /></g></mask>',
                       convert_kit(moved, 'X', knockout='#DD3300').decode())  # A hole stays where its group puts it.
+
+    def test_every_company_links_all_its_icons(self):
+        manifest = json.loads((ROOT / 'manifest.json').read_text())['icons']
+        companies = json.loads((ROOT / 'sources/companies.json').read_text())['companies']
+        for name, company in companies.items():
+            self.assertGreater(len(company['icons']), 1, name)
+            for icon in company['icons']:
+                self.assertEqual((manifest[icon]['company'], manifest[icon]['alternatives']), (name, company['icons']))
+            for source in company.get('sources', {}).values(): self.assertTrue(source.startswith('https://'), source)
+        self.assertEqual({'microsoft', 'azure', 'azureai', 'bing', 'copilot', 'github', 'githubcopilot'}, set(companies['Microsoft']['icons']))
+        for icon, entry in manifest.items():  # A name such as "Aya (Cohere)" already says whose it is.
+            owner = re.search(r'[（(]([^）)]+)[）)]$', entry.get('fullName', ''))
+            if owner and owner[1].lower() in manifest: self.assertIn(owner[1].lower(), entry['alternatives'], icon)
 
     def test_renamed_brands_get_new_linked_icons_from_their_own_files(self):
         manifest = json.loads((ROOT / 'manifest.json').read_text())['icons']

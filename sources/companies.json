@@ -1,0 +1,215 @@
+{
+  "note": "Who owns or makes each brand. The company's own icon, or its main product's, comes first. Link a purchase only once it has closed, with its source.",
+  "companies": {
+    "01.AI": {
+      "icons": ["zeroone", "yi"]
+    },
+    "Adobe": {
+      "icons": ["adobe", "adobefirefly"]
+    },
+    "Alibaba": {
+      "icons": ["alibaba", "alibabacloud", "bailian", "qwen", "qwencloud", "modelscope", "qoder", "happyhorse"],
+      "sources": {
+        "modelscope": "https://www.alibabacloud.com/press-room/alibaba-cloud-launches-modelscope-platform-and-new",
+        "qoder": "https://www.alibabacloud.com/blog/introducing-qoder-agentic-coding-platform-for-real-software_603349",
+        "happyhorse": "https://technode.com/2026/04/10/alibaba-confirms-happyhorse-belongs-to-its-ath-unit/"
+      }
+    },
+    "Amazon": {
+      "icons": ["aws", "bedrock", "nova", "kiro"],
+      "sources": {
+        "kiro": "https://aws.amazon.com/jp/blogs/news/introducing-kiro"
+      }
+    },
+    "Ant Group": {
+      "icons": ["antgroup", "ling"],
+      "sources": {
+        "ling": "https://www.businesswire.com/news/home/20251009240721/en/Ant-Group-Unveils-Ling-AI-Model-Family-and-Launches-Trillion-Parameter-Language-Model-Ling-1T"
+      }
+    },
+    "Anthropic": {
+      "icons": ["anthropic", "claude", "claudecode"]
+    },
+    "Apertis": {
+      "icons": ["apertis", "helmway"]
+    },
+    "Baidu": {
+      "icons": ["baidu", "baiducloud", "wenxin"]
+    },
+    "Bilibili": {
+      "icons": ["bilibili", "bilibiliindex"]
+    },
+    "Black Forest Labs": {
+      "icons": ["bfl", "flux"]
+    },
+    "Butterfly Effect": {
+      "icons": ["manus", "monica"],
+      "sources": {
+        "manus": "https://technode.global/2026/10/08/manus-parent-raises-more-than-500-million-after-meta-exit/",
+        "monica": "https://en.wikipedia.org/wiki/Manus_(AI_agent)"
+      }
+    },
+    "ByteDance": {
+      "icons": ["bytedance", "capcut", "coze", "doubao", "jimeng", "trae", "volcengine"]
+    },
+    "Cloudflare": {
+      "icons": ["cloudflare", "workersai", "replicate"],
+      "sources": {
+        "replicate": "https://blog.cloudflare.com/why-replicate-joining-cloudflare/"
+      }
+    },
+    "Cognition": {
+      "icons": ["cognition", "devin", "windsurf"],
+      "sources": {
+        "windsurf": "https://cognition.ai/blog/windsurf"
+      }
+    },
+    "Cohere": {
+      "icons": ["cohere", "aya", "commanda", "alephalpha"],
+      "sources": {
+        "alephalpha": "https://aleph-alpha.com/en/blog/cohere-and-aleph-alpha-complete-business-combination/"
+      }
+    },
+    "CopilotKit": {
+      "icons": ["copilotkit", "agui"],
+      "sources": {
+        "agui": "https://docs.ag-ui.com/introduction"
+      }
+    },
+    "CrofAI": {
+      "icons": ["crofai", "crof"]
+    },
+    "Google": {
+      "icons": ["google", "gemini", "geminicli", "vertexai", "googlecloud", "aistudio", "gemma", "colab", "notebooklm", "deepmind", "antigravity", "nanobanana", "palm"]
+    },
+    "Huawei": {
+      "icons": ["huawei", "huaweicloud"]
+    },
+    "Hugging Face": {
+      "icons": ["huggingface", "gradio"],
+      "sources": {
+        "gradio": "https://huggingface.co/blog/gradio-joins-hf"
+      }
+    },
+    "IBM": {
+      "icons": ["ibm", "ibmbob"]
+    },
+    "iFlytek": {
+      "icons": ["iflytekcloud", "spark"]
+    },
+    "JetBrains": {
+      "icons": ["jetbrains-ai-assistant", "junie"]
+    },
+    "Kuaishou": {
+      "icons": ["kling", "kolors", "kwaikat", "kwaipilot", "streamlake", "codeflicker", "cybercut"],
+      "sources": {
+        "streamlake": "https://pandaily.com/kuaishou-stream-lake-unveils-full-ai-coding-ecosystem",
+        "codeflicker": "https://pandaily.com/kuaishou-stream-lake-unveils-full-ai-coding-ecosystem",
+        "cybercut": "https://cybercut.streamlake.com/"
+      }
+    },
+    "Kunlun Tech": {
+      "icons": ["skywork", "tiangong"],
+      "sources": {
+        "tiangong": "https://www.kunlun.com/2023/en_mnews_0608/284.html"
+      }
+    },
+    "LangChain": {
+      "icons": ["langchain", "langgraph", "langsmith", "deepagents"]
+    },
+    "LLM Gateway": {
+      "icons": ["llmgateway", "devpass"],
+      "sources": {
+        "devpass": "https://llmgateway.io/products/devpass"
+      }
+    },
+    "LobeHub": {
+      "icons": ["lobehub", "lobebase", "lobot"],
+      "sources": {
+        "lobebase": "https://lobehub.com/llms.txt",
+        "lobot": "https://lobehub.com/lobot"
+      }
+    },
+    "Luma": {
+      "icons": ["luma", "dreammachine"]
+    },
+    "Meituan": {
+      "icons": ["longcat", "tabbit"],
+      "sources": {
+        "tabbit": "https://www.yicaiglobal.com/news/meituan-launches-ai-native-browser-tabbit"
+      }
+    },
+    "Meta": {
+      "icons": ["meta", "metaai", "muse"]
+    },
+    "Microsoft": {
+      "icons": ["microsoft", "azure", "azureai", "bing", "copilot", "github", "githubcopilot"],
+      "sources": {
+        "github": "https://blogs.microsoft.com/blog/2018/10/26/microsoft-completes-github-acquisition/"
+      }
+    },
+    "MiniMax": {
+      "icons": ["minimax", "hailuo"]
+    },
+    "Moonshot AI": {
+      "icons": ["moonshot", "kimi"]
+    },
+    "Nebius": {
+      "icons": ["nebius", "tavily"],
+      "sources": {
+        "tavily": "https://nebius.com/blog/posts/bringing-agentic-search-into-the-production-ai-stack"
+      }
+    },
+    "Nous Research": {
+      "icons": ["nousresearch", "hermesagent"]
+    },
+    "NVIDIA": {
+      "icons": ["nvidia", "centml", "leptonai"],
+      "sources": {
+        "centml": "https://betakit.com/nvidia-acquires-canadian-ai-efficiency-startup-centml/",
+        "leptonai": "https://seekingalpha.com/news/4429256-nvidia-closes-deal-to-acquire-startup-lepton-ai-report"
+      }
+    },
+    "OpenAI": {
+      "icons": ["openai", "codex", "dalle", "sora"]
+    },
+    "Replit": {
+      "icons": ["replit", "cline", "clinepass"],
+      "sources": {
+        "cline": "https://cline.bot"
+      }
+    },
+    "SpaceXAI": {
+      "icons": ["xai", "grok", "grokbot", "spacexsi", "cursor", "xapi"],
+      "sources": {
+        "grokbot": "https://x.ai/news",
+        "cursor": "https://www.techzine.com/news/devops/143619/spacex-completes-acquisition-of-cursor/",
+        "xapi": "https://finance.yahoo.com/news/elon-musks-spacex-acquires-xai-221247601.html"
+      }
+    },
+    "Tencent": {
+      "icons": ["tencent", "tencentcloud", "hunyuan", "yuanbao", "codebuddy", "workbuddy"],
+      "sources": {
+        "codebuddy": "https://www.tencentcloud.com/products/acc",
+        "workbuddy": "https://www.tencentcloud.com/en/products/workbuddy"
+      }
+    },
+    "Venice": {
+      "icons": ["venice", "vvv", "diem"]
+    },
+    "Vercel": {
+      "icons": ["vercel", "v0"]
+    },
+    "Xiaomi": {
+      "icons": ["xiaomimimo", "mimo"]
+    },
+    "Zhipu AI": {
+      "icons": ["zhipu", "zai", "chatglm", "codegeex", "cogvideo", "cogview", "glmv", "qingyan"],
+      "sources": {
+        "zai": "https://github.com/zai-org",
+        "codegeex": "https://github.com/zai-org",
+        "cogvideo": "https://huggingface.co/collections/zai-org/cogvideo"
+      }
+    }
+  }
+}

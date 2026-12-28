@@ -25,7 +25,9 @@ const searchIndex = Object.entries(providerIcons).map(([id, entry]) => {
     const names = [id, entry.name, ...entry.searchTerms,
         ...Object.entries(providerAliases).filter(([, target]) => target === id).map(([alias]) => alias)];
     const exact = names.map(normaliseSearch);
-    return {id, entry, exact, text: exact.join(' '), compact: exact.join(' ').replaceAll(' ', '')};
+    // A company's name finds all its products, but only its own icon counts as an exact match.
+    const text = [...exact, normaliseSearch(entry.company ?? '')].join(' ');
+    return {id, entry, exact, text, compact: text.replaceAll(' ', '')};
 });
 
 /** Search source names, localized names and aliases; categories describe artwork, not SDK support. */

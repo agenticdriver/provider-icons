@@ -204,6 +204,12 @@ metadata comes from literal source definitions. Where a brand publishes its logo
 as a lossless image, record only colours whose exact pixels are in it. Builds reject
 stale source revisions or changed digests.
 
+`sources/companies.json` records who owns or makes each brand, and links those
+icons to one another. When adding an icon, add it to its company there. Give a
+source for a purchase or any tie the brand's name does not show. Link a purchase
+only once it has closed, not when it is announced, licensed or under review, and
+unlink it if it is undone.
+
 `sources/brand-colours.json` holds the main colours approved from brands' own
 sources. It replaces LobeHub's colour, which is often only a tile background. A
 main colour must be in the brand's own logo, guideline or kit; a website colour is

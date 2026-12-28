@@ -50,7 +50,8 @@
       "name": "Adobe",
       "monochrome": "adobe.svg",
       "alternatives": [
-        "adobe"
+        "adobe",
+        "adobefirefly"
       ],
       "fullName": "Adobe",
       "category": "application",
@@ -67,12 +68,14 @@
         "text": {
           "monochrome": "adobe-text.svg"
         }
-      }
+      },
+      "company": "Adobe"
     },
     "adobefirefly": {
       "name": "AdobeFirefly",
       "monochrome": "adobefirefly.svg",
       "alternatives": [
+        "adobe",
         "adobefirefly"
       ],
       "fullName": "Firefly (Adobe)",
@@ -91,7 +94,8 @@
         "text": {
           "monochrome": "adobefirefly-text.svg"
         }
-      }
+      },
+      "company": "Adobe"
     },
     "aerostack": {
       "name": "Aerostack",
@@ -183,6 +187,7 @@
       "name": "AG-UI",
       "monochrome": "agui.svg",
       "alternatives": [
+        "copilotkit",
         "agui"
       ],
       "fullName": "AG-UI",
@@ -196,7 +201,8 @@
         "text": {
           "monochrome": "agui-text.svg"
         }
-      }
+      },
+      "company": "CopilotKit"
     },
     "ai2": {
       "name": "Ai2",
@@ -464,7 +470,10 @@
         "gemma",
         "colab",
         "notebooklm",
-        "deepmind"
+        "deepmind",
+        "antigravity",
+        "nanobanana",
+        "palm"
       ],
       "fullName": "AI Studio (Google)",
       "category": "provider",
@@ -482,7 +491,8 @@
         "text": {
           "monochrome": "aistudio-text.svg"
         }
-      }
+      },
+      "company": "Google"
     },
     "aixy": {
       "name": "Aixy",
@@ -527,6 +537,9 @@
       "name": "AlephAlpha",
       "monochrome": "alephalpha.svg",
       "alternatives": [
+        "cohere",
+        "aya",
+        "commanda",
         "alephalpha"
       ],
       "fullName": "AlephAlpha",
@@ -540,13 +553,21 @@
         "text": {
           "monochrome": "alephalpha-text.svg"
         }
-      }
+      },
+      "company": "Cohere"
     },
     "alibaba": {
       "name": "Alibaba",
       "monochrome": "alibaba.svg",
       "alternatives": [
-        "alibaba"
+        "alibaba",
+        "alibabacloud",
+        "bailian",
+        "qwen",
+        "qwencloud",
+        "modelscope",
+        "qoder",
+        "happyhorse"
       ],
       "fullName": "Alibaba",
       "category": "provider",
@@ -570,13 +591,21 @@
         "text-cn": {
           "monochrome": "alibaba-text-cn.svg"
         }
-      }
+      },
+      "company": "Alibaba"
     },
     "alibabacloud": {
       "name": "AlibabaCloud",
       "monochrome": "alibabacloud.svg",
       "alternatives": [
-        "alibabacloud"
+        "alibaba",
+        "alibabacloud",
+        "bailian",
+        "qwen",
+        "qwencloud",
+        "modelscope",
+        "qoder",
+        "happyhorse"
       ],
       "fullName": "AlibabaCloud (\u963f\u91cc\u4e91)",
       "category": "provider",
@@ -597,7 +626,8 @@
         "text-cn": {
           "monochrome": "alibabacloud-text-cn.svg"
         }
-      }
+      },
+      "company": "Alibaba"
     },
     "amdradeoncloud": {
       "name": "AMD Radeon Cloud",
@@ -694,7 +724,8 @@
       "name": "AntGroup",
       "monochrome": "antgroup.svg",
       "alternatives": [
-        "antgroup"
+        "antgroup",
+        "ling"
       ],
       "fullName": "AntGroup",
       "category": "provider",
@@ -718,7 +749,8 @@
         "text-cn": {
           "monochrome": "antgroup-text-cn.svg"
         }
-      }
+      },
+      "company": "Ant Group"
     },
     "anthropic": {
       "name": "Anthropic",
@@ -746,13 +778,26 @@
         "text": {
           "monochrome": "anthropic-text.svg"
         }
-      }
+      },
+      "company": "Anthropic"
     },
     "antigravity": {
       "name": "Antigravity",
       "monochrome": "antigravity.svg",
       "alternatives": [
-        "antigravity"
+        "google",
+        "gemini",
+        "geminicli",
+        "vertexai",
+        "googlecloud",
+        "aistudio",
+        "gemma",
+        "colab",
+        "notebooklm",
+        "deepmind",
+        "antigravity",
+        "nanobanana",
+        "palm"
       ],
       "fullName": "Antigravity (Google)",
       "category": "application",
@@ -779,7 +824,8 @@
         "text": {
           "monochrome": "antigravity-text.svg"
         }
-      }
+      },
+      "company": "Google"
     },
     "anyapi": {
       "name": "AnyAPI",
@@ -849,7 +895,8 @@
         "text": {
           "monochrome": "apertis-text.svg"
         }
-      }
+      },
+      "company": "Apertis"
     },
     "apiko": {
       "name": "APIKO",
@@ -1102,7 +1149,10 @@
       "name": "AWS",
       "monochrome": "aws.svg",
       "alternatives": [
-        "aws"
+        "aws",
+        "bedrock",
+        "nova",
+        "kiro"
       ],
       "fullName": "AWS",
       "category": "provider",
@@ -1124,13 +1174,17 @@
         "text": {
           "monochrome": "aws-text.svg"
         }
-      }
+      },
+      "company": "Amazon"
     },
     "aya": {
       "name": "Aya",
       "monochrome": "aya.svg",
       "alternatives": [
-        "aya"
+        "cohere",
+        "aya",
+        "commanda",
+        "alephalpha"
       ],
       "fullName": "Aya (Cohere)",
       "category": "model",
@@ -1148,13 +1202,20 @@
         "text": {
           "monochrome": "aya-text.svg"
         }
-      }
+      },
+      "company": "Cohere"
     },
     "azure": {
       "name": "Azure",
       "monochrome": "azure.svg",
       "alternatives": [
-        "azure"
+        "microsoft",
+        "azure",
+        "azureai",
+        "bing",
+        "copilot",
+        "github",
+        "githubcopilot"
       ],
       "fullName": "Microsoft Azure",
       "category": "provider",
@@ -1176,13 +1237,20 @@
         "text": {
           "monochrome": "azure-text.svg"
         }
-      }
+      },
+      "company": "Microsoft"
     },
     "azureai": {
       "name": "AzureAI",
       "monochrome": "azureai.svg",
       "alternatives": [
-        "azureai"
+        "microsoft",
+        "azure",
+        "azureai",
+        "bing",
+        "copilot",
+        "github",
+        "githubcopilot"
       ],
       "fullName": "AzureAI",
       "category": "provider",
@@ -1200,7 +1268,8 @@
         "text": {
           "monochrome": "azureai-text.svg"
         }
-      }
+      },
+      "company": "Microsoft"
     },
     "baai": {
       "name": "BAAI",
@@ -1253,7 +1322,9 @@
       "name": "Baidu",
       "monochrome": "baidu.svg",
       "alternatives": [
-        "baidu"
+        "baidu",
+        "baiducloud",
+        "wenxin"
       ],
       "fullName": "Baidu",
       "category": "provider",
@@ -1277,13 +1348,16 @@
         "text-cn": {
           "monochrome": "baidu-text-cn.svg"
         }
-      }
+      },
+      "company": "Baidu"
     },
     "baiducloud": {
       "name": "BaiduCloud",
       "monochrome": "baiducloud.svg",
       "alternatives": [
-        "baiducloud"
+        "baidu",
+        "baiducloud",
+        "wenxin"
       ],
       "fullName": "BaiduCloud (\u767e\u5ea6\u667a\u80fd\u4e91)",
       "category": "provider",
@@ -1301,13 +1375,21 @@
         "text": {
           "monochrome": "baiducloud-text.svg"
         }
-      }
+      },
+      "company": "Baidu"
     },
     "bailian": {
       "name": "BaiLian",
       "monochrome": "bailian.svg",
       "alternatives": [
-        "bailian"
+        "alibaba",
+        "alibabacloud",
+        "bailian",
+        "qwen",
+        "qwencloud",
+        "modelscope",
+        "qoder",
+        "happyhorse"
       ],
       "fullName": "Bailian (\u963f\u91cc\u4e91\u767e\u70bc)",
       "category": "provider",
@@ -1325,7 +1407,8 @@
         "text": {
           "monochrome": "bailian-text.svg"
         }
-      }
+      },
+      "company": "Alibaba"
     },
     "baseten": {
       "name": "Baseten",
@@ -1353,7 +1436,10 @@
       "name": "Bedrock",
       "monochrome": "bedrock.svg",
       "alternatives": [
-        "bedrock"
+        "aws",
+        "bedrock",
+        "nova",
+        "kiro"
       ],
       "fullName": "Bedrock (AWS)",
       "category": "provider",
@@ -1371,13 +1457,15 @@
         "text": {
           "monochrome": "bedrock-text.svg"
         }
-      }
+      },
+      "company": "Amazon"
     },
     "bfl": {
       "name": "Black Forest Labs",
       "monochrome": "bfl.svg",
       "alternatives": [
-        "bfl"
+        "bfl",
+        "flux"
       ],
       "fullName": "Black Forest Labs (bfl)",
       "category": "provider",
@@ -1394,7 +1482,8 @@
         "text": {
           "monochrome": "bfl-text.svg"
         }
-      }
+      },
+      "company": "Black Forest Labs"
     },
     "bifrost": {
       "name": "Bifrost",
@@ -1415,7 +1504,8 @@
       "name": "bilibili",
       "monochrome": "bilibili.svg",
       "alternatives": [
-        "bilibili"
+        "bilibili",
+        "bilibiliindex"
       ],
       "fullName": "Bilibili (\u54d4\u54e9\u54d4\u54e9)",
       "category": "provider",
@@ -1433,12 +1523,14 @@
         "text": {
           "monochrome": "bilibili-text.svg"
         }
-      }
+      },
+      "company": "Bilibili"
     },
     "bilibiliindex": {
       "name": "bilibili index",
       "monochrome": "bilibiliindex.svg",
       "alternatives": [
+        "bilibili",
         "bilibiliindex"
       ],
       "fullName": "Bilibili Index (Index Team)",
@@ -1456,13 +1548,20 @@
         "text": {
           "monochrome": "bilibiliindex-text.svg"
         }
-      }
+      },
+      "company": "Bilibili"
     },
     "bing": {
       "name": "Bing",
       "monochrome": "bing.svg",
       "alternatives": [
-        "bing"
+        "microsoft",
+        "azure",
+        "azureai",
+        "bing",
+        "copilot",
+        "github",
+        "githubcopilot"
       ],
       "fullName": "Microsoft Bing",
       "category": "application",
@@ -1480,7 +1579,8 @@
         "text": {
           "monochrome": "bing-text.svg"
         }
-      }
+      },
+      "company": "Microsoft"
     },
     "bocha": {
       "name": "Bocha",
@@ -1598,7 +1698,13 @@
       "name": "ByteDance",
       "monochrome": "bytedance.svg",
       "alternatives": [
-        "bytedance"
+        "bytedance",
+        "capcut",
+        "coze",
+        "doubao",
+        "jimeng",
+        "trae",
+        "volcengine"
       ],
       "fullName": "ByteDance",
       "category": "provider",
@@ -1622,13 +1728,20 @@
         "text-cn": {
           "monochrome": "bytedance-text-cn.svg"
         }
-      }
+      },
+      "company": "ByteDance"
     },
     "capcut": {
       "name": "CapCut",
       "monochrome": "capcut.svg",
       "alternatives": [
-        "capcut"
+        "bytedance",
+        "capcut",
+        "coze",
+        "doubao",
+        "jimeng",
+        "trae",
+        "volcengine"
       ],
       "fullName": "CapCut",
       "category": "application",
@@ -1641,7 +1754,8 @@
         "text": {
           "monochrome": "capcut-text.svg"
         }
-      }
+      },
+      "company": "ByteDance"
     },
     "celestoai": {
       "name": "CelestoAI",
@@ -1670,7 +1784,9 @@
       "name": "CentML",
       "monochrome": "centml.svg",
       "alternatives": [
-        "centml"
+        "nvidia",
+        "centml",
+        "leptonai"
       ],
       "fullName": "CentML",
       "category": "provider",
@@ -1691,7 +1807,8 @@
         "text": {
           "monochrome": "centml-text.svg"
         }
-      }
+      },
+      "company": "NVIDIA"
     },
     "cerebras": {
       "name": "Cerebras",
@@ -1743,7 +1860,14 @@
       "name": "ChatGLM",
       "monochrome": "chatglm.svg",
       "alternatives": [
-        "chatglm"
+        "zhipu",
+        "zai",
+        "chatglm",
+        "codegeex",
+        "cogvideo",
+        "cogview",
+        "glmv",
+        "qingyan"
       ],
       "fullName": "ChatGLM (\u667a\u8c31)",
       "category": "model",
@@ -1761,7 +1885,8 @@
         "text": {
           "monochrome": "chatglm-text.svg"
         }
-      }
+      },
+      "company": "Zhipu AI"
     },
     "cheapaimodel": {
       "name": "cheapaimodel",
@@ -1901,7 +2026,8 @@
         "text": {
           "monochrome": "claude-text.svg"
         }
-      }
+      },
+      "company": "Anthropic"
     },
     "claudecode": {
       "name": "Claude Code",
@@ -1926,7 +2052,8 @@
         "text": {
           "monochrome": "claudecode-text.svg"
         }
-      }
+      },
+      "company": "Anthropic"
     },
     "clawrouter": {
       "name": "ClawRouter",
@@ -1948,7 +2075,9 @@
       "name": "Cline",
       "monochrome": "cline.svg",
       "alternatives": [
-        "cline"
+        "replit",
+        "cline",
+        "clinepass"
       ],
       "fullName": "Cline",
       "category": "application",
@@ -1961,19 +2090,23 @@
         "text": {
           "monochrome": "cline-text.svg"
         }
-      }
+      },
+      "company": "Replit"
     },
     "clinepass": {
       "name": "ClinePass",
       "monochrome": "clinepass.svg",
       "alternatives": [
+        "replit",
+        "cline",
         "clinepass"
       ],
       "searchTerms": [
         "ClinePass"
       ],
       "upstreamUrl": "https://cline.bot/brand",
-      "colourTheme": []
+      "colourTheme": [],
+      "company": "Replit"
     },
     "clipdrop": {
       "name": "Clipdrop",
@@ -2013,7 +2146,9 @@
       "name": "Cloudflare",
       "monochrome": "cloudflare.svg",
       "alternatives": [
-        "cloudflare"
+        "cloudflare",
+        "workersai",
+        "replicate"
       ],
       "fullName": "Cloudflare",
       "category": "provider",
@@ -2031,13 +2166,19 @@
         "text": {
           "monochrome": "cloudflare-text.svg"
         }
-      }
+      },
+      "company": "Cloudflare"
     },
     "codebuddy": {
       "name": "CodeBuddy",
       "monochrome": "codebuddy.svg",
       "alternatives": [
-        "codebuddy"
+        "tencent",
+        "tencentcloud",
+        "hunyuan",
+        "yuanbao",
+        "codebuddy",
+        "workbuddy"
       ],
       "fullName": "CodeBuddy",
       "category": "application",
@@ -2056,7 +2197,8 @@
         "text": {
           "monochrome": "codebuddy-text.svg"
         }
-      }
+      },
+      "company": "Tencent"
     },
     "codebuff": {
       "name": "Codebuff",
@@ -2072,7 +2214,13 @@
       "name": "CodeFlicker",
       "monochrome": "codeflicker.svg",
       "alternatives": [
-        "codeflicker"
+        "kling",
+        "kolors",
+        "kwaikat",
+        "kwaipilot",
+        "streamlake",
+        "codeflicker",
+        "cybercut"
       ],
       "fullName": "CodeFlicker",
       "category": "application",
@@ -2089,13 +2237,21 @@
         "text": {
           "monochrome": "codeflicker-text.svg"
         }
-      }
+      },
+      "company": "Kuaishou"
     },
     "codegeex": {
       "name": "CodeGeeX",
       "monochrome": "codegeex.svg",
       "alternatives": [
-        "codegeex"
+        "zhipu",
+        "zai",
+        "chatglm",
+        "codegeex",
+        "cogvideo",
+        "cogview",
+        "glmv",
+        "qingyan"
       ],
       "fullName": "CodeGeeX",
       "category": "model",
@@ -2112,7 +2268,8 @@
         "text": {
           "monochrome": "codegeex-text.svg"
         }
-      }
+      },
+      "company": "Zhipu AI"
     },
     "coderabbit": {
       "name": "CodeRabbit",
@@ -2137,7 +2294,9 @@
       "monochrome": "codex.svg",
       "alternatives": [
         "openai",
-        "codex"
+        "codex",
+        "dalle",
+        "sora"
       ],
       "fullName": "Codex (OpenAI)",
       "category": "model",
@@ -2156,14 +2315,16 @@
         "text": {
           "monochrome": "codex-text.svg"
         }
-      }
+      },
+      "company": "OpenAI"
     },
     "cognition": {
       "name": "Cognition",
       "monochrome": "cognition.svg",
       "alternatives": [
+        "cognition",
         "devin",
-        "cognition"
+        "windsurf"
       ],
       "searchTerms": [
         "Cognition"
@@ -2178,13 +2339,21 @@
         "text": {
           "monochrome": "cognition-text.svg"
         }
-      }
+      },
+      "company": "Cognition"
     },
     "cogvideo": {
       "name": "CogVideo",
       "monochrome": "cogvideo.svg",
       "alternatives": [
-        "cogvideo"
+        "zhipu",
+        "zai",
+        "chatglm",
+        "codegeex",
+        "cogvideo",
+        "cogview",
+        "glmv",
+        "qingyan"
       ],
       "fullName": "CogVideo",
       "category": "model",
@@ -2207,13 +2376,21 @@
         "text": {
           "monochrome": "cogvideo-text.svg"
         }
-      }
+      },
+      "company": "Zhipu AI"
     },
     "cogview": {
       "name": "CogView",
       "monochrome": "cogview.svg",
       "alternatives": [
-        "cogview"
+        "zhipu",
+        "zai",
+        "chatglm",
+        "codegeex",
+        "cogvideo",
+        "cogview",
+        "glmv",
+        "qingyan"
       ],
       "fullName": "CogView",
       "category": "model",
@@ -2235,13 +2412,17 @@
         "text": {
           "monochrome": "cogview-text.svg"
         }
-      }
+      },
+      "company": "Zhipu AI"
     },
     "cohere": {
       "name": "Cohere",
       "monochrome": "cohere.svg",
       "alternatives": [
-        "cohere"
+        "cohere",
+        "aya",
+        "commanda",
+        "alephalpha"
       ],
       "fullName": "Cohere",
       "category": "provider",
@@ -2263,7 +2444,8 @@
         "text": {
           "monochrome": "cohere-text.svg"
         }
-      }
+      },
+      "company": "Cohere"
     },
     "colab": {
       "name": "Colab",
@@ -2278,7 +2460,10 @@
         "gemma",
         "colab",
         "notebooklm",
-        "deepmind"
+        "deepmind",
+        "antigravity",
+        "nanobanana",
+        "palm"
       ],
       "fullName": "Colab (Google)",
       "category": "application",
@@ -2296,7 +2481,8 @@
         "text": {
           "monochrome": "colab-text.svg"
         }
-      }
+      },
+      "company": "Google"
     },
     "cometapi": {
       "name": "CometAPI",
@@ -2352,7 +2538,10 @@
       "name": "CommandA",
       "monochrome": "commanda.svg",
       "alternatives": [
-        "commanda"
+        "cohere",
+        "aya",
+        "commanda",
+        "alephalpha"
       ],
       "fullName": "CommandA (Cohere)",
       "category": "model",
@@ -2372,7 +2561,8 @@
         "text": {
           "monochrome": "commanda-text.svg"
         }
-      }
+      },
+      "company": "Cohere"
     },
     "commandcode": {
       "name": "Command Code",
@@ -2400,7 +2590,12 @@
       "name": "Copilot",
       "monochrome": "copilot.svg",
       "alternatives": [
+        "microsoft",
+        "azure",
+        "azureai",
+        "bing",
         "copilot",
+        "github",
         "githubcopilot"
       ],
       "fullName": "Microsoft Copilot",
@@ -2425,13 +2620,15 @@
         "text": {
           "monochrome": "copilot-text.svg"
         }
-      }
+      },
+      "company": "Microsoft"
     },
     "copilotkit": {
       "name": "CopilotKit",
       "monochrome": "copilotkit.svg",
       "alternatives": [
-        "copilotkit"
+        "copilotkit",
+        "agui"
       ],
       "fullName": "CopilotKit",
       "category": "application",
@@ -2454,7 +2651,8 @@
         "text": {
           "monochrome": "copilotkit-text.svg"
         }
-      }
+      },
+      "company": "CopilotKit"
     },
     "coqui": {
       "name": "Coqui",
@@ -2498,7 +2696,13 @@
       "name": "Coze",
       "monochrome": "coze.svg",
       "alternatives": [
-        "coze"
+        "bytedance",
+        "capcut",
+        "coze",
+        "doubao",
+        "jimeng",
+        "trae",
+        "volcengine"
       ],
       "fullName": "Coze",
       "category": "application",
@@ -2515,7 +2719,8 @@
         "text": {
           "monochrome": "coze-text.svg"
         }
-      }
+      },
+      "company": "ByteDance"
     },
     "crewai": {
       "name": "CrewAI",
@@ -2545,22 +2750,26 @@
       "name": "Crof",
       "monochrome": "crof.svg",
       "alternatives": [
+        "crofai",
         "crof"
       ],
       "searchTerms": [],
-      "colourTheme": []
+      "colourTheme": [],
+      "company": "CrofAI"
     },
     "crofai": {
       "name": "CrofAI",
       "monochrome": "crofai.svg",
       "alternatives": [
-        "crofai"
+        "crofai",
+        "crof"
       ],
       "searchTerms": [
         "CrofAI"
       ],
       "upstreamUrl": "https://github.com/barramee27/crossusage/blob/ba1ad530b2148ba4be738332cb102858e9bdcc55/plugins/crofai/icon.svg",
-      "colourTheme": []
+      "colourTheme": [],
+      "company": "CrofAI"
     },
     "crossmodel": {
       "name": "CrossModel",
@@ -2604,7 +2813,12 @@
       "name": "Cursor",
       "monochrome": "cursor.svg",
       "alternatives": [
-        "cursor"
+        "xai",
+        "grok",
+        "grokbot",
+        "spacexsi",
+        "cursor",
+        "xapi"
       ],
       "fullName": "Cursor",
       "category": "application",
@@ -2624,12 +2838,19 @@
         "text": {
           "monochrome": "cursor-text.svg"
         }
-      }
+      },
+      "company": "SpaceXAI"
     },
     "cybercut": {
       "name": "CyberCut",
       "monochrome": "cybercut.svg",
       "alternatives": [
+        "kling",
+        "kolors",
+        "kwaikat",
+        "kwaipilot",
+        "streamlake",
+        "codeflicker",
         "cybercut"
       ],
       "fullName": "CyberCut",
@@ -2646,13 +2867,17 @@
         "text": {
           "monochrome": "cybercut-text.svg"
         }
-      }
+      },
+      "company": "Kuaishou"
     },
     "dalle": {
       "name": "DALL-E",
       "monochrome": "dalle.svg",
       "alternatives": [
-        "dalle"
+        "openai",
+        "codex",
+        "dalle",
+        "sora"
       ],
       "fullName": "DALL\u00b7E (OpenAI)",
       "category": "model",
@@ -2673,7 +2898,8 @@
         "text": {
           "monochrome": "dalle-text.svg"
         }
-      }
+      },
+      "company": "OpenAI"
     },
     "dbrx": {
       "name": "DBRX",
@@ -2773,7 +2999,8 @@
         "text": {
           "monochrome": "deepagents-text.svg"
         }
-      }
+      },
+      "company": "LangChain"
     },
     "deepai": {
       "name": "DeepAI",
@@ -2905,7 +3132,10 @@
         "gemma",
         "colab",
         "notebooklm",
-        "deepmind"
+        "deepmind",
+        "antigravity",
+        "nanobanana",
+        "palm"
       ],
       "fullName": "DeepMind (Google)",
       "category": "provider",
@@ -2923,7 +3153,8 @@
         "text": {
           "monochrome": "deepmind-text.svg"
         }
-      }
+      },
+      "company": "Google"
     },
     "deepseek": {
       "name": "DeepSeek",
@@ -2952,8 +3183,9 @@
       "name": "Devin",
       "monochrome": "devin.svg",
       "alternatives": [
+        "cognition",
         "devin",
-        "cognition"
+        "windsurf"
       ],
       "fullName": "Devin",
       "category": "application",
@@ -2971,19 +3203,22 @@
         "text": {
           "monochrome": "devin-text.svg"
         }
-      }
+      },
+      "company": "Cognition"
     },
     "devpass": {
       "name": "DevPass",
       "monochrome": "devpass.svg",
       "alternatives": [
+        "llmgateway",
         "devpass"
       ],
       "searchTerms": [
         "DevPass"
       ],
       "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-devpass.svg",
-      "colourTheme": []
+      "colourTheme": [],
+      "company": "LLM Gateway"
     },
     "deyin": {
       "name": "Deyin",
@@ -3030,7 +3265,8 @@
       "colourTheme": [
         "#125DA3"
       ],
-      "color": "diem-color.svg"
+      "color": "diem-color.svg",
+      "company": "Venice"
     },
     "dify": {
       "name": "Dify",
@@ -3196,7 +3432,13 @@
       "name": "Doubao",
       "monochrome": "doubao.svg",
       "alternatives": [
-        "doubao"
+        "bytedance",
+        "capcut",
+        "coze",
+        "doubao",
+        "jimeng",
+        "trae",
+        "volcengine"
       ],
       "fullName": "Doubao (\u8c46\u5305)",
       "category": "model",
@@ -3215,12 +3457,14 @@
         "text": {
           "monochrome": "doubao-text.svg"
         }
-      }
+      },
+      "company": "ByteDance"
     },
     "dreammachine": {
       "name": "DreamMachine",
       "monochrome": "dreammachine.svg",
       "alternatives": [
+        "luma",
         "dreammachine"
       ],
       "fullName": "DreamMachine (Luma)",
@@ -3238,7 +3482,8 @@
         "text": {
           "monochrome": "dreammachine-text.svg"
         }
-      }
+      },
+      "company": "Luma"
     },
     "easyai": {
       "name": "Easy AI",
@@ -3694,6 +3939,7 @@
       "name": "Flux",
       "monochrome": "flux.svg",
       "alternatives": [
+        "bfl",
         "flux"
       ],
       "fullName": "Flux (black forest labs)",
@@ -3708,7 +3954,8 @@
         "text": {
           "monochrome": "flux-text.svg"
         }
-      }
+      },
+      "company": "Black Forest Labs"
     },
     "freebuff": {
       "name": "Freebuff",
@@ -3793,7 +4040,10 @@
         "gemma",
         "colab",
         "notebooklm",
-        "deepmind"
+        "deepmind",
+        "antigravity",
+        "nanobanana",
+        "palm"
       ],
       "fullName": "Gemini (Google)",
       "category": "model",
@@ -3817,7 +4067,8 @@
         "text": {
           "monochrome": "gemini-text.svg"
         }
-      }
+      },
+      "company": "Google"
     },
     "geminicli": {
       "name": "Gemini CLI",
@@ -3832,7 +4083,10 @@
         "gemma",
         "colab",
         "notebooklm",
-        "deepmind"
+        "deepmind",
+        "antigravity",
+        "nanobanana",
+        "palm"
       ],
       "fullName": "Gemini CLI",
       "category": "application",
@@ -3849,7 +4103,8 @@
         "text": {
           "monochrome": "geminicli-text.svg"
         }
-      }
+      },
+      "company": "Google"
     },
     "gemma": {
       "name": "Gemma",
@@ -3864,7 +4119,10 @@
         "gemma",
         "colab",
         "notebooklm",
-        "deepmind"
+        "deepmind",
+        "antigravity",
+        "nanobanana",
+        "palm"
       ],
       "fullName": "Gemma (Google)",
       "category": "model",
@@ -3888,7 +4146,8 @@
           "color": "gemma-brand-color.svg",
           "monochrome": "gemma-brand.svg"
         }
-      }
+      },
+      "company": "Google"
     },
     "ghast": {
       "name": "Ghast",
@@ -3940,7 +4199,13 @@
       "name": "Github",
       "monochrome": "github.svg",
       "alternatives": [
-        "github"
+        "microsoft",
+        "azure",
+        "azureai",
+        "bing",
+        "copilot",
+        "github",
+        "githubcopilot"
       ],
       "fullName": "Github",
       "category": "provider",
@@ -3956,13 +4221,19 @@
         "text": {
           "monochrome": "github-text.svg"
         }
-      }
+      },
+      "company": "Microsoft"
     },
     "githubcopilot": {
       "name": "GithubCopilot",
       "monochrome": "githubcopilot.svg",
       "alternatives": [
+        "microsoft",
+        "azure",
+        "azureai",
+        "bing",
         "copilot",
+        "github",
         "githubcopilot"
       ],
       "fullName": "Github Copilot",
@@ -3980,7 +4251,8 @@
         "text": {
           "monochrome": "githubcopilot-text.svg"
         }
-      }
+      },
+      "company": "Microsoft"
     },
     "gitkraken": {
       "name": "GitKraken AI",
@@ -4048,7 +4320,14 @@
       "name": "GLM-V",
       "monochrome": "glmv.svg",
       "alternatives": [
-        "glmv"
+        "zhipu",
+        "zai",
+        "chatglm",
+        "codegeex",
+        "cogvideo",
+        "cogview",
+        "glmv",
+        "qingyan"
       ],
       "fullName": "GLM-V",
       "category": "model",
@@ -4065,7 +4344,8 @@
         "text": {
           "monochrome": "glmv-text.svg"
         }
-      }
+      },
+      "company": "Zhipu AI"
     },
     "gmicloud": {
       "name": "GmiCloud",
@@ -4103,7 +4383,10 @@
         "gemma",
         "colab",
         "notebooklm",
-        "deepmind"
+        "deepmind",
+        "antigravity",
+        "nanobanana",
+        "palm"
       ],
       "fullName": "Google",
       "category": "provider",
@@ -4123,7 +4406,8 @@
           "color": "google-brand-color.svg",
           "monochrome": "google-brand.svg"
         }
-      }
+      },
+      "company": "Google"
     },
     "googlecloud": {
       "name": "GoogleCloud",
@@ -4138,7 +4422,10 @@
         "gemma",
         "colab",
         "notebooklm",
-        "deepmind"
+        "deepmind",
+        "antigravity",
+        "nanobanana",
+        "palm"
       ],
       "fullName": "GoogleCloud",
       "category": "provider",
@@ -4158,7 +4445,8 @@
           "color": "googlecloud-brand-color.svg",
           "monochrome": "googlecloud-brand.svg"
         }
-      }
+      },
+      "company": "Google"
     },
     "goose": {
       "name": "Goose",
@@ -4207,6 +4495,7 @@
       "name": "Gradio",
       "monochrome": "gradio.svg",
       "alternatives": [
+        "huggingface",
         "gradio"
       ],
       "fullName": "Gradio",
@@ -4225,7 +4514,8 @@
         "text": {
           "monochrome": "gradio-text.svg"
         }
-      }
+      },
+      "company": "Hugging Face"
     },
     "greenpt": {
       "name": "GreenPT",
@@ -4287,7 +4577,10 @@
       "alternatives": [
         "xai",
         "grok",
-        "spacexsi"
+        "grokbot",
+        "spacexsi",
+        "cursor",
+        "xapi"
       ],
       "fullName": "Grok (xAI)",
       "category": "model",
@@ -4307,13 +4600,19 @@
         "text": {
           "monochrome": "grok-text.svg"
         }
-      }
+      },
+      "company": "SpaceXAI"
     },
     "grokbot": {
       "name": "Grok Bot",
       "monochrome": "grokbot.svg",
       "alternatives": [
-        "grokbot"
+        "xai",
+        "grok",
+        "grokbot",
+        "spacexsi",
+        "cursor",
+        "xapi"
       ],
       "fullName": "Grok Bot",
       "category": "application",
@@ -4329,7 +4628,8 @@
         "text": {
           "monochrome": "grokbot-text.svg"
         }
-      }
+      },
+      "company": "SpaceXAI"
     },
     "groq": {
       "name": "Groq",
@@ -4357,6 +4657,7 @@
       "name": "Hailuo",
       "monochrome": "hailuo.svg",
       "alternatives": [
+        "minimax",
         "hailuo"
       ],
       "fullName": "Hailuo (\u6d77\u87ba)",
@@ -4379,7 +4680,8 @@
         "text": {
           "monochrome": "hailuo-text.svg"
         }
-      }
+      },
+      "company": "MiniMax"
     },
     "haiper": {
       "name": "Haiper",
@@ -4407,6 +4709,13 @@
       "name": "HappyHorse",
       "monochrome": "happyhorse.svg",
       "alternatives": [
+        "alibaba",
+        "alibabacloud",
+        "bailian",
+        "qwen",
+        "qwencloud",
+        "modelscope",
+        "qoder",
         "happyhorse"
       ],
       "fullName": "HappyHorse",
@@ -4423,7 +4732,8 @@
         "text": {
           "monochrome": "happyhorse-text.svg"
         }
-      }
+      },
+      "company": "Alibaba"
     },
     "hedra": {
       "name": "Hedra",
@@ -4517,12 +4827,14 @@
       "monochromeColours": {
         "black": "#111318"
       },
-      "color": "helmway-color.svg"
+      "color": "helmway-color.svg",
+      "company": "Apertis"
     },
     "hermesagent": {
       "name": "Hermes Agent",
       "monochrome": "hermesagent.svg",
       "alternatives": [
+        "nousresearch",
         "hermesagent"
       ],
       "fullName": "Hermes Agent",
@@ -4536,7 +4848,8 @@
         "text": {
           "monochrome": "hermesagent-text.svg"
         }
-      }
+      },
+      "company": "Nous Research"
     },
     "higress": {
       "name": "Higress",
@@ -4592,7 +4905,8 @@
       "name": "Huawei",
       "monochrome": "huawei.svg",
       "alternatives": [
-        "huawei"
+        "huawei",
+        "huaweicloud"
       ],
       "fullName": "Huawei",
       "category": "provider",
@@ -4612,12 +4926,14 @@
         "text-cn": {
           "monochrome": "huawei-text-cn.svg"
         }
-      }
+      },
+      "company": "Huawei"
     },
     "huaweicloud": {
       "name": "HuaweiCloud",
       "monochrome": "huaweicloud.svg",
       "alternatives": [
+        "huawei",
         "huaweicloud"
       ],
       "fullName": "HuaweiCloud (\u534e\u4e3a\u4e91)",
@@ -4639,7 +4955,8 @@
         "text-cn": {
           "monochrome": "huaweicloud-text-cn.svg"
         }
-      }
+      },
+      "company": "Huawei"
     },
     "hubris": {
       "name": "Hubris",
@@ -4667,7 +4984,8 @@
       "name": "HuggingFace",
       "monochrome": "huggingface.svg",
       "alternatives": [
-        "huggingface"
+        "huggingface",
+        "gradio"
       ],
       "fullName": "HuggingFace",
       "category": "provider",
@@ -4688,13 +5006,19 @@
         "text": {
           "monochrome": "huggingface-text.svg"
         }
-      }
+      },
+      "company": "Hugging Face"
     },
     "hunyuan": {
       "name": "Hunyuan",
       "monochrome": "hunyuan.svg",
       "alternatives": [
-        "hunyuan"
+        "tencent",
+        "tencentcloud",
+        "hunyuan",
+        "yuanbao",
+        "codebuddy",
+        "workbuddy"
       ],
       "fullName": "Hunyuan (\u817e\u8baf\u6df7\u5143)",
       "category": "model",
@@ -4714,7 +5038,8 @@
         "text": {
           "monochrome": "hunyuan-text.svg"
         }
-      }
+      },
+      "company": "Tencent"
     },
     "hyper": {
       "name": "Charm Hyper",
@@ -4758,7 +5083,8 @@
       "name": "IBM",
       "monochrome": "ibm.svg",
       "alternatives": [
-        "ibm"
+        "ibm",
+        "ibmbob"
       ],
       "fullName": "IBM (Granite)",
       "category": "provider",
@@ -4775,12 +5101,14 @@
         "text": {
           "monochrome": "ibm-text.svg"
         }
-      }
+      },
+      "company": "IBM"
     },
     "ibmbob": {
       "name": "IBM Bob",
       "monochrome": "ibmbob.svg",
       "alternatives": [
+        "ibm",
         "ibmbob"
       ],
       "searchTerms": [
@@ -4792,7 +5120,8 @@
         "#0E61FA",
         "#001D6C"
       ],
-      "color": "ibmbob-color.svg"
+      "color": "ibmbob-color.svg",
+      "company": "IBM"
     },
     "ideogram": {
       "name": "Ideogram",
@@ -4821,7 +5150,8 @@
       "name": "iFlyTekCloud",
       "monochrome": "iflytekcloud.svg",
       "alternatives": [
-        "iflytekcloud"
+        "iflytekcloud",
+        "spark"
       ],
       "fullName": "IFlyTekCloud (\u8baf\u98de\u5f00\u653e\u5e73\u53f0)",
       "category": "provider",
@@ -4839,7 +5169,8 @@
         "text": {
           "monochrome": "iflytekcloud-text.svg"
         }
-      }
+      },
+      "company": "iFlytek"
     },
     "image2": {
       "name": "Image 2",
@@ -5075,20 +5406,28 @@
       "name": "Jetbrains Ai Assistant",
       "monochrome": "jetbrains-ai-assistant.svg",
       "alternatives": [
-        "jetbrains-ai-assistant"
+        "jetbrains-ai-assistant",
+        "junie"
       ],
       "searchTerms": [],
       "colourTheme": [
         "#955AE0",
         "#4D67F0"
       ],
-      "color": "jetbrains-ai-assistant-color.svg"
+      "color": "jetbrains-ai-assistant-color.svg",
+      "company": "JetBrains"
     },
     "jimeng": {
       "name": "Jimeng",
       "monochrome": "jimeng.svg",
       "alternatives": [
-        "jimeng"
+        "bytedance",
+        "capcut",
+        "coze",
+        "doubao",
+        "jimeng",
+        "trae",
+        "volcengine"
       ],
       "fullName": "Jimeng (\u5373\u68a6)",
       "category": "application",
@@ -5108,7 +5447,8 @@
         "text": {
           "monochrome": "jimeng-text.svg"
         }
-      }
+      },
+      "company": "ByteDance"
     },
     "jina": {
       "name": "Jina",
@@ -5161,6 +5501,7 @@
       "name": "Junie",
       "monochrome": "junie.svg",
       "alternatives": [
+        "jetbrains-ai-assistant",
         "junie"
       ],
       "fullName": "Junie",
@@ -5178,7 +5519,8 @@
         "text": {
           "monochrome": "junie-text.svg"
         }
-      }
+      },
+      "company": "JetBrains"
     },
     "kagi": {
       "name": "Kagi",
@@ -5206,6 +5548,7 @@
       "name": "Kilo Code",
       "monochrome": "kilo.svg",
       "alternatives": [
+        "kilocode",
         "kilo"
       ],
       "searchTerms": [],
@@ -5218,7 +5561,8 @@
       "name": "Kilo Code",
       "monochrome": "kilocode.svg",
       "alternatives": [
-        "kilocode"
+        "kilocode",
+        "kilo"
       ],
       "fullName": "Kilo Code",
       "category": "application",
@@ -5241,6 +5585,7 @@
       "name": "Kimi",
       "monochrome": "kimi.svg",
       "alternatives": [
+        "moonshot",
         "kimi"
       ],
       "fullName": "Kimi",
@@ -5258,12 +5603,16 @@
         "text": {
           "monochrome": "kimi-text.svg"
         }
-      }
+      },
+      "company": "Moonshot AI"
     },
     "kiro": {
       "name": "Kiro",
       "monochrome": "kiro.svg",
       "alternatives": [
+        "aws",
+        "bedrock",
+        "nova",
         "kiro"
       ],
       "fullName": "Kiro",
@@ -5281,13 +5630,20 @@
         "text": {
           "monochrome": "kiro-text.svg"
         }
-      }
+      },
+      "company": "Amazon"
     },
     "kling": {
       "name": "Kling",
       "monochrome": "kling.svg",
       "alternatives": [
-        "kling"
+        "kling",
+        "kolors",
+        "kwaikat",
+        "kwaipilot",
+        "streamlake",
+        "codeflicker",
+        "cybercut"
       ],
       "fullName": "Kling (\u53ef\u7075)",
       "category": "application",
@@ -5305,7 +5661,8 @@
         "text": {
           "monochrome": "kling-text.svg"
         }
-      }
+      },
+      "company": "Kuaishou"
     },
     "kluster": {
       "name": "Kluster",
@@ -5356,7 +5713,13 @@
       "name": "Kolors",
       "monochrome": "kolors.svg",
       "alternatives": [
-        "kolors"
+        "kling",
+        "kolors",
+        "kwaikat",
+        "kwaipilot",
+        "streamlake",
+        "codeflicker",
+        "cybercut"
       ],
       "fullName": "Kolors (\u5feb\u624b\u53ef\u56fe)",
       "category": "model",
@@ -5374,7 +5737,8 @@
         "text": {
           "monochrome": "kolors-text.svg"
         }
-      }
+      },
+      "company": "Kuaishou"
     },
     "krea": {
       "name": "Krea",
@@ -5402,7 +5766,13 @@
       "name": "KwaiKAT",
       "monochrome": "kwaikat.svg",
       "alternatives": [
-        "kwaikat"
+        "kling",
+        "kolors",
+        "kwaikat",
+        "kwaipilot",
+        "streamlake",
+        "codeflicker",
+        "cybercut"
       ],
       "fullName": "KwaiKAT (KAT-Coder)",
       "category": "model",
@@ -5420,13 +5790,20 @@
           "color": "kwaikat-text-color.svg",
           "monochrome": "kwaikat-text.svg"
         }
-      }
+      },
+      "company": "Kuaishou"
     },
     "kwaipilot": {
       "name": "Kwaipilot",
       "monochrome": "kwaipilot.svg",
       "alternatives": [
-        "kwaipilot"
+        "kling",
+        "kolors",
+        "kwaikat",
+        "kwaipilot",
+        "streamlake",
+        "codeflicker",
+        "cybercut"
       ],
       "fullName": "Kwaipilot",
       "category": "model",
@@ -5446,7 +5823,8 @@
         "text": {
           "monochrome": "kwaipilot-text.svg"
         }
-      }
+      },
+      "company": "Kuaishou"
     },
     "lambda": {
       "name": "Lambda",
@@ -5502,7 +5880,8 @@
           "color": "langchain-brand-color.svg",
           "monochrome": "langchain-brand.svg"
         }
-      }
+      },
+      "company": "LangChain"
     },
     "langdock": {
       "name": "Langdock",
@@ -5568,7 +5947,8 @@
         "text": {
           "monochrome": "langgraph-text.svg"
         }
-      }
+      },
+      "company": "LangChain"
     },
     "langsmith": {
       "name": "LangSmith",
@@ -5598,12 +5978,15 @@
         "text": {
           "monochrome": "langsmith-text.svg"
         }
-      }
+      },
+      "company": "LangChain"
     },
     "leptonai": {
       "name": "LeptonAI",
       "monochrome": "leptonai.svg",
       "alternatives": [
+        "nvidia",
+        "centml",
         "leptonai"
       ],
       "fullName": "LeptonAI",
@@ -5621,7 +6004,8 @@
         "text": {
           "monochrome": "leptonai-text.svg"
         }
-      }
+      },
+      "company": "NVIDIA"
     },
     "lg": {
       "name": "LG AI",
@@ -5674,6 +6058,7 @@
       "name": "Ling",
       "monochrome": "ling.svg",
       "alternatives": [
+        "antgroup",
         "ling"
       ],
       "fullName": "Ling (\u767e\u7075)",
@@ -5692,7 +6077,8 @@
         "text": {
           "monochrome": "ling-text.svg"
         }
-      }
+      },
+      "company": "Ant Group"
     },
     "linkup": {
       "name": "Linkup",
@@ -5874,7 +6260,8 @@
       "name": "LLM Gateway",
       "monochrome": "llmgateway.svg",
       "alternatives": [
-        "llmgateway"
+        "llmgateway",
+        "devpass"
       ],
       "fullName": "LLM Gateway",
       "category": "provider",
@@ -5890,7 +6277,8 @@
         "text": {
           "monochrome": "llmgateway-text.svg"
         }
-      }
+      },
+      "company": "LLM Gateway"
     },
     "llmman": {
       "name": "llmman",
@@ -5943,7 +6331,9 @@
       "name": "LobeBase",
       "monochrome": "lobebase.svg",
       "alternatives": [
-        "lobebase"
+        "lobehub",
+        "lobebase",
+        "lobot"
       ],
       "fullName": "LobeBase",
       "category": "provider",
@@ -5960,13 +6350,16 @@
         "text": {
           "monochrome": "lobebase-text.svg"
         }
-      }
+      },
+      "company": "LobeHub"
     },
     "lobehub": {
       "name": "LobeHub",
       "monochrome": "lobehub.svg",
       "alternatives": [
-        "lobehub"
+        "lobehub",
+        "lobebase",
+        "lobot"
       ],
       "fullName": "LobeHub",
       "category": "provider",
@@ -5980,12 +6373,15 @@
         "text": {
           "monochrome": "lobehub-text.svg"
         }
-      }
+      },
+      "company": "LobeHub"
     },
     "lobot": {
       "name": "Lobot",
       "monochrome": "lobot.svg",
       "alternatives": [
+        "lobehub",
+        "lobebase",
         "lobot"
       ],
       "fullName": "Lobot",
@@ -6002,13 +6398,15 @@
         "text": {
           "monochrome": "lobot-text.svg"
         }
-      }
+      },
+      "company": "LobeHub"
     },
     "longcat": {
       "name": "LongCat",
       "monochrome": "longcat.svg",
       "alternatives": [
-        "longcat"
+        "longcat",
+        "tabbit"
       ],
       "fullName": "LongCat",
       "category": "model",
@@ -6025,7 +6423,8 @@
         "text": {
           "monochrome": "longcat-text.svg"
         }
-      }
+      },
+      "company": "Meituan"
     },
     "lovable": {
       "name": "Lovable",
@@ -6078,7 +6477,8 @@
       "name": "Luma",
       "monochrome": "luma.svg",
       "alternatives": [
-        "luma"
+        "luma",
+        "dreammachine"
       ],
       "fullName": "Luma",
       "category": "application",
@@ -6092,7 +6492,8 @@
         "text": {
           "monochrome": "luma-text.svg"
         }
-      }
+      },
+      "company": "Luma"
     },
     "magic": {
       "name": "Magic",
@@ -6159,7 +6560,8 @@
       "name": "Manus",
       "monochrome": "manus.svg",
       "alternatives": [
-        "manus"
+        "manus",
+        "monica"
       ],
       "fullName": "Manus",
       "category": "application",
@@ -6175,7 +6577,8 @@
         "text": {
           "monochrome": "manus-text.svg"
         }
-      }
+      },
+      "company": "Butterfly Effect"
     },
     "martllm": {
       "name": "MartLLM",
@@ -6307,9 +6710,9 @@
       "name": "Meta",
       "monochrome": "meta.svg",
       "alternatives": [
-        "muse",
         "meta",
-        "metaai"
+        "metaai",
+        "muse"
       ],
       "fullName": "Meta",
       "category": "provider",
@@ -6331,15 +6734,16 @@
         "text": {
           "monochrome": "meta-text.svg"
         }
-      }
+      },
+      "company": "Meta"
     },
     "metaai": {
       "name": "MetaAI",
       "monochrome": "metaai.svg",
       "alternatives": [
-        "muse",
         "meta",
-        "metaai"
+        "metaai",
+        "muse"
       ],
       "fullName": "MetaAI",
       "category": "application",
@@ -6358,7 +6762,8 @@
         "text": {
           "monochrome": "metaai-text.svg"
         }
-      }
+      },
+      "company": "Meta"
     },
     "metagpt": {
       "name": "MetaGPT",
@@ -6386,7 +6791,13 @@
       "name": "Azure",
       "monochrome": "microsoft.svg",
       "alternatives": [
-        "microsoft"
+        "microsoft",
+        "azure",
+        "azureai",
+        "bing",
+        "copilot",
+        "github",
+        "githubcopilot"
       ],
       "fullName": "Microsoft",
       "category": "provider",
@@ -6404,7 +6815,8 @@
         "text": {
           "monochrome": "microsoft-text.svg"
         }
-      }
+      },
+      "company": "Microsoft"
     },
     "midjourney": {
       "name": "Midjourney",
@@ -6429,16 +6841,19 @@
       "name": "Mimo",
       "monochrome": "mimo.svg",
       "alternatives": [
+        "xiaomimimo",
         "mimo"
       ],
       "searchTerms": [],
-      "colourTheme": []
+      "colourTheme": [],
+      "company": "Xiaomi"
     },
     "minimax": {
       "name": "Minimax",
       "monochrome": "minimax.svg",
       "alternatives": [
-        "minimax"
+        "minimax",
+        "hailuo"
       ],
       "fullName": "Minimax",
       "category": "model",
@@ -6457,7 +6872,8 @@
         "text": {
           "monochrome": "minimax-text.svg"
         }
-      }
+      },
+      "company": "MiniMax"
     },
     "mistral": {
       "name": "Mistral",
@@ -6542,7 +6958,14 @@
       "name": "ModelScope",
       "monochrome": "modelscope.svg",
       "alternatives": [
-        "modelscope"
+        "alibaba",
+        "alibabacloud",
+        "bailian",
+        "qwen",
+        "qwencloud",
+        "modelscope",
+        "qoder",
+        "happyhorse"
       ],
       "fullName": "ModelScope (\u9b54\u642d)",
       "category": "provider",
@@ -6560,12 +6983,14 @@
         "text": {
           "monochrome": "modelscope-text.svg"
         }
-      }
+      },
+      "company": "Alibaba"
     },
     "monica": {
       "name": "Monica",
       "monochrome": "monica.svg",
       "alternatives": [
+        "manus",
         "monica"
       ],
       "fullName": "Monica",
@@ -6583,13 +7008,15 @@
         "text": {
           "monochrome": "monica-text.svg"
         }
-      }
+      },
+      "company": "Butterfly Effect"
     },
     "moonshot": {
       "name": "MoonshotAI",
       "monochrome": "moonshot.svg",
       "alternatives": [
-        "moonshot"
+        "moonshot",
+        "kimi"
       ],
       "fullName": "Moonshot (\u6708\u4e4b\u6697\u9762)",
       "category": "provider",
@@ -6606,7 +7033,8 @@
         "text": {
           "monochrome": "moonshot-text.svg"
         }
-      }
+      },
+      "company": "Moonshot AI"
     },
     "morph": {
       "name": "Morph",
@@ -6702,9 +7130,9 @@
       "name": "Muse",
       "monochrome": "muse.svg",
       "alternatives": [
-        "muse",
         "meta",
-        "metaai"
+        "metaai",
+        "muse"
       ],
       "fullName": "Muse (Meta)",
       "category": "model",
@@ -6722,7 +7150,8 @@
         "text": {
           "monochrome": "muse-text.svg"
         }
-      }
+      },
+      "company": "Meta"
     },
     "museai": {
       "name": "Muse (muse.ai)",
@@ -6822,7 +7251,19 @@
       "name": "NanoBanana",
       "monochrome": "nanobanana.svg",
       "alternatives": [
-        "nanobanana"
+        "google",
+        "gemini",
+        "geminicli",
+        "vertexai",
+        "googlecloud",
+        "aistudio",
+        "gemma",
+        "colab",
+        "notebooklm",
+        "deepmind",
+        "antigravity",
+        "nanobanana",
+        "palm"
       ],
       "fullName": "Nano Banana (Google)",
       "category": "model",
@@ -6840,7 +7281,8 @@
         "text": {
           "monochrome": "nanobanana-text.svg"
         }
-      }
+      },
+      "company": "Google"
     },
     "nanogpt": {
       "name": "Nanogpt",
@@ -6859,7 +7301,8 @@
       "name": "Nebius",
       "monochrome": "nebius.svg",
       "alternatives": [
-        "nebius"
+        "nebius",
+        "tavily"
       ],
       "fullName": "Nebius",
       "category": "provider",
@@ -6875,7 +7318,8 @@
         "text": {
           "monochrome": "nebius-text.svg"
         }
-      }
+      },
+      "company": "Nebius"
     },
     "neuralwatt": {
       "name": "Neuralwatt",
@@ -6961,7 +7405,10 @@
         "gemma",
         "colab",
         "notebooklm",
-        "deepmind"
+        "deepmind",
+        "antigravity",
+        "nanobanana",
+        "palm"
       ],
       "fullName": "NotebookLM",
       "category": "application",
@@ -6980,7 +7427,8 @@
         "text": {
           "monochrome": "notebooklm-text.svg"
         }
-      }
+      },
+      "company": "Google"
     },
     "notion": {
       "name": "Notion",
@@ -7005,7 +7453,8 @@
       "name": "NousResearch",
       "monochrome": "nousresearch.svg",
       "alternatives": [
-        "nousresearch"
+        "nousresearch",
+        "hermesagent"
       ],
       "fullName": "NousResearch (Hermes)",
       "category": "provider",
@@ -7022,13 +7471,17 @@
         "text": {
           "monochrome": "nousresearch-text.svg"
         }
-      }
+      },
+      "company": "Nous Research"
     },
     "nova": {
       "name": "Nova",
       "monochrome": "nova.svg",
       "alternatives": [
-        "nova"
+        "aws",
+        "bedrock",
+        "nova",
+        "kiro"
       ],
       "fullName": "Nova (AWS)",
       "category": "model",
@@ -7046,7 +7499,8 @@
         "text": {
           "monochrome": "nova-text.svg"
         }
-      }
+      },
+      "company": "Amazon"
     },
     "novelai": {
       "name": "NovelAI",
@@ -7125,7 +7579,9 @@
       "name": "Nvidia",
       "monochrome": "nvidia.svg",
       "alternatives": [
-        "nvidia"
+        "nvidia",
+        "centml",
+        "leptonai"
       ],
       "fullName": "Nvidia (Nemotron)",
       "category": "provider",
@@ -7143,7 +7599,8 @@
         "text": {
           "monochrome": "nvidia-text.svg"
         }
-      }
+      },
+      "company": "NVIDIA"
     },
     "obsidian": {
       "name": "Obsidian",
@@ -7214,7 +7671,9 @@
       "monochrome": "openai.svg",
       "alternatives": [
         "openai",
-        "codex"
+        "codex",
+        "dalle",
+        "sora"
       ],
       "fullName": "OpenAI (ChatGPT)",
       "category": "provider",
@@ -7237,7 +7696,8 @@
         "text": {
           "monochrome": "openai-text.svg"
         }
-      }
+      },
+      "company": "OpenAI"
     },
     "openchat": {
       "name": "OpenChat",
@@ -7512,6 +7972,18 @@
       "name": "PaLM",
       "monochrome": "palm.svg",
       "alternatives": [
+        "google",
+        "gemini",
+        "geminicli",
+        "vertexai",
+        "googlecloud",
+        "aistudio",
+        "gemma",
+        "colab",
+        "notebooklm",
+        "deepmind",
+        "antigravity",
+        "nanobanana",
         "palm"
       ],
       "fullName": "PaLM (Google)",
@@ -7535,7 +8007,8 @@
         "text": {
           "monochrome": "palm-text.svg"
         }
-      }
+      },
+      "company": "Google"
     },
     "parallel": {
       "name": "Parallel",
@@ -7990,6 +8463,13 @@
       "name": "Qingyan",
       "monochrome": "qingyan.svg",
       "alternatives": [
+        "zhipu",
+        "zai",
+        "chatglm",
+        "codegeex",
+        "cogvideo",
+        "cogview",
+        "glmv",
         "qingyan"
       ],
       "fullName": "Qingyan (\u667a\u8c31\u6e05\u8a00)",
@@ -8008,7 +8488,8 @@
         "text": {
           "monochrome": "qingyan-text.svg"
         }
-      }
+      },
+      "company": "Zhipu AI"
     },
     "qiniu": {
       "name": "Qiniu",
@@ -8038,7 +8519,14 @@
       "name": "Qoder",
       "monochrome": "qoder.svg",
       "alternatives": [
-        "qoder"
+        "alibaba",
+        "alibabacloud",
+        "bailian",
+        "qwen",
+        "qwencloud",
+        "modelscope",
+        "qoder",
+        "happyhorse"
       ],
       "fullName": "Qoder",
       "category": "application",
@@ -8052,14 +8540,21 @@
         "text": {
           "monochrome": "qoder-text.svg"
         }
-      }
+      },
+      "company": "Alibaba"
     },
     "qwen": {
       "name": "Qwen",
       "monochrome": "qwen.svg",
       "alternatives": [
+        "alibaba",
+        "alibabacloud",
+        "bailian",
         "qwen",
-        "qwencloud"
+        "qwencloud",
+        "modelscope",
+        "qoder",
+        "happyhorse"
       ],
       "fullName": "Qwen (\u5343\u95ee)",
       "category": "model",
@@ -8087,14 +8582,21 @@
         "text": {
           "monochrome": "qwen-text.svg"
         }
-      }
+      },
+      "company": "Alibaba"
     },
     "qwencloud": {
       "name": "Qwen Cloud",
       "monochrome": "qwencloud.svg",
       "alternatives": [
+        "alibaba",
+        "alibabacloud",
+        "bailian",
         "qwen",
-        "qwencloud"
+        "qwencloud",
+        "modelscope",
+        "qoder",
+        "happyhorse"
       ],
       "searchTerms": [
         "Qwen Cloud"
@@ -8103,7 +8605,8 @@
       "colourTheme": [
         "#4F21FF",
         "#D75BFE"
-      ]
+      ],
+      "company": "Alibaba"
     },
     "raft": {
       "name": "Raft",
@@ -8255,6 +8758,8 @@
       "name": "Replicate",
       "monochrome": "replicate.svg",
       "alternatives": [
+        "cloudflare",
+        "workersai",
         "replicate"
       ],
       "fullName": "Replicate",
@@ -8274,13 +8779,16 @@
         "text": {
           "monochrome": "replicate-text.svg"
         }
-      }
+      },
+      "company": "Cloudflare"
     },
     "replit": {
       "name": "Replit",
       "monochrome": "replit.svg",
       "alternatives": [
-        "replit"
+        "replit",
+        "cline",
+        "clinepass"
       ],
       "fullName": "Replit",
       "category": "application",
@@ -8297,7 +8805,8 @@
         "text": {
           "monochrome": "replit-text.svg"
         }
-      }
+      },
+      "company": "Replit"
     },
     "respira": {
       "name": "Respira",
@@ -8679,7 +9188,8 @@
       "name": "Skywork",
       "monochrome": "skywork.svg",
       "alternatives": [
-        "skywork"
+        "skywork",
+        "tiangong"
       ],
       "fullName": "Skywork (\u5929\u5de5)",
       "category": "model",
@@ -8698,7 +9208,8 @@
         "text": {
           "monochrome": "skywork-text.svg"
         }
-      }
+      },
+      "company": "Kunlun Tech"
     },
     "slock": {
       "name": "Slock",
@@ -8826,6 +9337,9 @@
       "name": "Sora",
       "monochrome": "sora.svg",
       "alternatives": [
+        "openai",
+        "codex",
+        "dalle",
         "sora"
       ],
       "fullName": "Sora (OpenAI)",
@@ -8844,7 +9358,8 @@
         "text": {
           "monochrome": "sora-text.svg"
         }
-      }
+      },
+      "company": "OpenAI"
     },
     "spacexsi": {
       "name": "SpaceXSI",
@@ -8852,7 +9367,10 @@
       "alternatives": [
         "xai",
         "grok",
-        "spacexsi"
+        "grokbot",
+        "spacexsi",
+        "cursor",
+        "xapi"
       ],
       "fullName": "SpaceX Super Intelligence",
       "searchTerms": [
@@ -8864,12 +9382,14 @@
         "text": {
           "monochrome": "spacexsi-text.svg"
         }
-      }
+      },
+      "company": "SpaceXAI"
     },
     "spark": {
       "name": "Spark",
       "monochrome": "spark.svg",
       "alternatives": [
+        "iflytekcloud",
         "spark"
       ],
       "fullName": "Spark (\u8baf\u98de\u661f\u706b)",
@@ -8888,7 +9408,8 @@
         "text": {
           "monochrome": "spark-text.svg"
         }
-      }
+      },
+      "company": "iFlytek"
     },
     "speedai": {
       "name": "SpeedAI",
@@ -9054,7 +9575,13 @@
       "name": "StreamLake",
       "monochrome": "streamlake.svg",
       "alternatives": [
-        "streamlake"
+        "kling",
+        "kolors",
+        "kwaikat",
+        "kwaipilot",
+        "streamlake",
+        "codeflicker",
+        "cybercut"
       ],
       "fullName": "StreamLake",
       "category": "provider",
@@ -9071,7 +9598,8 @@
         "text": {
           "monochrome": "streamlake-text.svg"
         }
-      }
+      },
+      "company": "Kuaishou"
     },
     "sub2api": {
       "name": "Sub2API",
@@ -9213,6 +9741,7 @@
       "name": "Tabbit",
       "monochrome": "tabbit.svg",
       "alternatives": [
+        "longcat",
         "tabbit"
       ],
       "fullName": "Tabbit",
@@ -9234,7 +9763,8 @@
           "color": "tabbit-brand-color.svg",
           "monochrome": "tabbit-brand.svg"
         }
-      }
+      },
+      "company": "Meituan"
     },
     "targon": {
       "name": "Targon",
@@ -9264,6 +9794,7 @@
       "name": "Tavily",
       "monochrome": "tavily.svg",
       "alternatives": [
+        "nebius",
         "tavily"
       ],
       "fullName": "Tavily",
@@ -9282,13 +9813,19 @@
         "text": {
           "monochrome": "tavily-text.svg"
         }
-      }
+      },
+      "company": "Nebius"
     },
     "tencent": {
       "name": "Tencent",
       "monochrome": "tencent.svg",
       "alternatives": [
-        "tencent"
+        "tencent",
+        "tencentcloud",
+        "hunyuan",
+        "yuanbao",
+        "codebuddy",
+        "workbuddy"
       ],
       "fullName": "Tencent",
       "category": "provider",
@@ -9312,13 +9849,19 @@
         "text-cn": {
           "monochrome": "tencent-text-cn.svg"
         }
-      }
+      },
+      "company": "Tencent"
     },
     "tencentcloud": {
       "name": "TencentCloud",
       "monochrome": "tencentcloud.svg",
       "alternatives": [
-        "tencentcloud"
+        "tencent",
+        "tencentcloud",
+        "hunyuan",
+        "yuanbao",
+        "codebuddy",
+        "workbuddy"
       ],
       "fullName": "TencentCloud (\u817e\u8baf\u4e91)",
       "category": "provider",
@@ -9339,7 +9882,8 @@
         "text": {
           "monochrome": "tencentcloud-text.svg"
         }
-      }
+      },
+      "company": "Tencent"
     },
     "thegrid": {
       "name": "The Grid AI",
@@ -9363,6 +9907,7 @@
       "name": "Tiangong",
       "monochrome": "tiangong.svg",
       "alternatives": [
+        "skywork",
         "tiangong"
       ],
       "fullName": "Tiangong (\u5929\u5de5)",
@@ -9381,7 +9926,8 @@
         "text": {
           "monochrome": "tiangong-text.svg"
         }
-      }
+      },
+      "company": "Kunlun Tech"
     },
     "tii": {
       "name": "Technology Innovation Institute",
@@ -9478,7 +10024,13 @@
       "name": "TRAE",
       "monochrome": "trae.svg",
       "alternatives": [
-        "trae"
+        "bytedance",
+        "capcut",
+        "coze",
+        "doubao",
+        "jimeng",
+        "trae",
+        "volcengine"
       ],
       "fullName": "TRAE",
       "category": "application",
@@ -9495,7 +10047,8 @@
         "text": {
           "monochrome": "trae-text.svg"
         }
-      }
+      },
+      "company": "ByteDance"
     },
     "tripo": {
       "name": "Tripo",
@@ -9724,6 +10277,7 @@
       "name": "V0",
       "monochrome": "v0.svg",
       "alternatives": [
+        "vercel",
         "v0"
       ],
       "fullName": "V0 (Vercel)",
@@ -9736,7 +10290,8 @@
       "primaryColour": "#000000",
       "colourTheme": [
         "#000000"
-      ]
+      ],
+      "company": "Vercel"
     },
     "vectorizerai": {
       "name": "Vectorizer.AI",
@@ -9796,13 +10351,15 @@
         "text": {
           "monochrome": "venice-text.svg"
         }
-      }
+      },
+      "company": "Venice"
     },
     "vercel": {
       "name": "Vercel",
       "monochrome": "vercel.svg",
       "alternatives": [
-        "vercel"
+        "vercel",
+        "v0"
       ],
       "fullName": "Vercel",
       "category": "provider",
@@ -9818,7 +10375,8 @@
         "text": {
           "monochrome": "vercel-text.svg"
         }
-      }
+      },
+      "company": "Vercel"
     },
     "vertexai": {
       "name": "VertexAI",
@@ -9833,7 +10391,10 @@
         "gemma",
         "colab",
         "notebooklm",
-        "deepmind"
+        "deepmind",
+        "antigravity",
+        "nanobanana",
+        "palm"
       ],
       "fullName": "VertexAI (Google)",
       "category": "provider",
@@ -9855,7 +10416,8 @@
           "color": "vertexai-brand-color.svg",
           "monochrome": "vertexai-brand.svg"
         }
-      }
+      },
+      "company": "Google"
     },
     "vidu": {
       "name": "Vidu",
@@ -9930,6 +10492,12 @@
       "name": "Volcengine",
       "monochrome": "volcengine.svg",
       "alternatives": [
+        "bytedance",
+        "capcut",
+        "coze",
+        "doubao",
+        "jimeng",
+        "trae",
         "volcengine"
       ],
       "fullName": "Volcengine (\u706b\u5c71\u5f15\u64ce)",
@@ -9949,7 +10517,8 @@
         "text": {
           "monochrome": "volcengine-text.svg"
         }
-      }
+      },
+      "company": "ByteDance"
     },
     "vora": {
       "name": "Vora Compute",
@@ -10014,7 +10583,8 @@
       "colourTheme": [
         "#DD3300"
       ],
-      "color": "vvv-color.svg"
+      "color": "vvv-color.svg",
+      "company": "Venice"
     },
     "wafer": {
       "name": "Wafer",
@@ -10114,6 +10684,8 @@
       "name": "Wenxin",
       "monochrome": "wenxin.svg",
       "alternatives": [
+        "baidu",
+        "baiducloud",
         "wenxin"
       ],
       "fullName": "Wenxin (\u6587\u5fc3)",
@@ -10134,12 +10706,15 @@
         "text": {
           "monochrome": "wenxin-text.svg"
         }
-      }
+      },
+      "company": "Baidu"
     },
     "windsurf": {
       "name": "Windsurf",
       "monochrome": "windsurf.svg",
       "alternatives": [
+        "cognition",
+        "devin",
         "windsurf"
       ],
       "fullName": "Windsurf",
@@ -10156,7 +10731,8 @@
         "text": {
           "monochrome": "windsurf-text.svg"
         }
-      }
+      },
+      "company": "Cognition"
     },
     "wiro": {
       "name": "Wiro AI",
@@ -10179,6 +10755,11 @@
       "name": "WorkBuddy",
       "monochrome": "workbuddy.svg",
       "alternatives": [
+        "tencent",
+        "tencentcloud",
+        "hunyuan",
+        "yuanbao",
+        "codebuddy",
         "workbuddy"
       ],
       "fullName": "WorkBuddy",
@@ -10196,13 +10777,16 @@
         "text": {
           "monochrome": "workbuddy-text.svg"
         }
-      }
+      },
+      "company": "Tencent"
     },
     "workersai": {
       "name": "WorkersAI",
       "monochrome": "workersai.svg",
       "alternatives": [
-        "workersai"
+        "cloudflare",
+        "workersai",
+        "replicate"
       ],
       "fullName": "WorkersAI (Cloudflare)",
       "category": "provider",
@@ -10220,7 +10804,8 @@
         "text": {
           "monochrome": "workersai-text.svg"
         }
-      }
+      },
+      "company": "Cloudflare"
     },
     "worldrouter": {
       "name": "WorldRouter",
@@ -10250,7 +10835,10 @@
       "alternatives": [
         "xai",
         "grok",
-        "spacexsi"
+        "grokbot",
+        "spacexsi",
+        "cursor",
+        "xapi"
       ],
       "fullName": "xAI",
       "category": "provider",
@@ -10264,12 +10852,18 @@
         "text": {
           "monochrome": "xai-text.svg"
         }
-      }
+      },
+      "company": "SpaceXAI"
     },
     "xapi": {
       "name": "X API",
       "monochrome": "xapi.svg",
       "alternatives": [
+        "xai",
+        "grok",
+        "grokbot",
+        "spacexsi",
+        "cursor",
         "xapi"
       ],
       "searchTerms": [
@@ -10279,13 +10873,15 @@
       "colourTheme": [],
       "monochromeColours": {
         "black": "#09090B"
-      }
+      },
+      "company": "SpaceXAI"
     },
     "xiaomimimo": {
       "name": "XiaomiMiMo",
       "monochrome": "xiaomimimo.svg",
       "alternatives": [
-        "xiaomimimo"
+        "xiaomimimo",
+        "mimo"
       ],
       "fullName": "Xiaomi MiMo",
       "category": "model",
@@ -10302,7 +10898,8 @@
         "text": {
           "monochrome": "xiaomimimo-text.svg"
         }
-      }
+      },
+      "company": "Xiaomi"
     },
     "xinference": {
       "name": "Xinference",
@@ -10417,6 +11014,7 @@
       "name": "Yi",
       "monochrome": "yi.svg",
       "alternatives": [
+        "zeroone",
         "yi"
       ],
       "fullName": "Yi (\u96f6\u4e00\u4e07\u7269)",
@@ -10435,7 +11033,8 @@
         "text": {
           "monochrome": "yi-text.svg"
         }
-      }
+      },
+      "company": "01.AI"
     },
     "youmind": {
       "name": "YouMind",
@@ -10463,7 +11062,12 @@
       "name": "Yuanbao",
       "monochrome": "yuanbao.svg",
       "alternatives": [
-        "yuanbao"
+        "tencent",
+        "tencentcloud",
+        "hunyuan",
+        "yuanbao",
+        "codebuddy",
+        "workbuddy"
       ],
       "fullName": "Yuanbao (\u817e\u8baf\u5143\u5b9d)",
       "category": "application",
@@ -10481,13 +11085,21 @@
         "text": {
           "monochrome": "yuanbao-text.svg"
         }
-      }
+      },
+      "company": "Tencent"
     },
     "zai": {
       "name": "Z.ai",
       "monochrome": "zai.svg",
       "alternatives": [
-        "zai"
+        "zhipu",
+        "zai",
+        "chatglm",
+        "codegeex",
+        "cogvideo",
+        "cogview",
+        "glmv",
+        "qingyan"
       ],
       "fullName": "Z.ai",
       "category": "application",
@@ -10503,7 +11115,8 @@
         "text": {
           "monochrome": "zai-text.svg"
         }
-      }
+      },
+      "company": "Zhipu AI"
     },
     "zapier": {
       "name": "Zapier",
@@ -10618,7 +11231,8 @@
       "name": "01.AI",
       "monochrome": "zeroone.svg",
       "alternatives": [
-        "zeroone"
+        "zeroone",
+        "yi"
       ],
       "fullName": "01.AI (\u96f6\u4e00\u4e07\u7269)",
       "category": "provider",
@@ -10636,13 +11250,21 @@
         "text": {
           "monochrome": "zeroone-text.svg"
         }
-      }
+      },
+      "company": "01.AI"
     },
     "zhipu": {
       "name": "Zhipu",
       "monochrome": "zhipu.svg",
       "alternatives": [
-        "zhipu"
+        "zhipu",
+        "zai",
+        "chatglm",
+        "codegeex",
+        "cogvideo",
+        "cogview",
+        "glmv",
+        "qingyan"
       ],
       "fullName": "Zhipu (\u667a\u8c31)",
       "category": "provider",
@@ -10657,7 +11279,8 @@
         "text": {
           "monochrome": "zhipu-text.svg"
         }
-      }
+      },
+      "company": "Zhipu AI"
     },
     "zoommate": {
       "name": "ZoomMate",

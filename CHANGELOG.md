@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- Link every company's icons to one another as `alternatives`, including closed
+  purchases such as GitHub (Microsoft), Cursor (SpaceXAI) and Replicate
+  (Cloudflare). A new optional `company` field names the owner, and searching for
+  a company finds all its icons, even one without an icon here, such as Kuaishou.
+- Correct the colours of 67 icons from the brands' own files.
+
 ## 1.3.0 — 2026-12-22
 
 - Ideogram's symbol and wordmark now use Ideogram's rebranded artwork: the

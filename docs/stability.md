@@ -49,7 +49,8 @@ object mapping aliases to IDs. These fields and their types remain available.
 Each icon has `name` and `monochrome` strings, and `alternatives`, `searchTerms`
 and `colourTheme` arrays of strings. Optional fields are `color`, `fullName`,
 `primaryColour`, `primaryColours`, `colorThemes`, `monochromeColours`, `category`,
-`upstreamUrl` and `artworks`. `primaryColours` holds `light` and `dark` `#RRGGBB`
+`company`, `upstreamUrl` and `artworks`. `company` names the owner of a brand that
+shares it with other icons. `primaryColours` holds `light` and `dark` `#RRGGBB`
 values for brands that publish a colour logo for each background; `colorThemes`
 then maps `icon`, `text` or `brand` to its `light` and `dark` filenames.
 `monochromeColours` holds a brand's published `black`, `white` or both as `#RRGGBB`;

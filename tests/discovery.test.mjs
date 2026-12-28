@@ -35,3 +35,11 @@ test('category filtering partitions the catalogue without inventing metadata', (
   assert.equal(providerIcons.appwrite.upstreamUrl, 'https://icons.lobehub.com/components/appwrite');
   assert.equal(providerIcons.warp.category, undefined);
 });
+
+test("a company's name finds all its icons, its own first", () => {
+  const ids = query => searchProviderIcons(query).map(({id}) => id);
+  assert.equal(ids('Microsoft')[0], 'microsoft');
+  for (const [id, {company}] of Object.entries(providerIcons)) if (company) assert.ok(ids(company).includes(id), `${company}: ${id}`);
+  assert.ok(ids('kuaishou').includes('kling'));
+  assert.ok(!ids('bing').includes('azure'));
+});

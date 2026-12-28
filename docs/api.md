@@ -152,13 +152,13 @@ resolveProviderIcon('claude', {style: 'color', variant: 'claude-code'});
 monochrome artwork and report the actual style. `variant` selects a related
 product's mark, never an account, model, provider runtime or billing route.
 Unknown providers or unrelated alternatives return `undefined` for an app's
-own fallback. ChatGPT/OpenAI and Codex are alternatives; Anthropic, Claude and
-Claude Code are alternatives; Copilot and GitHub Copilot are alternatives.
+own fallback. Icons from one company are alternatives, such as Microsoft, Azure,
+Bing, Copilot, GitHub and GitHub Copilot; `company` names it, and searching for
+that name finds them all. `sources/companies.json` in the repository lists every
+company, with sources for purchases.
 Grok now has its own mark, with xAI as an alternative. OpenCode now has its own
 mark, with the existing `opencode-go` mark as an alternative. The original IDs
-and artwork remain available. Google, Gemini, Gemini CLI, Vertex AI, Google
-Cloud, AI Studio, Gemma, Colab, NotebookLM and DeepMind are alternatives; Muse,
-Meta and Meta AI are alternatives; Qwen and Qwen Cloud are alternatives.
+and artwork remain available.
 
 `artwork` selects `icon` (default), `brand`, `text` or `text-cn` where available:
 

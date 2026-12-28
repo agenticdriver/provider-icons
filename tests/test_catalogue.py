@@ -7,7 +7,7 @@ import unittest
 import xml.etree.ElementTree as ET
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from build import ROOT, colour_file_themes, inline, kit_fill, monochrome_colours, reviewed_colours, single_ink
+from build import ROOT, colour_file_themes, colour_theme, inline, kit_fill, monochrome_colours, painted, reviewed_colours, single_ink
 from sync_lobehub import plan
 from sync_lobehub_prs import sync, verified_files, adjust_geometry
 from discovery import discovery_metadata, documentation_metadata
@@ -242,6 +242,22 @@ class CatalogueTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'not in the brand'):
             reviewed_colours(brand('website'))
         reviewed_colours(brand('website', exception='A stated reason.'))
+        with self.assertRaisesRegex(ValueError, 'not in the brand'):
+            reviewed_colours(brand('artwork'))
+
+    def test_white_tiles_are_never_main_colours(self):
+        define = "export const COLOR_PRIMARY = '{}';\nexport const COLOR_SECONDARY = '#112233';".format
+        self.assertEqual(colour_theme(define('#fff')), {'colourTheme': ['#112233']})
+        self.assertEqual(colour_theme(define('#000')), {'primaryColour': '#000000', 'colourTheme': ['#000000', '#112233']})
+        manifest = json.loads((ROOT / 'manifest.json').read_text())['icons']
+        self.assertEqual([id for id, entry in manifest.items() if entry.get('primaryColour') == '#FFFFFF'], [])
+
+    def test_palettes_read_from_shipped_artwork_are_painted_in_it(self):
+        brands = json.loads((ROOT / 'sources/brand-colours.json').read_text())['brands']
+        for id, brand in brands.items():
+            for source in brand['sources']:
+                if source['kind'] == 'artwork':
+                    self.assertLessEqual(set(source['colours']), painted(f'{id}-color.svg'), id)
 
     def test_clipped_flat_pictures_become_their_own_outlines(self):
         source = ('<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 9 9"><defs>'

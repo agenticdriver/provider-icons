@@ -200,14 +200,18 @@ and brand palette metadata stay absent unless supported by reviewed sources.
 ## Metadata and documentation
 
 Categories and alternate names come from pinned upstream documentation. Colour
-metadata comes from literal source definitions, not pixel sampling. Builds reject
+metadata comes from literal source definitions. Where a brand publishes its logo only
+as a lossless image, record only colours whose exact pixels are in it. Builds reject
 stale source revisions or changed digests.
 
 `sources/brand-colours.json` holds the main colours approved from brands' own
 sources. It replaces LobeHub's colour, which is often only a tile background. A
 main colour must be in the brand's own logo, guideline or kit; a website colour is
 only a hint for choosing between those, and the build rejects one used alone. Use
-`null` when no colour leads. An `exception` needs its reason in the file. The
+`null` when no colour leads. A source of kind `artwork` means no official file was
+found and the palette is read from the logo we ship; it can't set a main colour. White
+in LobeHub's definitions is its tile background, so the build never uses it as a main
+colour. An `exception` needs its reason in the file. The
 [colour-source audit](https://github.com/agenticdriver/provider-icons/tree/main/research/brand-colours)
 behind it is research, and changes nothing until reviewed.
 

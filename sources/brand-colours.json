@@ -2,6 +2,27 @@
   "purpose": "Main colours and palettes from each brand's own sources, approved in review. They replace the colours LobeHub records.",
   "rule": "A main colour must be in the brand's own logo, guideline or kit. A website colour only helps choose between those.",
   "brands": {
+    "aerostack": {
+      "primary": "#FCAB4A",
+      "palette": [
+        "#FCAB4A",
+        "#F88357"
+      ],
+      "reason": "Its logo runs from amber to coral. Its website names this amber as the brand colour.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://aerostack.dev/aerostack_logo.png",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#FCAB4A",
+            "#F88357"
+          ],
+          "evidence": "exact pixels of the image: #FCAB4A 28.0%, #F88357 0.6%",
+          "sha256": "7cb3a1b652bb868986873a1d9ba8fd390519ecfe920d16c303b05682ae3ad496"
+        }
+      ]
+    },
     "agno": {
       "primary": "#FF4017",
       "palette": [
@@ -53,6 +74,27 @@
             "#FF4017"
           ],
           "evidence": "contains #FF4017: “--brand:#ff4017”"
+        }
+      ]
+    },
+    "ai302": {
+      "primary": "#8E47F0",
+      "palette": [
+        "#8E47F0",
+        "#3F3FAA"
+      ],
+      "reason": "The purple in its own logo file; ours (#8E47FF) was slightly off.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://302.ai/img/logo-horizontal-dark.png",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#8E47F0",
+            "#3F3FAA"
+          ],
+          "evidence": "exact pixels of the image: #8E47F0 41.3%, #3F3FAA 9.5%",
+          "sha256": "c37ab0870cbfdbe9016f627d6bf0bc6a86b26849ac356236c54148a51fe4301f"
         }
       ]
     },
@@ -119,6 +161,57 @@
             "#0049DF"
           ],
           "evidence": "contains #2563EB, #0049DF: “--ah-primary: #2563eb”"
+        }
+      ]
+    },
+    "aimass": {
+      "primary": "#004098",
+      "palette": [
+        "#004098",
+        "#D80C18"
+      ],
+      "reason": "White was only a tile background. Blue leads its logo, with a red accent.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.zidongtaichu.com/web/logo-color.svg?v=20251113c",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#004098",
+            "#D80C18"
+          ],
+          "evidence": "contains #004098, #D80C18"
+        }
+      ]
+    },
+    "aistudio": {
+      "primary": "#3186FF",
+      "palette": [
+        "#3186FF",
+        "#00B95C"
+      ],
+      "reason": "Black was only a tile background. Blue leads its current icon and is the one colour in its header logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.gstatic.com/images/branding/productlogos/ai_studio/v1/web-512dp/logo_ai_studio_color_1x_web_512dp.png",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#3186FF",
+            "#00B95C"
+          ],
+          "evidence": "exact pixels of the image: #3186FF 27.2%, #00B95C 9.0%",
+          "sha256": "fce776642fe351843afa508ff5391b5f395eb2346207b0c712837fda72798854"
+        },
+        {
+          "kind": "logo",
+          "url": "https://www.gstatic.com/aistudio-static/vibe_code/Google_AIS_Product_Lockup_RGB_White.svg",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#3186FF"
+          ],
+          "evidence": "contains #3186FF",
+          "sha256": "ee9335929c234c0e50c64f9e781c8bc76797baa085db20e07115f55c0fef450b"
         }
       ]
     },
@@ -241,6 +334,26 @@
         }
       ]
     },
+    "aws": {
+      "primary": "#FF9900",
+      "palette": [
+        "#FF9900",
+        "#232F3E"
+      ],
+      "reason": "Its guideline names Amazon Orange for the smile and Squid Ink for the letters. #222F3E was a mistyped Squid Ink.",
+      "sources": [
+        {
+          "kind": "guideline",
+          "url": "https://www.amazonaws.cn/en/trademark-guidelines/",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#FF9900",
+            "#232F3E"
+          ],
+          "evidence": "contains #FF9900, #232F3E"
+        }
+      ]
+    },
     "azure": {
       "primary": "#0078D4",
       "palette": [
@@ -274,6 +387,28 @@
             "#2892DF"
           ],
           "evidence": "contains #0078D4, #114A8B, #0669BC, #3CCBF4, #2892DF: “Azure A icon”"
+        }
+      ]
+    },
+    "azureai": {
+      "primary": null,
+      "palette": [
+        "#1171ED",
+        "#F131A5",
+        "#712575"
+      ],
+      "reason": "Black was only a tile background. Microsoft's icon mixes blue, pink and purple, and none leads.",
+      "sources": [
+        {
+          "kind": "artwork",
+          "url": "https://icons.lobehub.com/components/azure-ai",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#1171ED",
+            "#F131A5",
+            "#712575"
+          ],
+          "evidence": "painted in azureai-color.svg, the logo this library ships"
         }
       ]
     },
@@ -331,6 +466,26 @@
             "#33C19E"
           ],
           "evidence": "contains #33C19E"
+        }
+      ]
+    },
+    "celestoai": {
+      "primary": null,
+      "palette": [
+        "#FD2A26",
+        "#FFBE46"
+      ],
+      "reason": "Black was only a tile background. The star runs from red to amber, and neither leads.",
+      "sources": [
+        {
+          "kind": "artwork",
+          "url": "https://icons.lobehub.com/components/celesto-ai",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#FD2A26",
+            "#FFBE46"
+          ],
+          "evidence": "painted in celestoai-color.svg, the logo this library ships"
         }
       ]
     },
@@ -477,6 +632,29 @@
         }
       ]
     },
+    "codebuddy": {
+      "primary": "#6C4DFF",
+      "palette": [
+        "#6C4DFF",
+        "#32E6B9",
+        "#583ED3"
+      ],
+      "reason": "Our violet is right; its own logo file adds the exact green and darker violet.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://codebuddy-1328495429.cos.accelerate.myqcloud.com/web/ide/logo.svg",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#6C4DFF",
+            "#32E6B9",
+            "#583ED3"
+          ],
+          "evidence": "contains #6C4DFF, #32E6B9, #583ED3",
+          "sha256": "149baa45b9f9370c15f20d599afe381aa138e4fc13acf503f435c571ac93ecf5"
+        }
+      ]
+    },
     "coderabbit": {
       "primary": "#FF570A",
       "palette": [
@@ -529,6 +707,28 @@
             "#FF570A"
           ],
           "evidence": "contains #FF570A"
+        }
+      ]
+    },
+    "codex": {
+      "primary": null,
+      "palette": [
+        "#B1A7FF",
+        "#7A9DFF",
+        "#3941FF"
+      ],
+      "reason": "White was only a tile background. The cloud runs from lavender to blue. OpenAI's own downloads hold only a black and a white wordmark, so these come from the artwork.",
+      "sources": [
+        {
+          "kind": "artwork",
+          "url": "https://icons.lobehub.com/components/codex",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#B1A7FF",
+            "#7A9DFF",
+            "#3941FF"
+          ],
+          "evidence": "painted in codex-color.svg, the logo this library ships"
         }
       ]
     },
@@ -798,6 +998,71 @@
         }
       ]
     },
+    "crewai": {
+      "primary": null,
+      "palette": [],
+      "reason": "White was only a tile background. Its current icon is black and white.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://crewai.com/favicon.ico",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#000000",
+            "#FFFFFF"
+          ],
+          "evidence": "exact pixels of the image: #000000 41.9%, #FFFFFF 37.6%",
+          "sha256": "06d296767bd6a2acbf5aa4b1dafd318fc08762da6b0ee842eb2f05cf426cd2e9"
+        }
+      ]
+    },
+    "crossmodel": {
+      "primary": null,
+      "palette": [
+        "#7C3AED",
+        "#06B6D4"
+      ],
+      "reason": "Its icon runs from violet to cyan, and neither leads.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.crossmodel.ai/icon.svg",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#7C3AED",
+            "#06B6D4"
+          ],
+          "evidence": "contains #7C3AED, #06B6D4",
+          "sha256": "c1053d3e56d77c810543833937bf8fca8104f9ec8f5150ece58b091754de35dd"
+        }
+      ]
+    },
+    "dalle": {
+      "primary": null,
+      "palette": [
+        "#FFFF67",
+        "#43FFFF",
+        "#51DA4B",
+        "#FF6E3D",
+        "#3C46FF"
+      ],
+      "reason": "Black was only a tile background. The mark is five coloured squares. OpenAI has retired its page, so these come from the artwork.",
+      "sources": [
+        {
+          "kind": "artwork",
+          "url": "https://icons.lobehub.com/components/dalle",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#FFFF67",
+            "#43FFFF",
+            "#51DA4B",
+            "#FF6E3D",
+            "#3C46FF"
+          ],
+          "evidence": "painted in dalle-color.svg, the logo this library ships"
+        }
+      ]
+    },
     "deepagents": {
       "primary": "#7FC8FF",
       "palette": [
@@ -835,6 +1100,25 @@
             "#161F34"
           ],
           "evidence": "contains #7FC8FF, #161F34"
+        }
+      ]
+    },
+    "deepai": {
+      "primary": "#0E0638",
+      "palette": [
+        "#0E0638"
+      ],
+      "reason": "White was only a tile background. The dolphin is dark navy.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://deepai.org/static/images/favicon.ico",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#0E0638"
+          ],
+          "evidence": "exact pixels of the image: #0E0638 11.8%",
+          "sha256": "651909f306e13781f05e78037c88cc0533f282af73833acd67b4f102849e9378"
         }
       ]
     },
@@ -938,6 +1222,28 @@
             "#5468FF"
           ],
           "evidence": "contains #5468FF"
+        }
+      ]
+    },
+    "doubao": {
+      "primary": null,
+      "palette": [
+        "#1E37FC",
+        "#A569FF",
+        "#37E1BE"
+      ],
+      "reason": "White was only a tile background. The mark is blue, violet and mint, and none leads. No official file of this mark was found, so these come from the artwork.",
+      "sources": [
+        {
+          "kind": "artwork",
+          "url": "https://icons.lobehub.com/components/doubao",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#1E37FC",
+            "#A569FF",
+            "#37E1BE"
+          ],
+          "evidence": "painted in doubao-color.svg, the logo this library ships"
         }
       ]
     },
@@ -1109,6 +1415,39 @@
         }
       ]
     },
+    "freebuff": {
+      "primary": "#3A4C2F",
+      "palette": [
+        "#3A4C2F",
+        "#F7FFEF",
+        "#DDE6D3"
+      ],
+      "reason": "Dark green mark on a pale green tile.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://freebuff.com/favicon/apple-touch-icon.png?v=2026-11-15",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#3A4C2F",
+            "#F7FFEF"
+          ],
+          "evidence": "exact pixels of the image: #3A4C2F 16.3%, #F7FFEF 83.1%",
+          "sha256": "d6b764732e2d3fcba0a58d824d03e05e5d22620f6b880bdccc153cfc9f735213"
+        },
+        {
+          "kind": "artwork",
+          "url": "https://freebuff.com/",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#3A4C2F",
+            "#F7FFEF",
+            "#DDE6D3"
+          ],
+          "evidence": "painted in freebuff-color.svg, the logo this library ships"
+        }
+      ]
+    },
     "friendli": {
       "primary": "#2A62DB",
       "palette": [
@@ -1277,6 +1616,75 @@
         }
       ]
     },
+    "gmicloud": {
+      "primary": "#000000",
+      "palette": [
+        "#000000"
+      ],
+      "reason": "Its icon is pure black and white.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://docs.gmicloud.ai/mintlify-assets/_mintlify/favicons/gmicloud/3Gg7T0A9Kt6Sj64N/_generated/favicon/android-chrome-192x192.png",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#000000",
+            "#FFFFFF"
+          ],
+          "evidence": "exact pixels of the image: #000000 88.1%, #FFFFFF 7.3%",
+          "sha256": "2fa0dd402a365293b1320025c108cbf078e1cdbd473843e88533f901ca9cd856"
+        }
+      ]
+    },
+    "google": {
+      "primary": null,
+      "palette": [
+        "#4285F4",
+        "#EA4335",
+        "#FBBC05",
+        "#34A853"
+      ],
+      "reason": "White was only a tile background. The logo has four equal colours.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.gstatic.com/marketing-cms/assets/images/f5/d3/a7f9db7045429cb6dc6be56bdcbe/google-logo-about.svg",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#4285F4",
+            "#EA4335",
+            "#FBBC05",
+            "#34A853"
+          ],
+          "evidence": "contains #4285F4, #EA4335, #FBBC05, #34A853",
+          "sha256": "bdb236efdac2abeedf65d27a56bb4492f3b45bc8c3cb5cde05f58e8ce8cf1211"
+        }
+      ]
+    },
+    "googlecloud": {
+      "primary": null,
+      "palette": [
+        "#4285F4",
+        "#EA4335",
+        "#FBBC05",
+        "#34A853"
+      ],
+      "reason": "White was only a tile background. These are the four colours of the logo we ship; Google's newest version uses brighter ones and should replace logo and colours together.",
+      "sources": [
+        {
+          "kind": "artwork",
+          "url": "https://icons.lobehub.com/components/google-cloud",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#4285F4",
+            "#EA4335",
+            "#FBBC05",
+            "#34A853"
+          ],
+          "evidence": "painted in googlecloud-color.svg, the logo this library ships"
+        }
+      ]
+    },
     "gradio": {
       "primary": "#F97700",
       "palette": [
@@ -1365,6 +1773,25 @@
             "#7264F4"
           ],
           "evidence": "the inline logo contains #FFD400, #FF891F, #E4659A, #DB2ED7, #7264F4"
+        }
+      ]
+    },
+    "haiper": {
+      "primary": "#7B61FF",
+      "palette": [
+        "#7B61FF"
+      ],
+      "reason": "The violet of its own icon, and the colour its docs name as primary.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://docs.haiper.ai/mintlify-assets/_mintlify/favicons/haiper/q5f32oe80nESDSC9/_generated/favicon/android-chrome-192x192.png",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#7B61FF"
+          ],
+          "evidence": "exact pixels of the image: #7B61FF 79.6%",
+          "sha256": "b566e156a6b216153a3420d8f3702e263d66d4b5de588b10769fe15dadbc8826"
         }
       ]
     },
@@ -1481,6 +1908,49 @@
         }
       ]
     },
+    "hyper": {
+      "primary": null,
+      "palette": [
+        "#FF74FF",
+        "#743BDD"
+      ],
+      "reason": "Its gem runs from pink to violet, and neither leads.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://hyper.charm.land/app/assets/icon-192-BRwuutqA.png",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#FF74FF",
+            "#743BDD"
+          ],
+          "evidence": "exact pixels of the image: #FF74FF 2.7%, #743BDD 1.7%",
+          "sha256": "c52c3e19d67e1ca3dabc691b01e3391d63c1891fa3f5ee49cd92c325433c9eca"
+        }
+      ]
+    },
+    "ibmbob": {
+      "primary": null,
+      "palette": [
+        "#A16EFB",
+        "#0E61FA",
+        "#001D6C"
+      ],
+      "reason": "Its icon mixes purple and blue, and neither leads.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://bob.ibm.com/icon.svg?v=1",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#A16EFB",
+            "#0E61FA",
+            "#001D6C"
+          ],
+          "evidence": "contains #A16EFB, #0E61FA, #001D6C"
+        }
+      ]
+    },
     "inceptron": {
       "primary": "#1D1D9E",
       "palette": [
@@ -1581,6 +2051,51 @@
             "#858599"
           ],
           "evidence": "contains #858599"
+        }
+      ]
+    },
+    "jetbrains-ai-assistant": {
+      "primary": null,
+      "palette": [
+        "#955AE0",
+        "#4D67F0"
+      ],
+      "reason": "Its icon runs from purple to blue, and neither leads.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://resources.jetbrains.com/storage/logos/web/ai/ai.svg",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#955AE0",
+            "#4D67F0"
+          ],
+          "evidence": "contains #955AE0, #4D67F0",
+          "sha256": "6a93125f534c084cb9d85c4e02c8cb31505378840f831fd94df07b029fd5b217"
+        }
+      ]
+    },
+    "jimeng": {
+      "primary": null,
+      "palette": [
+        "#27B2F0",
+        "#30F5FE",
+        "#FBC610",
+        "#FD9C22"
+      ],
+      "reason": "Black was only a tile background. The star is cyan and blue with an orange tip. Its site shows it only as pictures, so these come from the artwork.",
+      "sources": [
+        {
+          "kind": "artwork",
+          "url": "https://icons.lobehub.com/components/jimeng",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#27B2F0",
+            "#30F5FE",
+            "#FBC610",
+            "#FD9C22"
+          ],
+          "evidence": "painted in jimeng-color.svg, the logo this library ships"
         }
       ]
     },
@@ -2358,6 +2873,45 @@
         }
       ]
     },
+    "metaai": {
+      "primary": null,
+      "palette": [
+        "#3235FF",
+        "#AA63FF",
+        "#EC35FF",
+        "#F277FF"
+      ],
+      "reason": "Black was only a tile background. The ring runs from blue through violet to pink.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.meta.ai/images/meta-ai-orbit-logo-gradient-3d_light.svg",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#3235FF",
+            "#AA63FF",
+            "#EC35FF",
+            "#F277FF"
+          ],
+          "evidence": "contains #3235FF, #AA63FF, #EC35FF, #F277FF",
+          "sha256": "80612133d7ccfd51cbdcd4e1625a7f0df642a5b1465deddfa8ec7c2969dcf6e8"
+        }
+      ]
+    },
+    "midjourney": {
+      "primary": null,
+      "palette": [],
+      "reason": "White was only a tile background. The boat is a plain ink drawing with no brand colour.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.midjourney.com/",
+          "retrieved": "2026-12-28",
+          "colours": [],
+          "evidence": "its icon and header logo use no colour"
+        }
+      ]
+    },
     "minimax": {
       "primary": "#F23F5D",
       "palette": [
@@ -2499,6 +3053,37 @@
         }
       ]
     },
+    "nanogpt": {
+      "primary": null,
+      "palette": [
+        "#015A9E",
+        "#11E9BB"
+      ],
+      "reason": "Its brand page describes the mark as moving from deep blue into aqua.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://nano-gpt.com/logo/Nano-gptFilled.svg",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#015A9E",
+            "#11E9BB"
+          ],
+          "evidence": "contains #015A9E, #11E9BB",
+          "sha256": "fcf09556b55e009b3ff1e666b80bd076300d4d3e4435ef801528e9137fa6671d"
+        },
+        {
+          "kind": "guideline",
+          "url": "https://nano-gpt.com/brand",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#015A9E",
+            "#11E9BB"
+          ],
+          "evidence": "contains #015A9E, #11E9BB"
+        }
+      ]
+    },
     "nebius": {
       "primary": "#E0FF4F",
       "palette": [
@@ -2610,6 +3195,31 @@
             "#9C7FFF"
           ],
           "evidence": "contains #FF8AB6, #FA76C8, #CF80FA, #32E7EA, #43BEFF, #9B6FFF, #64DCFF, #9C7FFF"
+        }
+      ]
+    },
+    "notebooklm": {
+      "primary": "#3186FF",
+      "palette": [
+        "#3186FF",
+        "#4FA0FF",
+        "#76BBFF",
+        "#A9A8FF"
+      ],
+      "reason": "White was only a tile background. Blue is the outer arch and its website's accent.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://notebook.google/assets/favicons/light_mode/favicon.svg",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#3186FF",
+            "#4FA0FF",
+            "#76BBFF",
+            "#A9A8FF"
+          ],
+          "evidence": "contains #3186FF, #4FA0FF, #76BBFF, #A9A8FF",
+          "sha256": "0e369abeda7894c1d9762e9ae709c07d9007574ecc439fff95c675f9a7adf563"
         }
       ]
     },
@@ -3077,6 +3687,48 @@
         }
       ]
     },
+    "qwencloud": {
+      "primary": null,
+      "palette": [
+        "#4F21FF",
+        "#D75BFE"
+      ],
+      "reason": "Its mark runs from violet to pink, and neither leads.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://docs.qwencloud.com/logo/light.svg",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#4F21FF",
+            "#D75BFE"
+          ],
+          "evidence": "contains #4F21FF, #D75BFE",
+          "sha256": "6eb05b29b1564488e6f53534018804399e70ba3c0a097373dc4ca5b6ad732297"
+        }
+      ]
+    },
+    "raft": {
+      "primary": "#FFD440",
+      "palette": [
+        "#FFD440",
+        "#000000"
+      ],
+      "reason": "Yellow tile with a black mark.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://raft.build/apple-touch-icon.png?v=20260511",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#FFD440",
+            "#000000"
+          ],
+          "evidence": "exact pixels of the image: #FFD440 51.4%, #000000 24.3%",
+          "sha256": "7b645494cb372c3e67a823136d9a4eb907d9b6f9c47130ff9d0561796ec26a69"
+        }
+      ]
+    },
     "railway": {
       "primary": null,
       "palette": [],
@@ -3410,6 +4062,30 @@
         }
       ]
     },
+    "submodel": {
+      "primary": null,
+      "palette": [
+        "#673CFF",
+        "#3171F5",
+        "#0ED1FC",
+        "#E560FC"
+      ],
+      "reason": "White was only a tile background. The mark blends violet, blue, cyan and pink. Its site shows it only as a picture, so these come from the artwork.",
+      "sources": [
+        {
+          "kind": "artwork",
+          "url": "https://icons.lobehub.com/components/sub-model",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#673CFF",
+            "#3171F5",
+            "#0ED1FC",
+            "#E560FC"
+          ],
+          "evidence": "painted in submodel-color.svg, the logo this library ships"
+        }
+      ]
+    },
     "sync": {
       "primary": null,
       "palette": [],
@@ -3424,6 +4100,25 @@
             "#FFFFFF"
           ],
           "evidence": "the logo’s ink: #000000, #FFFFFF"
+        }
+      ]
+    },
+    "t3chat": {
+      "primary": "#CA0277",
+      "palette": [
+        "#CA0277"
+      ],
+      "reason": "The magenta of its own wordmark.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://web.archive.org/web/20250318222332id_/https://t3.chat/images/demo_wordmark.svg",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#CA0277"
+          ],
+          "evidence": "contains #CA0277",
+          "sha256": "f879002eabbca46a6041e8dd3416b765c09c19021752445e044a14d4b7927fc7"
         }
       ]
     },
@@ -3623,6 +4318,44 @@
         }
       ]
     },
+    "udio": {
+      "primary": "#E30B5E",
+      "palette": [
+        "#E30B5E"
+      ],
+      "reason": "The exact pink in its logo file; ours (#E30A5D) was one step off.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.udio.com/_next/static/immutable/media/logo-white-accent-beta.3btbr1da3x8xc.svg",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#E30B5E"
+          ],
+          "evidence": "contains #E30B5E",
+          "sha256": "b06d7ccf342b9949348ab04e60249ff2cf8fcd1bfe10b50b9cd3edabf16e4356"
+        }
+      ]
+    },
+    "unsloth": {
+      "primary": "#14B789",
+      "palette": [
+        "#14B789"
+      ],
+      "reason": "The exact green in its logo file; ours (#16B88A) was slightly off.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20only.png",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#14B789"
+          ],
+          "evidence": "exact pixels of the image: #14B789 1.8%",
+          "sha256": "368c8b50082367633865450ff53aa4ffa14a63c419230c915c7c22003e22b8ce"
+        }
+      ]
+    },
     "upstage": {
       "primary": "#805CFB",
       "palette": [
@@ -3788,6 +4521,69 @@
         }
       ]
     },
+    "xkiro": {
+      "primary": null,
+      "palette": [
+        "#4ADE80",
+        "#16A34A"
+      ],
+      "reason": "Its mark runs from light to dark green, and neither leads.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://xkiro.com/images/logo/v2/xkiro-icon-color-small.svg",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#4ADE80",
+            "#16A34A"
+          ],
+          "evidence": "contains #4ADE80, #16A34A",
+          "sha256": "493a53bbf5f17bf03e7d5ef35e31a0b92065b8df3bb49a7f0d73314340d02e86"
+        }
+      ]
+    },
+    "xpay": {
+      "primary": "#0F1C4D",
+      "palette": [
+        "#0F1C4D",
+        "#FFB400"
+      ],
+      "reason": "Its logo is navy with a gold star.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.xpay.sh/logo/logo-full.png",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#0F1C4D",
+            "#FFB400"
+          ],
+          "evidence": "exact pixels of the image: #0F1C4D 87.0%, #FFB400 13.0%",
+          "sha256": "429500c92675ecbb58588f359c42e1e2ea80fef32a43bfa9029722df4323075d"
+        }
+      ]
+    },
+    "xuanyuan": {
+      "primary": null,
+      "palette": [
+        "#3C96E6",
+        "#FA5A4B"
+      ],
+      "reason": "White was only a tile background. The mark is half blue, half red.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://plusjrmallstatic.bj.bcebos.com/wfe/official-website/logo1.png",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#3C96E6",
+            "#FA5A4B"
+          ],
+          "evidence": "exact pixels of the image: #3C96E6 19.1%, #FA5A4B 35.2%",
+          "sha256": "b990e870167da6d858d64e15073105cb8eb9b41615cffa364cfa8c3111bcf011"
+        }
+      ]
+    },
     "yandex": {
       "primary": "#FC3F1D",
       "palette": [
@@ -3803,6 +4599,25 @@
             "#FC3F1D"
           ],
           "evidence": "contains #FC3F1D: “official sign-in button design: red circle, white letter”"
+        }
+      ]
+    },
+    "yuanbao": {
+      "primary": "#00CC70",
+      "palette": [
+        "#00CC70"
+      ],
+      "reason": "White was only a tile background. The green of its own icon.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://static.yuanbao.tencent.com/m/yuanbao-web/favicon_new@32.png",
+          "retrieved": "2026-12-28",
+          "colours": [
+            "#00CC70"
+          ],
+          "evidence": "exact pixels of the image: #00CC70 58.7%",
+          "sha256": "43bdb989125d45e484520a98a50c6def611a0242d0f381c2ec6a9092c7b264d8"
         }
       ]
     },

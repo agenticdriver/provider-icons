@@ -203,6 +203,8 @@ def colour_theme(content):
         return '#'+value.upper()
     primary = hex(values['COLOR_PRIMARY'])
     palette = list(dict.fromkeys([primary, *(hex(value) for value in values.values())]))
+    # White there is the tile LobeHub draws the logo on, never the brand's main colour.
+    if primary == '#FFFFFF': return {'colourTheme': palette[1:]}
     return {'primaryColour': primary, 'colourTheme': palette}
 
 def colour_themes():

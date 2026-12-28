@@ -97,7 +97,7 @@ const img=(svg,ink,cls,alt='')=>el('img',{src:uri(svg,ink),className:cls,alt});
 const pair=(svg,black='#000',white='#fff',theme)=>el('div',{className:'pair'},...[['l',black],['d',white]].filter(([k])=>!theme||k===theme[0]).map(([k,ink])=>el('div',{className:'show '+k},img(svg,ink,'big'),img(svg,ink,'small'))));
 const fig=(caption,...body)=>el('figure',{},el('figcaption',{},caption),...body);
 const none=text=>el('div',{className:'pair none'},text);
-let view='release',current=data.release.find(i=>state(i)===null)??items[0],timer;
+let view='release',current=(location.hash==='#potential'&&(data.potential.find(i=>state(i)===null)??data.potential[0]))||(data.release.find(i=>state(i)===null)??items[0]),timer;
 const post=url=>fetch(url,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(decisions)}).then(async r=>{if(!r.ok)throw Error(await r.text());return r.text()});
 const save=()=>{clearTimeout(timer);timer=setTimeout(()=>post('/save').catch(()=>$('#count').textContent='Not saved: the review server has stopped. Use Finish review, then Copy summary.'),250)};
 function set(parts,value){const same=parts.every(p=>choice(p)===value);for(const p of parts)same?delete decisions.parts[p.key]:decisions.parts[p.key]={choice:value,hash:p.hash};list();detail(true);save();value==='accept'&&state(current)?moveOn():stay()}
@@ -152,7 +152,7 @@ function part(i,p){
     for(const s of p.sources??[])if(s.original)cmp.append(fig('The brand’s own file: '+s.label.toLowerCase(),pair(s.original)));
   }else if(!p.changed)cmp.append(fig('Now',pair(p.after,undefined,undefined,p.theme)));
   else{cmp.append(fig('Before',p.before?pair(p.before):none('No earlier version')),fig('After',p.after?pair(p.after,undefined,undefined,p.theme):none('Removed')));
-    for(const s of p.sources??[])if(s.original)cmp.append(fig('The brand’s original file',pair(s.original,undefined,undefined,p.theme)))}
+    for(const s of p.sources??[])if(s.original)cmp.append(fig(s.caption??'The brand’s original file',pair(s.original,undefined,undefined,p.theme)))}
   return el('section',{className:wide?'wide':''},head,cmp,p.changed?el('div',{className:'src'},...(p.sources??[]).map(source),old?el('div',{},el('dl',{},el('dt',{},'Old version'),el('dd',{},`${old.owner}: `,el('a',{href:old.url,target:'_blank',rel:'noreferrer noopener'},old.url)),el('dt',{},'Old logo'),el('dd',{},el('span',{className:old.fate.startsWith('NOT')?'meh':''},old.fate[0].toUpperCase()+old.fate.slice(1))))):''):'');
 }
 function detail(keep){

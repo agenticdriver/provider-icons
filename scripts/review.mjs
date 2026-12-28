@@ -235,7 +235,7 @@ function potentialItems(tree) {
     const parts = [...roles].map(([file, role]) => {
       const before = shipped.has(file) ? tree.read(file) : undefined;
       const value = files[file];
-      return {key: `potential:${file}`, file, role, before, after: value?.svg ?? before, changed: Boolean(value),
+      return {key: `potential:${file}`, file, role, theme: value?.theme, before, after: value?.svg ?? before, changed: Boolean(value),
         hash: hash(value?.svg ?? before), sources: value?.sources ?? []};
     });
     if (proposed) parts.push({key: `potential:${id}:${COLOURS}`, role: 'Colours', changed: true, before: entry && colours(entry),

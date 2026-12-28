@@ -1,0 +1,30 @@
+name: Remove an icon
+description: Ask for your brand to be taken out.
+title: "Remove it: "
+body:
+  - type: input
+    id: icon
+    attributes:
+      label: Icon
+      placeholder: Ideogram
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason
+  - type: input
+    id: contact
+    attributes:
+      label: Work email
+      description: Requests are public, so use an address you are happy to show. It should be at the brand's own domain.
+      placeholder: brand@example.com
+    validations:
+      required: true
+  - type: checkboxes
+    id: authority
+    attributes:
+      label: Your connection
+      options:
+        - label: I can speak for this brand
+          required: true

@@ -1,0 +1,37 @@
+name: Change an icon's colours
+description: Correct a brand's main colour or palette.
+title: "Colours: "
+body:
+  - type: input
+    id: icon
+    attributes:
+      label: Icon
+      placeholder: Ideogram
+    validations:
+      required: true
+  - type: input
+    id: main
+    attributes:
+      label: Main colour
+      placeholder: "#232425"
+    validations:
+      required: true
+  - type: textarea
+    id: palette
+    attributes:
+      label: Other colours
+      description: What each one is for, if you know.
+  - type: input
+    id: source
+    attributes:
+      label: Official source
+      description: A brand page, press kit or file on the brand's own website. We check every change against it.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Work email
+      description: Requests are public, so use an address you are happy to show. Only needed if you work for the brand.
+      placeholder: brand@example.com

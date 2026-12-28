@@ -1,0 +1,29 @@
+name: Something else about an icon
+description: Anything the other forms do not cover.
+title: "Something else: "
+body:
+  - type: input
+    id: icon
+    attributes:
+      label: Icon
+      placeholder: Ideogram
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should change?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source
+      description: If there is one, a page or file on the brand's own website.
+      placeholder: https://
+  - type: input
+    id: contact
+    attributes:
+      label: Work email
+      description: Requests are public, so use an address you are happy to show. Only needed if you work for the brand.
+      placeholder: brand@example.com

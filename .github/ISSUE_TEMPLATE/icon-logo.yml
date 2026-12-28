@@ -1,0 +1,32 @@
+name: Change an icon's logo
+description: Replace a logo that is wrong or out of date.
+title: "Logo: "
+body:
+  - type: input
+    id: icon
+    attributes:
+      label: Icon
+      placeholder: Ideogram
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should it be?
+      description: Drop logo files here, zipped if they are SVGs.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source
+      description: A brand page, press kit or file on the brand's own website. We check every change against it.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Work email
+      description: Requests are public, so use an address you are happy to show. Only needed if you work for the brand.
+      placeholder: brand@example.com

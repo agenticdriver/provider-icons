@@ -1,0 +1,31 @@
+name: Change an icon's name
+description: Correct how a brand's name is written.
+title: "Name: "
+body:
+  - type: input
+    id: icon
+    attributes:
+      label: Icon
+      placeholder: Ideogram
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Correct name
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source
+      description: A brand page, press kit or file on the brand's own website. We check every change against it.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: Work email
+      description: Requests are public, so use an address you are happy to show. Only needed if you work for the brand.
+      placeholder: brand@example.com

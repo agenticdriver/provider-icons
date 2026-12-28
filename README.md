@@ -92,6 +92,7 @@ Agents can read the [usage guide](https://agenticdriver.dev/icons/skill.md) or
 | [Changelog](CHANGELOG.md) | Release notes and migration guidance |
 | [Contributing](CONTRIBUTING.md) | Development, source updates and verification |
 | [Releasing](docs/releasing.md) | Tested archives, npm trusted publishing and distribution |
+| [Request a change](https://github.com/agenticdriver/provider-icons/issues/new?template=icon-change.yml) | Correct your brand's logo, colours or name, or have it removed |
 | [Upstream contributions](docs/lobehub-pull-requests.md) | Reviewed LobeHub pull requests and artwork omissions |
 
 ## Credits and license

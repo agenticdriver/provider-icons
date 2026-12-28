@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {approve, artwork, changes, checkReviewed, choiceFor, compareSource, digest, oldLogoFate, summary} from '../scripts/review.mjs';
+import {approve, artwork, changes, checkReviewed, choiceFor, compareSource, digest, oldLogoFate, summary, proposedRole} from '../scripts/review.mjs';
 
 const catalogue = (icons, files) => ({icons, read: file => files[file]});
 const icon = (name, id, extra = {}) => ({name, monochrome: `${id}.svg`, alternatives: [id], colourTheme: [], ...extra});
@@ -71,4 +71,12 @@ test('the summary gives every decision with its source and flags unofficial or c
   const colours = {id: 'c', name: 'C', kind: 'Potential changes', parts: [{key: 'potential:c:colours', changed: true, hash: 'x', before: null, after: {primary: '#FF0000'},
     sources: [{label: 'Brand guideline', url: 'https://c.example/brand', evidence: 'names #FF0000 as primary', retrieved: '2026-12-22'}]}]};
   assert.match(summary({title: 'T', release: [], potential: [colours]}, {}), /Brand guideline: https:\/\/c\.example\/brand \(names #FF0000 as primary; found 2026-12-22\)/);
+});
+
+test('a proposed file is named by what it is', () => {
+  assert.equal(proposedRole('a', 'a.svg'), 'Icon');
+  assert.equal(proposedRole('a', 'a-color-dark.svg'), 'Icon, colour for dark backgrounds');
+  assert.equal(proposedRole('a', 'a-text.svg'), 'Wordmark');
+  assert.equal(proposedRole('a', 'a-text-color.svg'), 'Wordmark, colour');
+  assert.equal(proposedRole('a', 'a-brand.svg'), 'a-brand.svg');
 });

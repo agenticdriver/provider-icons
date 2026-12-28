@@ -218,6 +218,13 @@ function releaseItems(before, after) {
   return items;
 }
 
+/** What a file of an icon that is not in the package yet will be, from its name. */
+export function proposedRole(id, file) {
+  const [, text, color, theme] = file.slice(id.length).match(/^(-text)?(-color)?(?:-(light|dark))?\.svg$/) ?? [];
+  if (text === undefined && color === undefined && file !== `${id}.svg`) return file;
+  return `${text ? 'Wordmark' : 'Icon'}${color ? ', colour' : ''}${theme ? ` for ${theme} backgrounds` : ''}`;
+}
+
 const linked = (id, entry, tree, changed = new Set()) => (entry?.alternatives ?? []).filter(other => other !== id).map(other => ({
   id: other, name: tree.icons[other].name, changed: changed.has(other),
   files: iconFiles(tree.icons[other]).map(({file, role}) => ({file, role, svg: tree.read(file)})),
@@ -231,7 +238,7 @@ function potentialItems(tree) {
     const entry = tree.icons[id];
     const roles = new Map((entry ? iconFiles(entry) : []).map(value => [value.file, value.role]));
     const shipped = new Set(roles.keys());
-    for (const file of Object.keys(files)) if (!roles.has(file)) roles.set(file, file);
+    for (const file of Object.keys(files)) if (!roles.has(file)) roles.set(file, proposedRole(id, file));
     const parts = [...roles].map(([file, role]) => {
       const before = shipped.has(file) ? tree.read(file) : undefined;
       const value = files[file];

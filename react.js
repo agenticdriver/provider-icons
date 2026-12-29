@@ -290,6 +290,7 @@ export {LongCat} from './react/longcat.js';
 export {Lovable} from './react/lovable.js';
 export {Lovart} from './react/lovart.js';
 export {Luma} from './react/luma.js';
+export {Lumo} from './react/lumo.js';
 export {Lyceum} from './react/lyceum.js';
 export {Magic} from './react/magic.js';
 export {Magpie} from './react/magpie.js';

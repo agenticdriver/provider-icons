@@ -999,20 +999,21 @@
       ]
     },
     "crewai": {
-      "primary": null,
-      "palette": [],
-      "reason": "White was only a tile background. Its current icon is black and white.",
+      "primary": "#461816",
+      "palette": [
+        "#461816"
+      ],
+      "reason": "Its logo is maroon, as on its GitHub page; the browser icon is only a black and white copy.",
       "sources": [
         {
           "kind": "logo",
-          "url": "https://crewai.com/favicon.ico",
-          "retrieved": "2026-12-28",
+          "url": "https://avatars.githubusercontent.com/u/170677839?s=200&v=4",
+          "retrieved": "2026-12-29",
           "colours": [
-            "#000000",
-            "#FFFFFF"
+            "#461816"
           ],
-          "evidence": "exact pixels of the image: #000000 41.9%, #FFFFFF 37.6%",
-          "sha256": "06d296767bd6a2acbf5aa4b1dafd318fc08762da6b0ee842eb2f05cf426cd2e9"
+          "evidence": "exact pixels of the image: #461816",
+          "sha256": "35fe2f435ca23ff2119eb79567210622805672bba439ece8b2a437e74c234d6c"
         }
       ]
     },
@@ -4521,27 +4522,6 @@
         }
       ]
     },
-    "xkiro": {
-      "primary": null,
-      "palette": [
-        "#4ADE80",
-        "#16A34A"
-      ],
-      "reason": "Its mark runs from light to dark green, and neither leads.",
-      "sources": [
-        {
-          "kind": "logo",
-          "url": "https://xkiro.com/images/logo/v2/xkiro-icon-color-small.svg",
-          "retrieved": "2026-12-28",
-          "colours": [
-            "#4ADE80",
-            "#16A34A"
-          ],
-          "evidence": "contains #4ADE80, #16A34A",
-          "sha256": "493a53bbf5f17bf03e7d5ef35e31a0b92065b8df3bb49a7f0d73314340d02e86"
-        }
-      ]
-    },
     "xpay": {
       "primary": "#0F1C4D",
       "palette": [
@@ -5720,6 +5700,28 @@
             "#0066FF",
             "#51B9FF",
             "#142149"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "lumo": {
+      "primary": "#6D4AFF",
+      "palette": [
+        "#6D4AFF",
+        "#4129A3",
+        "#FFAC2E"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://proton.me/lumo",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#6D4AFF",
+            "#4129A3",
+            "#FFAC2E"
           ],
           "evidence": "The colours in its own logo."
         }

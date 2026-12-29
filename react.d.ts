@@ -131,7 +131,7 @@ export const Coze: IconComponent & ProviderIconTheme & {Color: IconComponent; Av
 export const CrewAI: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; Brand: IconComponent; BrandColor: IconComponent; };
 export const Crof: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; };
 export const CrofAI: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; };
-export const CrossModel: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; };
+export const CrossModel: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const Crusoe: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const Cursor: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const CyberCut: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
@@ -232,7 +232,7 @@ export const HuaweiCloud: IconComponent & ProviderIconTheme & {Color: IconCompon
 export const Hubris: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const HuggingFace: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const Hunyuan: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
-export const Hyper: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; };
+export const Hyper: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const Hyperbolic: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const IBM: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const IBMBob: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; };
@@ -280,7 +280,7 @@ export const LeptonAI: IconComponent & ProviderIconTheme & {Color: IconComponent
 export const LGAI: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const Lightricks: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const Ling: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
-export const Linkup: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; };
+export const Linkup: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const Liquid: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const LiteLLM: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const LithosAI: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; };
@@ -301,6 +301,7 @@ export const LongCat: IconComponent & ProviderIconTheme & {Color: IconComponent;
 export const Lovable: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const Lovart: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const Luma: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
+export const Lumo: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const Lyceum: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const Magic: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const Magpie: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
@@ -522,7 +523,7 @@ export const XAI: IconComponent & ProviderIconTheme & {Color: IconComponent; Ava
 export const XAPI: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; };
 export const XiaomiMiMo: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const Xinference: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
-export const XKiro: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; };
+export const XKiro: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const Xpay: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const Xuanyuan: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const Yandex: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };

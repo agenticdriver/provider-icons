@@ -182,6 +182,9 @@
     "OpenAI": {
       "icons": ["openai", "codex", "dalle", "sora"]
     },
+    "Proton": {
+      "icons": ["proton", "lumo"]
+    },
     "Replit": {
       "icons": ["replit", "cline", "clinepass"],
       "sources": {

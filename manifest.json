@@ -2898,7 +2898,10 @@
         "CrewAI"
       ],
       "upstreamUrl": "https://icons.lobehub.com/components/crew-ai",
-      "colourTheme": [],
+      "primaryColour": "#461816",
+      "colourTheme": [
+        "#461816"
+      ],
       "color": "crewai-color.svg",
       "artworks": {
         "brand": {
@@ -2944,11 +2947,17 @@
       "searchTerms": [
         "CrossModel"
       ],
-      "upstreamUrl": "https://github.com/Finesssee/Win-CodexBar/blob/31b10ce42993d3be2f041e169e82ef174d24c7ec/apps/desktop-tauri/src/components/providers/icons/ProviderIcon-crossmodel.svg",
+      "upstreamUrl": "https://www.crossmodel.ai/",
       "colourTheme": [
         "#7C3AED",
         "#06B6D4"
-      ]
+      ],
+      "color": "crossmodel-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "crossmodel-text.svg"
+        }
+      }
     },
     "crusoe": {
       "name": "Crusoe",
@@ -5467,11 +5476,17 @@
       "searchTerms": [
         "Charm Hyper"
       ],
-      "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-hyper.svg",
+      "upstreamUrl": "https://hyper.charm.land/",
       "colourTheme": [
         "#FF74FF",
         "#743BDD"
-      ]
+      ],
+      "color": "hyper-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "hyper-text.svg"
+        }
+      }
     },
     "hyperbolic": {
       "name": "Hyperbolic",
@@ -6636,10 +6651,15 @@
       "searchTerms": [
         "Linkup"
       ],
-      "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-linkup.svg",
+      "upstreamUrl": "https://docs.linkup.so/",
       "colourTheme": [],
       "monochromeColours": {
         "black": "#212121"
+      },
+      "artworks": {
+        "text": {
+          "monochrome": "linkup-text.svg"
+        }
       }
     },
     "liquid": {
@@ -7087,6 +7107,32 @@
         }
       },
       "company": "Luma"
+    },
+    "lumo": {
+      "name": "Lumo",
+      "monochrome": "lumo.svg",
+      "alternatives": [
+        "proton",
+        "lumo"
+      ],
+      "searchTerms": [
+        "Lumo"
+      ],
+      "upstreamUrl": "https://proton.me/lumo",
+      "primaryColour": "#6D4AFF",
+      "colourTheme": [
+        "#6D4AFF",
+        "#4129A3",
+        "#FFAC2E"
+      ],
+      "color": "lumo-color.svg",
+      "artworks": {
+        "text": {
+          "color": "lumo-text-color.svg",
+          "monochrome": "lumo-text.svg"
+        }
+      },
+      "company": "Proton"
     },
     "lyceum": {
       "name": "Lyceum",
@@ -9314,7 +9360,8 @@
       "name": "Proton",
       "monochrome": "proton.svg",
       "alternatives": [
-        "proton"
+        "proton",
+        "lumo"
       ],
       "searchTerms": [
         "Proton"
@@ -9329,7 +9376,8 @@
         "text": {
           "monochrome": "proton-text.svg"
         }
-      }
+      },
+      "company": "Proton"
     },
     "prunaai": {
       "name": "PrunaAI",
@@ -12347,11 +12395,29 @@
       "searchTerms": [
         "xKiro"
       ],
-      "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-xkiro.svg",
+      "upstreamUrl": "https://xkiro.com/",
+      "primaryColour": "#16A34A",
       "colourTheme": [
-        "#4ADE80",
-        "#16A34A"
-      ]
+        "#16A34A",
+        "#0A0B0B",
+        "#4ADE80"
+      ],
+      "primaryColours": {
+        "light": "#16A34A",
+        "dark": "#4ADE80"
+      },
+      "colorThemes": {
+        "icon": {
+          "light": "xkiro-color.svg",
+          "dark": "xkiro-color-dark.svg"
+        }
+      },
+      "color": "xkiro-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "xkiro-text.svg"
+        }
+      }
     },
     "xpay": {
       "name": "xpay",

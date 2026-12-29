@@ -520,7 +520,7 @@ export const WorkBuddy: IconComponent & ProviderIconTheme & {Color: IconComponen
 export const WorkersAI: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const WorldRouter: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const XAI: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
-export const XAPI: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; };
+export const XAPI: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const XiaomiMiMo: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const Xinference: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };
 export const XKiro: IconComponent & ProviderIconTheme & {Color: IconComponent; Avatar: IconComponent; Text: IconComponent; TextColor: IconComponent; Combine: IconComponent; };

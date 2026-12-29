@@ -12,7 +12,8 @@
   Qdrant, Qualcomm, SAP, Scaleway and Vultr. Brands that never show their logo without
   its box or circle keep it.
 - Charm Hyper and xKiro now show their own logos, in one colour and in colour, with
-  wordmarks. CrossModel gains a colour icon and a wordmark, and Linkup a wordmark.
+  wordmarks. CrossModel gains a colour icon and a wordmark, and Linkup and X API a
+  wordmark.
 
 ## 1.3.0 — 2026-12-22
 

@@ -12331,10 +12331,15 @@
       "searchTerms": [
         "X API"
       ],
-      "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-xapi.svg",
+      "upstreamUrl": "https://docs.x.com/",
       "colourTheme": [],
       "monochromeColours": {
         "black": "#09090B"
+      },
+      "artworks": {
+        "text": {
+          "monochrome": "xapi-text.svg"
+        }
       },
       "company": "SpaceXAI"
     },

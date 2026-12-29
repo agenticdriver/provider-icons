@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Add packages for other languages and tools, with the same icons, IDs and version:
+  `provider-icons` for Python and for Rust, and `@agenticdriver/provider-icons-iconify`
+  for Vue, Svelte, Tailwind CSS and other Iconify tools.
 - Link every company's icons to one another as `alternatives`, including closed
   purchases such as GitHub (Microsoft), Cursor (SpaceXAI) and Replicate
   (Cloudflare). A new optional `company` field names the owner, and searching for

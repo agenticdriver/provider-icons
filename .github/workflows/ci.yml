@@ -14,6 +14,9 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  packages:
+    uses: ./.github/workflows/packages.yml
+
   check:
     name: Node ${{ matrix.node }} / Python ${{ matrix.python }}
     runs-on: ubuntu-latest

@@ -72,6 +72,9 @@ Source synchronization does not regenerate the compatibility baseline.
 | React | React 18.3.1 and React 19; packed server rendering is checked on both, with DOM/hydration tests on 19 |
 | TypeScript | TypeScript 5.9, strict mode and ESM/bundler resolution; declarations ship in the package |
 | Browser | ESM and ES2022 APIs; DOM helpers need an SVG-capable document. Chromium smoke checks supplement the automated DOM tests |
+| Python package | Python 3.11 to 3.15, no dependencies; compared with the JavaScript library on the oldest and newest |
+| Rust crate | Rust 1.88 and later; compared with the JavaScript library |
+| Iconify package | Checked with Iconify's validator, and every icon's pixels against its source file |
 | Native applications | SVG and JSON assets have no JavaScript runtime requirement; the vendor helper requires Python 3.10+ and is checked on 3.10/3.12, including optimized mode |
 
 The core has no runtime dependencies; React is an optional peer used only by

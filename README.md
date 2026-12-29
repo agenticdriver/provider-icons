@@ -33,6 +33,7 @@ The 1.x API preserves public icon IDs, imports and asset paths.
 See the [stability and support policy](docs/stability.md) and [release notes](CHANGELOG.md).
 
 [pnpm, Yarn, Bun and Deno](docs/installation.md#package-managers) ·
+[Python, Rust, Vue, Svelte and Tailwind](docs/installation.md#python-rust-and-iconify) ·
 [CDN URLs](docs/installation.md#cdn) ·
 [GitHub archives and native apps](docs/installation.md#archives-and-native-apps)
 

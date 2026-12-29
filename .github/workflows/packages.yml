@@ -1,0 +1,89 @@
+# Builds and checks the Python, Rust and Iconify packages. Publishes nothing.
+name: Language packages
+
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - &checkout
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - &node
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      # The oldest and newest supported versions; the last one listed is the default.
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: |
+            3.15
+            3.11
+      - run: python -m pip install --require-hashes -r packages/python/requirements-dev.txt
+      - run: python scripts/build_python.py
+      - name: Type check, build and check the archives
+        working-directory: work/packages/python
+        run: |
+          mypy
+          python -m build --no-isolation
+          twine check --strict dist/*
+      - name: Test the installed archives
+        run: |
+          python3.11 -m venv work/oldest && work/oldest/bin/pip install work/packages/python/dist/*.whl
+          python3.15 -m venv work/newest && work/newest/bin/pip install work/packages/python/dist/*.tar.gz
+          work/oldest/bin/python -m unittest discover -s packages/python/tests
+          work/newest/bin/python -m unittest discover -s packages/python/tests
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: python-package
+          path: work/packages/python/dist/
+          if-no-files-found: error
+          retention-days: 14
+
+  rust:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - *checkout
+      - *node
+      - run: node scripts/build_rust.mjs
+      - name: Check and test
+        working-directory: work/packages/rust
+        run: |
+          cargo fmt --check
+          cargo clippy --locked --all-targets -- -D warnings
+          cargo test --locked
+          cargo test --locked --no-default-features
+          cargo publish --dry-run --locked
+      - name: Test the oldest supported Rust
+        working-directory: work/packages/rust
+        run: |
+          oldest=$(sed -n 's/^rust-version = "\(.*\)"$/\1/p' Cargo.toml)
+          rustup toolchain install "$oldest" --profile minimal
+          cargo "+$oldest" test --locked
+
+  iconify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - *checkout
+      - *node
+      - run: npm install --global npm@11.20.0 --ignore-scripts --no-audit --no-fund
+      - run: npm ci --prefix packages/iconify --ignore-scripts
+      - run: npm test --prefix packages/iconify
+      - run: npm run check:pixels --prefix packages/iconify
+      - run: mkdir -p work/release && npm pack ./work/packages/iconify --ignore-scripts --pack-destination work/release
+      - uses: actions/upload-artifact@b7c566a772e6b6bfb58ed0dc250532a479d7789f # v6
+        with:
+          name: iconify-package
+          path: work/release/
+          if-no-files-found: error
+          retention-days: 14

@@ -10,13 +10,15 @@ Release from a clean, committed `main`. Version numbers come from `package.json`
 | --- | --- | --- |
 | npm | `@agenticdriver/provider-icons` | `publish.yml`, using npm trusted publishing |
 | jsDelivr / UNPKG | The public npm package and its SVG files | Automatic CDN mirrors; verify exact versioned URLs |
+| npm | `@agenticdriver/provider-icons-iconify` | `publish-packages.yml` |
+| PyPI | `provider-icons` | `publish-packages.yml` |
+| crates.io | `provider-icons` | `publish-packages.yml` |
 | GitHub Releases | `agenticdriver-provider-icons-VERSION.tgz` and `SHA256SUMS` | The same checked archive used for npm |
 
 pnpm, Yarn, Bun and Deno use npm, so they need no separate publisher. Native
 consumers use the SVG/JSON archive. JSR would duplicate this package's distribution;
-Deno already consumes it through `npm:`. A Python/Rust wrapper, OS package,
-desktop-store listing or container would not add a maintained API or application.
-Those are not release targets. GitHub Packages also adds registry authentication
+Deno already consumes it through `npm:`. An OS package, desktop-store listing or
+container would not add a maintained API or application. Those are not release targets. GitHub Packages also adds registry authentication
 for consumers without improving access to this public library.
 
 ## Prepare a release
@@ -83,6 +85,26 @@ npm run release:github
 The source commit must belong to live `origin/main`. Local npm publication uses
 your native registry login and may require npm's publishing verification. GitHub
 publication uses `gh` authentication. Keep credentials out of source and artifacts.
+
+## Language packages
+
+The Python, Rust and Iconify packages take their version and artwork from this
+repository, so a release needs no change in `packages/`. Their generated files stay
+in `work/packages/`. After publishing the main package, dispatch
+[Publish language packages](https://github.com/agenticdriver/provider-icons/actions/workflows/publish-packages.yml):
+
+```sh
+gh workflow run publish-packages.yml --repo agenticdriver/provider-icons --ref main -f target=all
+```
+
+It runs the same checks as CI, then publishes to each registry through OIDC. A
+version that already exists is skipped, so each target can be retried.
+
+Set up each registry once, with workflow `publish-packages.yml`:
+
+- **PyPI:** add a pending publisher for `provider-icons` before the first release.
+- **crates.io and npm:** publish the first version with the owner's own login, then
+  add the trusted publisher.
 
 ## Trusted publisher
 

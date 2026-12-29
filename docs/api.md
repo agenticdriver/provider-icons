@@ -186,7 +186,8 @@ has no scripts or external references. Only exact allowlisted rendering styles
 the surrounding UI. Monochrome artwork inherits `currentColor` inline; an
 external `<img>` cannot inherit text colour. Render or use a mask for that case.
 
-For Python, Go, Rust, GTK or other applications, read `manifest.json` and serve
+Python, Rust and Iconify users have [their own packages](installation.md#python-rust-and-iconify).
+For Go, GTK or other applications, read `manifest.json` and serve
 or bundle `assets/*.svg`. GJS can import `index.js` directly. Non-npm apps can
 vendor an immutable npm-format release tarball using `scripts/vendor.py` with
 its required SHA-256. The copied catalogue and assets are generated dependency

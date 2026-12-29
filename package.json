@@ -80,7 +80,10 @@
     "release:verify": "node scripts/release.mjs verify",
     "release:npm": "node scripts/release.mjs publish",
     "release:github": "node scripts/release.mjs github",
-    "build:font": "python3 scripts/build_font.py"
+    "build:font": "python3 scripts/build_font.py",
+    "build:python": "python3 scripts/build_python.py",
+    "build:rust": "node scripts/build_rust.mjs",
+    "build:iconify": "node scripts/build_iconify.mjs"
   },
   "publishConfig": {
     "access": "public",

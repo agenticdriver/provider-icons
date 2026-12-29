@@ -82,6 +82,16 @@ CDN use makes network requests. Install or vendor the files for offline use.
 Monochrome SVGs in an external `<img>` cannot inherit the page's text colour;
 use inline SVG, a component, or a CSS mask when you need `currentColor`.
 
+## Python, Rust and Iconify
+
+| For | Install | Guide |
+| --- | --- | --- |
+| Python | `pip install provider-icons` | [README](https://github.com/agenticdriver/provider-icons/blob/main/packages/python/README.md) |
+| Rust | `cargo add provider-icons` | [README](https://github.com/agenticdriver/provider-icons/blob/main/packages/rust/README.md) |
+| Vue, Svelte, Tailwind CSS | `npm install @agenticdriver/provider-icons-iconify` | [README](https://github.com/agenticdriver/provider-icons/blob/main/packages/iconify/README.md) |
+
+They share this library's version, icon IDs and artwork.
+
 ## Archives and native apps
 
 [GitHub Releases](https://github.com/agenticdriver/provider-icons/releases) also
@@ -92,8 +102,8 @@ install a specific archive directly:
 npm install --save-exact https://github.com/agenticdriver/provider-icons/releases/download/v1.3.0/agenticdriver-provider-icons-1.3.0.tgz
 ```
 
-For Python, Go, Rust, GTK and other native applications, bundle the manifest and
-assets. No language-specific wrapper is required. Download and check a release:
+For Go, GTK and other native applications, bundle the manifest and assets. No
+language-specific wrapper is required. Download and check a release:
 
 ```sh
 curl -fLO https://github.com/agenticdriver/provider-icons/releases/download/v1.3.0/agenticdriver-provider-icons-1.3.0.tgz

@@ -1,0 +1,55 @@
+# Template: scripts/build_python.py copies this project to work/packages/python/
+# and adds the version, artwork and licences. Build there, not here.
+[build-system]
+requires = ["hatchling==1.33.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "provider-icons"
+dynamic = ["version"]
+description = "AI provider and product icons as SVG, with search and brand colours"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE", "licenses/*"]
+authors = [{ name = "AgenticDriver" }]
+keywords = ["icons", "svg", "ai", "providers", "logos", "jupyter", "streamlit", "gradio"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Framework :: Jupyter",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Multimedia :: Graphics",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://agenticdriver.dev/icons"
+Source = "https://github.com/agenticdriver/provider-icons"
+Changelog = "https://github.com/agenticdriver/provider-icons/blob/main/CHANGELOG.md"
+Issues = "https://github.com/agenticdriver/provider-icons/issues"
+
+[tool.hatch.version]
+path = "src/provider_icons/_version.py"
+
+# The build directory sits under the repository's ignored work/ folder.
+[tool.hatch.build]
+ignore-vcs = true
+
+[tool.hatch.build.targets.sdist]
+only-include = ["src", "README.md", "LICENSE", "NOTICE", "licenses"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/provider_icons"]
+
+[tool.mypy]
+strict = true
+python_version = "3.11"
+files = ["src"]

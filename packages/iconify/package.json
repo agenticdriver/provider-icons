@@ -9,9 +9,7 @@
     "check:pixels": "node check-pixels.mjs"
   },
   "devDependencies": {
-    "@iconify/types": "2.0.0",
     "@iconify/utils": "3.1.8",
-    "playwright-core": "1.66.1",
-    "typescript": "5.9.3"
+    "playwright-core": "1.66.1"
   }
 }

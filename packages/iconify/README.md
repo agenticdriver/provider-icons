@@ -78,34 +78,36 @@ import Claude from '~icons/provider-icons-color/claude';
 <Claude aria-label="Claude" role="img" />
 ```
 
+In Svelte, unplugin-icons gives every copy of an icon the same ids. If one copy can be hidden while another shows, use Iconify's component below, which makes them unique.
+
 ### Icons chosen at runtime
 
-Iconify's own components take a name, but bundle the whole set:
+Iconify's own components take a name, but bundle the whole set. `provider-icons` has every brand:
 
 ```vue
 <script setup>
 import {Icon, addCollection} from '@iconify/vue/offline';
-import {icons} from '@agenticdriver/provider-icons-iconify/color';
+import {icons} from '@agenticdriver/provider-icons-iconify';
 
 addCollection(icons);
 defineProps(['provider']);
 </script>
 
 <template>
-  <Icon :icon="`provider-icons-color:${provider}`" height="32" />
+  <Icon :icon="`provider-icons:${provider}`" height="32" />
 </template>
 ```
 
 ```svelte
 <script>
   import Icon, {addCollection} from '@iconify/svelte/dist/OfflineIcon.svelte';
-  import {icons} from '@agenticdriver/provider-icons-iconify/color';
+  import {icons} from '@agenticdriver/provider-icons-iconify';
 
   addCollection(icons);
   let {provider} = $props();
 </script>
 
-<Icon icon={`provider-icons-color:${provider}`} height="32" />
+<Icon icon={`provider-icons:${provider}`} height="32" />
 ```
 
 ## Tailwind CSS 4
@@ -129,7 +131,7 @@ npm install --save-dev @iconify/tailwind4
 <span class="icon-[provider-icons-color--openrouter-light] dark:icon-[provider-icons-color--openrouter-dark] text-2xl"></span>
 ```
 
-Paths start from the folder you run the build in. CSS images cannot see the text colour, so the few colour logos that use it, such as Kimi and AWS, draw that part in black. On dark backgrounds, use `provider-icons` for them.
+Paths start from the folder you run the build in. CSS images cannot see the text colour, so colour logos that partly use it, such as Kimi and AWS, draw that part in black. On dark backgrounds, use `provider-icons` for them.
 
 ## License
 

@@ -1,0 +1,41 @@
+# Source of the crate. `node scripts/build_rust.mjs` adds the version, artwork and
+# licences and writes the complete crate to work/packages/rust/; run cargo there.
+[package]
+name = "provider-icons"
+version = "0.0.0" # replaced with the version in package.json
+edition = "2021"
+rust-version = "1.88"
+description = "AI provider and product logos as SVG, embedded for offline use, with brand colours, aliases and search"
+license = "MIT"
+repository = "https://github.com/agenticdriver/provider-icons"
+homepage = "https://agenticdriver.dev/icons"
+readme = "README.md"
+keywords = ["icons", "svg", "logo", "ai", "llm"]
+categories = ["gui", "multimedia::images"]
+include = [
+    "/src/**/*.rs",
+    "/artwork/*.bin",
+    "/tests/api.rs",
+    "/README.md",
+    "/LICENSE",
+    "/NOTICE",
+    "/licenses/*.txt",
+]
+
+[features]
+default = ["color", "text", "brand", "search"]
+# Colour versions of the icons.
+color = []
+# Wordmarks, including the Chinese ones.
+text = []
+# Brand variants of the icons.
+brand = []
+# The `search` function.
+search = ["dep:unicode-normalization"]
+
+[dependencies]
+miniz_oxide = { version = "0.9.1", default-features = false, features = ["with-alloc"] }
+unicode-normalization = { version = "0.1.26", optional = true }
+
+[package.metadata.docs.rs]
+all-features = true

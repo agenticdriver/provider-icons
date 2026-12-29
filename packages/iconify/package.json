@@ -1,0 +1,17 @@
+{
+  "name": "provider-icons-iconify-development",
+  "private": true,
+  "description": "Checks for the generated Iconify package. scripts/build_iconify.mjs writes the published package.json.",
+  "type": "module",
+  "scripts": {
+    "build": "node ../../scripts/build_iconify.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check:pixels": "node check-pixels.mjs"
+  },
+  "devDependencies": {
+    "@iconify/types": "2.0.0",
+    "@iconify/utils": "3.1.8",
+    "playwright-core": "1.66.1",
+    "typescript": "5.9.3"
+  }
+}

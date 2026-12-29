@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.881 -0.881 27.761 27.761" fill="none">
+<title>Jiekou AI</title><g clip-path="url(#a0)">
+<path d="M17.3333 4.33333H4.33333V21.6667H17.3333C19.7266 21.6667 21.6667 19.7266 21.6667 17.3333V8.66667H26V17.3333C26 22.1198 22.1198 26 17.3333 26H4.33333C1.9401 26 1.74486e-08 24.0599 0 21.6667V0H17.3333V4.33333Z" fill="#fff" stroke="none" />
+<path d="M21.6667 4.33333H26V0H21.6667V4.33333Z" fill="#0071E3" stroke="none" />
+</g>
+<defs>
+<clipPath id="a0">
+<rect width="26" height="26" fill="white" />
+</clipPath>
+</defs>
+</svg>

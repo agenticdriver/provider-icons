@@ -13,7 +13,7 @@ from sync_lobehub import plan
 from sync_lobehub_prs import sync, verified_files, adjust_geometry
 from discovery import discovery_metadata, documentation_metadata
 from sync_inspiration import sync as sync_inspiration, generate as inspiration_assets
-from sync_official import sync as sync_official, generate as official_assets, convert as convert_kit, verbatim, fill_outlines
+from sync_official import sync as sync_official, generate as official_assets, convert as convert_kit, verbatim, prepared, fill_outlines
 import check_history
 
 
@@ -212,6 +212,18 @@ class CatalogueTests(unittest.TestCase):
         for icon, entry in manifest.items():  # A name such as "Aya (Cohere)" already says whose it is.
             owner = re.search(r'[（(]([^）)]+)[）)]$', entry.get('fullName', ''))
             if owner and owner[1].lower() in manifest: self.assertIn(owner[1].lower(), entry['alternatives'], icon)
+
+    def test_prepared_artwork_is_copied_as_approved_and_says_how_it_was_made(self):
+        source = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2 2"><path d="M0 0h2v2z" fill="currentColor"/></svg>'
+        copied = prepared(source, 'Brand', 'Traced from its picture.').decode()
+        self.assertEqual(copied.replace('<title>Brand</title>', '').replace(' />', '/>').strip(), source)
+        with self.assertRaisesRegex(ValueError, 'how it was made'): prepared(source, 'Brand', ' ')
+
+    def test_reviewed_black_and_white_come_from_the_brands_logo(self):
+        brand = {'primary': None, 'palette': [], 'monochrome': {'black': '#112233'}, 'sources': [{'kind': 'logo', 'colours': ['#112233']}]}
+        self.assertEqual(reviewed_colours({'x': brand})['x']['monochromeColours'], {'black': '#112233'})
+        with self.assertRaisesRegex(ValueError, 'own logo'):
+            reviewed_colours({'x': {**brand, 'monochrome': {'black': '#000001'}}})
 
     def test_renamed_brands_get_new_linked_icons_from_their_own_files(self):
         manifest = json.loads((ROOT / 'manifest.json').read_text())['icons']

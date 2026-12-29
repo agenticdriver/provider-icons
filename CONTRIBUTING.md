@@ -71,6 +71,10 @@ through exact outlines: the outlines are kept and painted that colour. Add
 `corrects`, with a reason, to a file that replaces another source's copy of the
 same logo, so it needs no archive. `"strokes": true` allows a file drawn with lines. `keepTheme`, with a reason, keeps the existing
 brand colours when the new colour icon has several.
+`prepared`, with a sentence on how it was made, copies artwork that was cut from the
+brand's logo, or drawn to match its picture because it publishes no vector file, and
+was then approved in review. `content` is that approved artwork and `url` is the logo it
+was made from. Prefer the brand's own vector file whenever there is one.
 If the files replace a retired logo, archive it first (see below), then replay:
 
 ```sh

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-9.477 -9.477 298.792 298.792">
+<title>Privatemode</title><g clip-path="url(#a0)">
+<rect width="279.838" height="279.838" rx="61.2146" fill="#0a271c" stroke="none" />
+<g filter="url(#a1)">
+<ellipse cx="139.457" cy="65.3698" rx="188.168" ry="160.686" fill="url(#a2)" stroke="none" />
+</g>
+<path d="M172.361 87.2695C202.18 87.2695 222.316 108.843 222.316 140.292C222.316 171.741 202.18 193.122 172.361 193.122V193.117H106.549V193.122C76.73 193.122 56.594 171.741 56.5938 140.292C56.5938 108.898 76.6589 87.3443 106.392 87.2695H172.361ZM106.549 107.501C91.0161 107.501 81.0429 119.966 81.0429 140.292C81.0431 160.456 90.854 172.806 106.392 172.888H172.361C187.989 172.888 197.867 160.523 197.867 140.292C197.867 119.966 187.894 107.498 172.361 107.498L106.549 107.501Z" fill="#ffffff" stroke="none" />
+</g>
+<defs>
+<filter id="a1" x="-105.802" y="-152.408" width="490.519" height="435.554" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix" />
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
+<feGaussianBlur stdDeviation="28.5458" result="effect1_foregroundBlur_13976_1000" />
+</filter>
+<linearGradient id="a2" x1="139.457" y1="111.575" x2="139.457" y2="226.056" gradientUnits="userSpaceOnUse">
+<stop stop-color="rgb(18, 74, 52)" />
+<stop offset="0.360577" stop-color="rgb(89, 234, 161)" stop-opacity="0.2" />
+<stop offset="1" stop-color="rgb(136, 255, 205)" stop-opacity="0.4" />
+</linearGradient>
+<clipPath id="a0">
+<rect width="279.838" height="279.838" rx="61.2146" fill="white" />
+</clipPath>
+<filter x="-218.966" y="-385.767" width="717.28" height="640.113" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix" />
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape" />
+<feGaussianBlur stdDeviation="47.2234" result="effect1_foregroundBlur_13976_938" />
+</filter>
+<linearGradient x1="139.675" y1="-0.837567" x2="139.675" y2="159.898" gradientUnits="userSpaceOnUse">
+<stop stop-color="rgb(0, 116, 143)" />
+<stop offset="0.360577" stop-color="rgb(89, 234, 161)" />
+<stop offset="1" stop-color="rgb(136, 255, 205)" />
+</linearGradient>
+<linearGradient x1="139.672" y1="193.557" x2="139.672" y2="87.5273" gradientUnits="userSpaceOnUse">
+<stop offset="0.447115" stop-color="rgb(10, 39, 28)" />
+<stop offset="1" stop-color="rgb(28, 111, 77)" />
+</linearGradient>
+<clipPath>
+<rect width="279.838" height="279.838" rx="61.2146" fill="white" />
+</clipPath>
+</defs></svg>

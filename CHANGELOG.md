@@ -7,6 +7,10 @@
   (Cloudflare). A new optional `company` field names the owner, and searching for
   a company finds all its icons, even one without an icon here, such as Kuaishou.
 - Correct the colours of 67 icons from the brands' own files.
+- Add 61 brands with their colours, and wordmarks for 55 of them, including AMD,
+  Databricks, GitLab, Hetzner, Intel, Milvus, Modal, Neon, Oracle, OVHcloud, PyTorch,
+  Qdrant, Qualcomm, SAP, Scaleway and Vultr. Brands that never show their logo without
+  its box or circle keep it.
 
 ## 1.3.0 — 2026-12-22
 

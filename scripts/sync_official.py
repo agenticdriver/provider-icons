@@ -98,6 +98,17 @@ def subpaths(data, keep):
     return ''.join(parts[i] for i in keep)
 
 
+def prepared(source, name, how):
+    """Copy artwork that was cut from, or drawn to match, the brand's own logo and then approved in review."""
+    if not how.strip():
+        raise ValueError('Prepared artwork must say how it was made')
+    root, _ = logo_tree(source)
+    title = ET.Element(NS + 'title')
+    title.text = name
+    root.insert(0, title)
+    return (ET.tostring(root, encoding='unicode') + '\n').encode()
+
+
 def convert(source, name, style='monochrome', crop=None, knockout=None, strokes=False, flatten=None, remove=()):
     """Keep a kit file's geometry and viewBox exactly; only its paint changes.
 
@@ -251,7 +262,9 @@ def generate(snapshot):
     for brand in snapshot['brands'].values():
         monochrome_colours(brand)  # Ink files are colour evidence only, never artwork.
         for file, entry in brand.get('files', {}).items():
-            if 'remove' in entry and entry.get('style') == 'color':
+            if 'prepared' in entry:
+                assets[file] = prepared(verified_content(entry), brand['name'], entry['prepared'])
+            elif 'remove' in entry and entry.get('style') == 'color':
                 assets[file] = verbatim(verified_content(entry), brand['name'], set(entry['remove']), entry.get('crop'))
             else:
                 source = verified_content(entry)

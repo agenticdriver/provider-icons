@@ -4674,6 +4674,1056 @@
           "evidence": "contains #0B5CFF: “same blue in the Zoom header logo”"
         }
       ]
+    },
+    "adaption": {
+      "primary": "#000000",
+      "palette": [
+        "#000000"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://adaptionlabs.ai/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#000000"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "adventurex": {
+      "primary": "#000000",
+      "palette": [
+        "#000000"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.adventure-x.cn/zh/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#000000"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "amd": {
+      "primary": "#000000",
+      "palette": [
+        "#000000"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.amd.com/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#000000"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "berget": {
+      "primary": "#000000",
+      "palette": [
+        "#000000"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://berget.ai/en",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#000000"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "bytedance-seed": {
+      "primary": null,
+      "palette": [
+        "#78E6DC",
+        "#325AB4",
+        "#00C8D2",
+        "#3C8CFF"
+      ],
+      "reason": "The colours in its own logo; no single one leads.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://seed.bytedance.com/en/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#78E6DC",
+            "#325AB4",
+            "#00C8D2",
+            "#3C8CFF"
+          ],
+          "evidence": "The colours in its own logo; no single one leads."
+        }
+      ]
+    },
+    "byteplus": {
+      "primary": "#006AFF",
+      "palette": [
+        "#006AFF",
+        "#1C2633"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.byteplus.com/en",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#006AFF",
+            "#1C2633"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "capy": {
+      "primary": "#000000",
+      "palette": [
+        "#000000"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://capy.ai/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#000000"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "databricks": {
+      "primary": "#FF3621",
+      "palette": [
+        "#FF3621"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.databricks.com/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#FF3621"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "doubleword": {
+      "primary": "#000000",
+      "palette": [
+        "#000000"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.doubleword.ai/assets/logo-Bjj_K6sr.png",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#000000"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "evroc": {
+      "primary": "#0078FF",
+      "palette": [
+        "#0078FF"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://evroc.com/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#0078FF"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "gitlab": {
+      "primary": "#FC6D26",
+      "palette": [
+        "#FC6D26",
+        "#E24329",
+        "#FCA326"
+      ],
+      "reason": "The colours in its own logo; its site uses this orange most.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://images.ctfassets.net/xz1dnu24egyd/1hnQd13UBU7n5V0RsJcbP3/769692e40a6d528e334b84f079c1f577/gitlab-logo-100.png",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#FC6D26",
+            "#E24329",
+            "#FCA326"
+          ],
+          "evidence": "The colours in its own logo; its site uses this orange most."
+        }
+      ]
+    },
+    "gnani": {
+      "primary": "#000000",
+      "palette": [
+        "#000000"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.gnani.ai/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#000000"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "haystack": {
+      "primary": "#2558FF",
+      "palette": [
+        "#2558FF",
+        "#071233"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://haystack.deepset.ai/images/logos/haystack.png",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#2558FF",
+            "#071233"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "helicone": {
+      "primary": "#0CA4E8",
+      "palette": [
+        "#0CA4E8",
+        "#C0FAF4",
+        "#156082"
+      ],
+      "monochrome": {
+        "black": "#1E1E1E"
+      },
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.helicone.ai/static/logo.svg",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#0CA4E8",
+            "#C0FAF4",
+            "#156082",
+            "#1E1E1E"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "hetzner": {
+      "primary": "#D50C2D",
+      "palette": [
+        "#D50C2D"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.hetzner.com/_resources/themes/hetzner/images/logo/hetzner-logo.svg",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#D50C2D"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "higgsfield": {
+      "primary": "#D1FE17",
+      "palette": [
+        "#D1FE17"
+      ],
+      "monochrome": {
+        "black": "#0D0D0D"
+      },
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://higgsfield.ai/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#D1FE17",
+            "#0D0D0D"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "hostinger": {
+      "primary": "#673DE6",
+      "palette": [
+        "#673DE6"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.hostinger.com/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#673DE6"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "infomaniak": {
+      "primary": "#0098FF",
+      "palette": [
+        "#0098FF"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.infomaniak.com/en",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#0098FF"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "kimchi": {
+      "primary": "#FF521D",
+      "palette": [
+        "#FF521D"
+      ],
+      "monochrome": {
+        "black": "#18181A"
+      },
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://kimchi.dev/__l5e/assets-v1/de70492c-ba32-40ff-9130-cabe562b3a0c/kimchi-logo-primary.png",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#FF521D",
+            "#18181A"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "langflow": {
+      "primary": null,
+      "palette": [
+        "#F480FF",
+        "#FF3276",
+        "#7528FC"
+      ],
+      "reason": "The colours in its own logo; no single one leads.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.langflow.org/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#F480FF",
+            "#FF3276",
+            "#7528FC"
+          ],
+          "evidence": "The colours in its own logo; no single one leads."
+        }
+      ]
+    },
+    "logits": {
+      "primary": null,
+      "palette": [],
+      "monochrome": {
+        "black": "#141414"
+      },
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://logits.com/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#141414"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "lyceum": {
+      "primary": "#000000",
+      "palette": [
+        "#000000"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://lyceum.technology/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#000000"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "merge": {
+      "primary": null,
+      "palette": [],
+      "monochrome": {
+        "black": "#2C2A25"
+      },
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.merge.dev/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#2C2A25"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "milvus": {
+      "primary": "#00B3FF",
+      "palette": [
+        "#00B3FF"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://milvus.io/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#00B3FF"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "mixlayer": {
+      "primary": null,
+      "palette": [
+        "#FF2E7E",
+        "#FF6B5A",
+        "#FF9A4D",
+        "#FFD98A"
+      ],
+      "reason": "The colours in its own logo; no single one leads.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.mixlayer.com/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#FF2E7E",
+            "#FF6B5A",
+            "#FF9A4D",
+            "#FFD98A"
+          ],
+          "evidence": "The colours in its own logo; no single one leads."
+        }
+      ]
+    },
+    "mlflow": {
+      "primary": null,
+      "palette": [
+        "#0194E2",
+        "#43C9ED"
+      ],
+      "reason": "The colours in its own logo; no single one leads.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://mlflow.org/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#0194E2",
+            "#43C9ED"
+          ],
+          "evidence": "The colours in its own logo; no single one leads."
+        }
+      ]
+    },
+    "modal": {
+      "primary": "#09AF58",
+      "palette": [
+        "#09AF58",
+        "#62DE61",
+        "#80EE64",
+        "#BFF9B4"
+      ],
+      "monochrome": {
+        "black": "#0B0B0B"
+      },
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://modal.com/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#09AF58",
+            "#62DE61",
+            "#80EE64",
+            "#BFF9B4",
+            "#0B0B0B"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "modular": {
+      "primary": "#000000",
+      "palette": [
+        "#000000"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.modular.com/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#000000"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "nearai": {
+      "primary": "#0091FD",
+      "palette": [
+        "#0091FD"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://near.ai/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#0091FD"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "neon": {
+      "primary": "#34D59A",
+      "palette": [
+        "#34D59A"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://neon.com/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#34D59A"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "oracle": {
+      "primary": "#C74634",
+      "palette": [
+        "#C74634"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.oracle.com/cloud/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#C74634"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "paddlepaddle": {
+      "primary": "#2932E1",
+      "palette": [
+        "#2932E1"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://paddlepaddle-org-cn.cdn.bcebos.com/paddle-international-site-web/static/media/logo.42424ce5.png",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#2932E1"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "primeintellect": {
+      "primary": "#000000",
+      "palette": [
+        "#000000"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.primeintellect.ai/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#000000"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "privatemode": {
+      "primary": "#124A34",
+      "palette": [
+        "#124A34",
+        "#0A271C"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.privatemode.ai/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#124A34",
+            "#0A271C"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "proton": {
+      "primary": "#6D4AFF",
+      "palette": [
+        "#6D4AFF"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://proton.me/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#6D4AFF"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "pytorch": {
+      "primary": "#EE4C2C",
+      "palette": [
+        "#EE4C2C"
+      ],
+      "monochrome": {
+        "black": "#252525"
+      },
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://raw.githubusercontent.com/pytorch/pytorch/main/docs/source/_static/img/pytorch-logo-dark.svg",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#EE4C2C",
+            "#252525"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "qdrant": {
+      "primary": null,
+      "palette": [
+        "#DC244C",
+        "#FF516B",
+        "#9E0D38"
+      ],
+      "reason": "The colours in its own logo; no single one leads.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://qdrant.tech/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#DC244C",
+            "#FF516B",
+            "#9E0D38"
+          ],
+          "evidence": "The colours in its own logo; no single one leads."
+        }
+      ]
+    },
+    "qualcomm": {
+      "primary": "#3253DC",
+      "palette": [
+        "#3253DC"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.qualcomm.com/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#3253DC"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "qvac": {
+      "primary": "#16E3C1",
+      "palette": [
+        "#16E3C1"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://qvac.tether.io/images/qvac-logo.svg",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#16E3C1"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "rapidmlx": {
+      "primary": null,
+      "palette": [],
+      "monochrome": {
+        "black": "#0A0A0A"
+      },
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://rapidmlx.com/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#0A0A0A"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "requesty": {
+      "primary": "#1677FF",
+      "palette": [
+        "#1677FF"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.requesty.ai/logo_requesty_dark.png",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#1677FF"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "respan": {
+      "primary": "#000000",
+      "palette": [
+        "#000000"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.respan.ai/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#000000"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "salad": {
+      "primary": "#53A626",
+      "palette": [
+        "#53A626",
+        "#B2D530",
+        "#1F4F22"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://salad.com/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#53A626",
+            "#B2D530",
+            "#1F4F22"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "sap": {
+      "primary": null,
+      "palette": [
+        "#00B1EB",
+        "#009AD9",
+        "#007FC4",
+        "#006EB8",
+        "#0069B4"
+      ],
+      "reason": "The colours in its own logo; no single one leads.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.sap.com/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#00B1EB",
+            "#009AD9",
+            "#007FC4",
+            "#006EB8",
+            "#0069B4"
+          ],
+          "evidence": "The colours in its own logo; no single one leads."
+        }
+      ]
+    },
+    "sarvam": {
+      "primary": "#000000",
+      "palette": [
+        "#000000"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.sarvam.ai/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#000000"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "scaleway": {
+      "primary": "#4F0699",
+      "palette": [
+        "#4F0699"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.scaleway.com/_next/static/media/logo.364z9575fph9v.svg",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#4F0699"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "sidehop": {
+      "primary": "#19E76E",
+      "palette": [
+        "#19E76E"
+      ],
+      "monochrome": {
+        "black": "#111111"
+      },
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://sidehop.com/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#19E76E",
+            "#111111"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "stencil": {
+      "primary": "#000000",
+      "palette": [
+        "#000000"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://stencil.so/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#000000"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "subconscious": {
+      "primary": "#FF5C28",
+      "palette": [
+        "#FF5C28"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.subconscious.dev/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#FF5C28"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "tenstorrent": {
+      "primary": "#3EB7DE",
+      "palette": [
+        "#3EB7DE"
+      ],
+      "monochrome": {
+        "black": "#202020"
+      },
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://tenstorrent.com/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#3EB7DE",
+            "#202020"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "uncensoredlabs": {
+      "primary": null,
+      "palette": [],
+      "monochrome": {
+        "black": "#080808",
+        "white": "#F0EFEB"
+      },
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://uncensoredlabs.dev/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#080808",
+            "#F0EFEB"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "verda": {
+      "primary": "#3480FC",
+      "palette": [
+        "#3480FC",
+        "#020C22"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://verda.com/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#3480FC",
+            "#020C22"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
+    },
+    "vultr": {
+      "primary": "#007BFC",
+      "palette": [
+        "#007BFC",
+        "#0066FF",
+        "#51B9FF",
+        "#142149"
+      ],
+      "reason": "The colours in its own logo.",
+      "sources": [
+        {
+          "kind": "logo",
+          "url": "https://www.vultr.com/",
+          "retrieved": "2026-12-29",
+          "colours": [
+            "#007BFC",
+            "#0066FF",
+            "#51B9FF",
+            "#142149"
+          ],
+          "evidence": "The colours in its own logo."
+        }
+      ]
     }
   }
 }

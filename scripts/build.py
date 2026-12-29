@@ -256,15 +256,20 @@ def reviewed_colours(brands):
         primary, palette = brand['primary'], brand['palette']
         if not brand['sources']: raise ValueError(f'{id} colours need a source')
         if not all(re.fullmatch(r'#[0-9A-F]{6}', colour) for colour in palette): raise ValueError(f'Invalid {id} palette')
+        logo = {colour for source in brand['sources'] if source['kind'] == 'logo' for colour in source['colours']}
+        inks = brand.get('monochrome', {})
+        if inks.keys() - DEFAULT_INKS.keys() or not set(inks.values()) <= logo:
+            raise ValueError(f"{id} black and white must be in the brand's own logo")
+        inks = {'monochromeColours': inks} if inks else {}
         if primary is None:
-            themes[id] = {'colourTheme': palette}
+            themes[id] = {'colourTheme': palette, **inks}
             continue
         if palette[:1] != [primary]: raise ValueError(f'{id} palette must start with its main colour')
         # A website colour is a hint: it may choose between a brand's colours, never add one.
         own = {colour for source in brand['sources'] if source['kind'] in ('logo', 'guideline', 'kit') for colour in source['colours']}
         if primary not in own and not brand.get('exception', '').strip():
             raise ValueError(f"{id} main colour {primary} is not in the brand's own logo, guideline or kit")
-        themes[id] = {'primaryColour': primary, 'colourTheme': palette}
+        themes[id] = {'primaryColour': primary, 'colourTheme': palette, **inks}
     return themes
 
 def react_outputs(icons, svgs, upstream):

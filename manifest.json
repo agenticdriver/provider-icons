@@ -46,6 +46,26 @@
         }
       }
     },
+    "adaption": {
+      "name": "Adaption",
+      "monochrome": "adaption.svg",
+      "alternatives": [
+        "adaption"
+      ],
+      "searchTerms": [
+        "Adaption"
+      ],
+      "upstreamUrl": "https://adaptionlabs.ai/",
+      "primaryColour": "#000000",
+      "colourTheme": [
+        "#000000"
+      ],
+      "artworks": {
+        "text": {
+          "monochrome": "adaption-text.svg"
+        }
+      }
+    },
     "adobe": {
       "name": "Adobe",
       "monochrome": "adobe.svg",
@@ -96,6 +116,26 @@
         }
       },
       "company": "Adobe"
+    },
+    "adventurex": {
+      "name": "AdventureX",
+      "monochrome": "adventurex.svg",
+      "alternatives": [
+        "adventurex"
+      ],
+      "searchTerms": [
+        "AdventureX"
+      ],
+      "upstreamUrl": "https://www.adventure-x.cn/zh/",
+      "primaryColour": "#000000",
+      "colourTheme": [
+        "#000000"
+      ],
+      "artworks": {
+        "text": {
+          "monochrome": "adventurex-text.svg"
+        }
+      }
     },
     "aerostack": {
       "name": "Aerostack",
@@ -628,6 +668,21 @@
         }
       },
       "company": "Alibaba"
+    },
+    "amd": {
+      "name": "AMD",
+      "monochrome": "amd.svg",
+      "alternatives": [
+        "amd"
+      ],
+      "searchTerms": [
+        "AMD"
+      ],
+      "upstreamUrl": "https://www.amd.com/",
+      "primaryColour": "#000000",
+      "colourTheme": [
+        "#000000"
+      ]
     },
     "amdradeoncloud": {
       "name": "AMD Radeon Cloud",
@@ -1460,6 +1515,26 @@
       },
       "company": "Amazon"
     },
+    "berget": {
+      "name": "Berget AI",
+      "monochrome": "berget.svg",
+      "alternatives": [
+        "berget"
+      ],
+      "searchTerms": [
+        "Berget AI"
+      ],
+      "upstreamUrl": "https://berget.ai/en",
+      "primaryColour": "#000000",
+      "colourTheme": [
+        "#000000"
+      ],
+      "artworks": {
+        "text": {
+          "monochrome": "berget-text.svg"
+        }
+      }
+    },
     "bfl": {
       "name": "Black Forest Labs",
       "monochrome": "bfl.svg",
@@ -1694,6 +1769,38 @@
         }
       }
     },
+    "bytedance-seed": {
+      "name": "ByteDance Seed",
+      "monochrome": "bytedance-seed.svg",
+      "alternatives": [
+        "bytedance",
+        "capcut",
+        "coze",
+        "doubao",
+        "jimeng",
+        "trae",
+        "volcengine",
+        "byteplus",
+        "bytedance-seed"
+      ],
+      "searchTerms": [
+        "ByteDance Seed"
+      ],
+      "upstreamUrl": "https://seed.bytedance.com/en/",
+      "colourTheme": [
+        "#78E6DC",
+        "#325AB4",
+        "#00C8D2",
+        "#3C8CFF"
+      ],
+      "color": "bytedance-seed-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "bytedance-seed-text.svg"
+        }
+      },
+      "company": "ByteDance"
+    },
     "bytedance": {
       "name": "ByteDance",
       "monochrome": "bytedance.svg",
@@ -1704,7 +1811,9 @@
         "doubao",
         "jimeng",
         "trae",
-        "volcengine"
+        "volcengine",
+        "byteplus",
+        "bytedance-seed"
       ],
       "fullName": "ByteDance",
       "category": "provider",
@@ -1731,6 +1840,37 @@
       },
       "company": "ByteDance"
     },
+    "byteplus": {
+      "name": "BytePlus",
+      "monochrome": "byteplus.svg",
+      "alternatives": [
+        "bytedance",
+        "capcut",
+        "coze",
+        "doubao",
+        "jimeng",
+        "trae",
+        "volcengine",
+        "byteplus",
+        "bytedance-seed"
+      ],
+      "searchTerms": [
+        "BytePlus"
+      ],
+      "upstreamUrl": "https://www.byteplus.com/en",
+      "primaryColour": "#006AFF",
+      "colourTheme": [
+        "#006AFF",
+        "#1C2633"
+      ],
+      "color": "byteplus-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "byteplus-text.svg"
+        }
+      },
+      "company": "ByteDance"
+    },
     "capcut": {
       "name": "CapCut",
       "monochrome": "capcut.svg",
@@ -1741,7 +1881,9 @@
         "doubao",
         "jimeng",
         "trae",
-        "volcengine"
+        "volcengine",
+        "byteplus",
+        "bytedance-seed"
       ],
       "fullName": "CapCut",
       "category": "application",
@@ -1756,6 +1898,26 @@
         }
       },
       "company": "ByteDance"
+    },
+    "capy": {
+      "name": "Capy",
+      "monochrome": "capy.svg",
+      "alternatives": [
+        "capy"
+      ],
+      "searchTerms": [
+        "Capy"
+      ],
+      "upstreamUrl": "https://capy.ai/",
+      "primaryColour": "#000000",
+      "colourTheme": [
+        "#000000"
+      ],
+      "artworks": {
+        "text": {
+          "monochrome": "capy-text.svg"
+        }
+      }
     },
     "celestoai": {
       "name": "CelestoAI",
@@ -2702,7 +2864,9 @@
         "doubao",
         "jimeng",
         "trae",
-        "volcengine"
+        "volcengine",
+        "byteplus",
+        "bytedance-seed"
       ],
       "fullName": "Coze",
       "category": "application",
@@ -2901,11 +3065,37 @@
       },
       "company": "OpenAI"
     },
+    "databricks": {
+      "name": "Databricks",
+      "monochrome": "databricks.svg",
+      "alternatives": [
+        "databricks",
+        "dbrx",
+        "neon"
+      ],
+      "searchTerms": [
+        "Databricks"
+      ],
+      "upstreamUrl": "https://www.databricks.com/",
+      "primaryColour": "#FF3621",
+      "colourTheme": [
+        "#FF3621"
+      ],
+      "color": "databricks-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "databricks-text.svg"
+        }
+      },
+      "company": "Databricks"
+    },
     "dbrx": {
       "name": "DBRX",
       "monochrome": "dbrx.svg",
       "alternatives": [
-        "dbrx"
+        "databricks",
+        "dbrx",
+        "neon"
       ],
       "fullName": "DBRX (Databricks)",
       "category": "model",
@@ -2927,7 +3117,8 @@
         "text": {
           "monochrome": "dbrx-text.svg"
         }
-      }
+      },
+      "company": "Databricks"
     },
     "deapi": {
       "name": "deAPI",
@@ -3438,7 +3629,9 @@
         "doubao",
         "jimeng",
         "trae",
-        "volcengine"
+        "volcengine",
+        "byteplus",
+        "bytedance-seed"
       ],
       "fullName": "Doubao (\u8c46\u5305)",
       "category": "model",
@@ -3459,6 +3652,26 @@
         }
       },
       "company": "ByteDance"
+    },
+    "doubleword": {
+      "name": "Doubleword",
+      "monochrome": "doubleword.svg",
+      "alternatives": [
+        "doubleword"
+      ],
+      "searchTerms": [
+        "Doubleword"
+      ],
+      "upstreamUrl": "https://www.doubleword.ai/",
+      "primaryColour": "#000000",
+      "colourTheme": [
+        "#000000"
+      ],
+      "artworks": {
+        "text": {
+          "monochrome": "doubleword-text.svg"
+        }
+      }
     },
     "dreammachine": {
       "name": "DreamMachine",
@@ -3505,6 +3718,37 @@
       "artworks": {
         "text": {
           "monochrome": "easyai-text.svg"
+        }
+      }
+    },
+    "edenai": {
+      "name": "Eden AI",
+      "monochrome": "edenai.svg",
+      "alternatives": [
+        "edenai"
+      ],
+      "searchTerms": [
+        "Eden AI"
+      ],
+      "upstreamUrl": "https://www.edenai.co/",
+      "primaryColour": "#050F38",
+      "colourTheme": [
+        "#050F38"
+      ],
+      "primaryColours": {
+        "light": "#050F38",
+        "dark": "#FFFFFF"
+      },
+      "colorThemes": {
+        "icon": {
+          "light": "edenai-color.svg",
+          "dark": "edenai-color-dark.svg"
+        }
+      },
+      "color": "edenai-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "edenai-text.svg"
         }
       }
     },
@@ -3637,6 +3881,27 @@
       "artworks": {
         "text": {
           "monochrome": "everyapi-text.svg"
+        }
+      }
+    },
+    "evroc": {
+      "name": "evroc",
+      "monochrome": "evroc.svg",
+      "alternatives": [
+        "evroc"
+      ],
+      "searchTerms": [
+        "evroc"
+      ],
+      "upstreamUrl": "https://evroc.com/",
+      "primaryColour": "#0078FF",
+      "colourTheme": [
+        "#0078FF"
+      ],
+      "color": "evroc-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "evroc-text.svg"
         }
       }
     },
@@ -4269,6 +4534,29 @@
         "black": "#1C1C1C"
       }
     },
+    "gitlab": {
+      "name": "GitLab",
+      "monochrome": "gitlab.svg",
+      "alternatives": [
+        "gitlab"
+      ],
+      "searchTerms": [
+        "GitLab"
+      ],
+      "upstreamUrl": "https://about.gitlab.com/",
+      "primaryColour": "#FC6D26",
+      "colourTheme": [
+        "#FC6D26",
+        "#E24329",
+        "#FCA326"
+      ],
+      "color": "gitlab-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "gitlab-text.svg"
+        }
+      }
+    },
     "glama": {
       "name": "Glama",
       "monochrome": "glama.svg",
@@ -4367,6 +4655,26 @@
       "artworks": {
         "text": {
           "monochrome": "gmicloud-text.svg"
+        }
+      }
+    },
+    "gnani": {
+      "name": "Gnani AI",
+      "monochrome": "gnani.svg",
+      "alternatives": [
+        "gnani"
+      ],
+      "searchTerms": [
+        "Gnani AI"
+      ],
+      "upstreamUrl": "https://www.gnani.ai/",
+      "primaryColour": "#000000",
+      "colourTheme": [
+        "#000000"
+      ],
+      "artworks": {
+        "text": {
+          "monochrome": "gnani-text.svg"
         }
       }
     },
@@ -4735,6 +5043,28 @@
       },
       "company": "Alibaba"
     },
+    "haystack": {
+      "name": "Haystack",
+      "monochrome": "haystack.svg",
+      "alternatives": [
+        "haystack"
+      ],
+      "searchTerms": [
+        "Haystack"
+      ],
+      "upstreamUrl": "https://haystack.deepset.ai/",
+      "primaryColour": "#2558FF",
+      "colourTheme": [
+        "#2558FF",
+        "#071233"
+      ],
+      "color": "haystack-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "haystack-text.svg"
+        }
+      }
+    },
     "hedra": {
       "name": "Hedra",
       "monochrome": "hedra.svg",
@@ -4781,6 +5111,32 @@
       "artworks": {
         "text": {
           "monochrome": "hefu-text.svg"
+        }
+      }
+    },
+    "helicone": {
+      "name": "Helicone",
+      "monochrome": "helicone.svg",
+      "alternatives": [
+        "helicone"
+      ],
+      "searchTerms": [
+        "Helicone"
+      ],
+      "upstreamUrl": "https://www.helicone.ai/",
+      "primaryColour": "#0CA4E8",
+      "colourTheme": [
+        "#0CA4E8",
+        "#C0FAF4",
+        "#156082"
+      ],
+      "monochromeColours": {
+        "black": "#1E1E1E"
+      },
+      "color": "helicone-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "helicone-text.svg"
         }
       }
     },
@@ -4851,6 +5207,46 @@
       },
       "company": "Nous Research"
     },
+    "hetzner": {
+      "name": "Hetzner",
+      "monochrome": "hetzner.svg",
+      "alternatives": [
+        "hetzner"
+      ],
+      "searchTerms": [
+        "Hetzner"
+      ],
+      "upstreamUrl": "https://www.hetzner.com/",
+      "primaryColour": "#D50C2D",
+      "colourTheme": [
+        "#D50C2D"
+      ],
+      "color": "hetzner-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "hetzner-text.svg"
+        }
+      }
+    },
+    "higgsfield": {
+      "name": "Higgsfield",
+      "monochrome": "higgsfield.svg",
+      "alternatives": [
+        "higgsfield"
+      ],
+      "searchTerms": [
+        "Higgsfield"
+      ],
+      "upstreamUrl": "https://higgsfield.ai/",
+      "primaryColour": "#D1FE17",
+      "colourTheme": [
+        "#D1FE17"
+      ],
+      "monochromeColours": {
+        "black": "#0D0D0D"
+      },
+      "color": "higgsfield-color.svg"
+    },
     "higress": {
       "name": "Higress",
       "monochrome": "higress.svg",
@@ -4898,6 +5294,27 @@
       "artworks": {
         "text": {
           "monochrome": "hopbase-text.svg"
+        }
+      }
+    },
+    "hostinger": {
+      "name": "Hostinger",
+      "monochrome": "hostinger.svg",
+      "alternatives": [
+        "hostinger"
+      ],
+      "searchTerms": [
+        "Hostinger"
+      ],
+      "upstreamUrl": "https://www.hostinger.com/",
+      "primaryColour": "#673DE6",
+      "colourTheme": [
+        "#673DE6"
+      ],
+      "color": "hostinger-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "hostinger-text.svg"
         }
       }
     },
@@ -5084,7 +5501,8 @@
       "monochrome": "ibm.svg",
       "alternatives": [
         "ibm",
-        "ibmbob"
+        "ibmbob",
+        "langflow"
       ],
       "fullName": "IBM (Granite)",
       "category": "provider",
@@ -5109,7 +5527,8 @@
       "monochrome": "ibmbob.svg",
       "alternatives": [
         "ibm",
-        "ibmbob"
+        "ibmbob",
+        "langflow"
       ],
       "searchTerms": [
         "IBM Bob"
@@ -5333,6 +5752,55 @@
         }
       }
     },
+    "infomaniak": {
+      "name": "Infomaniak",
+      "monochrome": "infomaniak.svg",
+      "alternatives": [
+        "infomaniak"
+      ],
+      "searchTerms": [
+        "Infomaniak"
+      ],
+      "upstreamUrl": "https://www.infomaniak.com/en",
+      "primaryColour": "#0098FF",
+      "colourTheme": [
+        "#0098FF"
+      ],
+      "color": "infomaniak-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "infomaniak-text.svg"
+        }
+      }
+    },
+    "intel": {
+      "name": "Intel",
+      "monochrome": "intel.svg",
+      "alternatives": [
+        "intel"
+      ],
+      "searchTerms": [
+        "Intel"
+      ],
+      "upstreamUrl": "https://www.intel.com/content/www/us/en/homepage.html",
+      "primaryColour": "#00C7FD",
+      "colourTheme": [
+        "#00C7FD",
+        "#000000",
+        "#FFFFFF"
+      ],
+      "primaryColours": {
+        "light": "#00C7FD",
+        "dark": "#00C7FD"
+      },
+      "colorThemes": {
+        "icon": {
+          "light": "intel-color.svg",
+          "dark": "intel-color-dark.svg"
+        }
+      },
+      "color": "intel-color.svg"
+    },
     "internlm": {
       "name": "InternLM",
       "monochrome": "internlm.svg",
@@ -5417,6 +5885,34 @@
       "color": "jetbrains-ai-assistant-color.svg",
       "company": "JetBrains"
     },
+    "jiekou": {
+      "name": "Jiekou AI",
+      "monochrome": "jiekou.svg",
+      "alternatives": [
+        "jiekou"
+      ],
+      "searchTerms": [
+        "Jiekou AI"
+      ],
+      "upstreamUrl": "https://jiekou.ai/en",
+      "colourTheme": [
+        "#0071E3",
+        "#000000",
+        "#FFFFFF"
+      ],
+      "primaryColours": {
+        "light": "#0071E3",
+        "dark": "#0071E3"
+      },
+      "colorThemes": {
+        "icon": {
+          "light": "jiekou-color.svg",
+          "dark": "jiekou-color-dark.svg"
+        }
+      },
+      "primaryColour": "#0071E3",
+      "color": "jiekou-color.svg"
+    },
     "jimeng": {
       "name": "Jimeng",
       "monochrome": "jimeng.svg",
@@ -5427,7 +5923,9 @@
         "doubao",
         "jimeng",
         "trae",
-        "volcengine"
+        "volcengine",
+        "byteplus",
+        "bytedance-seed"
       ],
       "fullName": "Jimeng (\u5373\u68a6)",
       "category": "application",
@@ -5578,6 +6076,30 @@
       "artworks": {
         "text": {
           "monochrome": "kilocode-text.svg"
+        }
+      }
+    },
+    "kimchi": {
+      "name": "Kimchi",
+      "monochrome": "kimchi.svg",
+      "alternatives": [
+        "kimchi"
+      ],
+      "searchTerms": [
+        "Kimchi"
+      ],
+      "upstreamUrl": "https://kimchi.dev/",
+      "primaryColour": "#FF521D",
+      "colourTheme": [
+        "#FF521D"
+      ],
+      "monochromeColours": {
+        "black": "#18181A"
+      },
+      "color": "kimchi-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "kimchi-text.svg"
         }
       }
     },
@@ -5897,6 +6419,31 @@
       "colourTheme": [
         "#4469FC"
       ]
+    },
+    "langflow": {
+      "name": "Langflow",
+      "monochrome": "langflow.svg",
+      "alternatives": [
+        "ibm",
+        "ibmbob",
+        "langflow"
+      ],
+      "searchTerms": [
+        "Langflow"
+      ],
+      "upstreamUrl": "https://www.langflow.org/",
+      "colourTheme": [
+        "#F480FF",
+        "#FF3276",
+        "#7528FC"
+      ],
+      "color": "langflow-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "langflow-text.svg"
+        }
+      },
+      "company": "IBM"
     },
     "langfuse": {
       "name": "Langfuse",
@@ -6304,6 +6851,32 @@
       "upstreamUrl": "https://github.com/steipete/CodexBar/blob/5f93dc3068b3bee3f8753f3772614cc2949c335d/Sources/CodexBar/Resources/ProviderIcon-llmproxy.svg",
       "colourTheme": []
     },
+    "llmrosetta": {
+      "name": "LLM-Rosetta",
+      "monochrome": "llmrosetta.svg",
+      "alternatives": [
+        "llmrosetta"
+      ],
+      "searchTerms": [
+        "LLM-Rosetta"
+      ],
+      "upstreamUrl": "https://github.com/Oaklight/llm-rosetta",
+      "colourTheme": [
+        "#1E293B"
+      ],
+      "primaryColours": {
+        "light": "#1E293B",
+        "dark": "#FFFFFF"
+      },
+      "colorThemes": {
+        "icon": {
+          "light": "llmrosetta-color.svg",
+          "dark": "llmrosetta-color-dark.svg"
+        }
+      },
+      "primaryColour": "#1E293B",
+      "color": "llmrosetta-color.svg"
+    },
     "lmstudio": {
       "name": "LM Studio",
       "monochrome": "lmstudio.svg",
@@ -6401,6 +6974,26 @@
       },
       "company": "LobeHub"
     },
+    "logits": {
+      "name": "Logits",
+      "monochrome": "logits.svg",
+      "alternatives": [
+        "logits"
+      ],
+      "searchTerms": [
+        "Logits"
+      ],
+      "upstreamUrl": "https://logits.com/",
+      "colourTheme": [],
+      "monochromeColours": {
+        "black": "#141414"
+      },
+      "artworks": {
+        "text": {
+          "monochrome": "logits-text.svg"
+        }
+      }
+    },
     "longcat": {
       "name": "LongCat",
       "monochrome": "longcat.svg",
@@ -6494,6 +7087,26 @@
         }
       },
       "company": "Luma"
+    },
+    "lyceum": {
+      "name": "Lyceum",
+      "monochrome": "lyceum.svg",
+      "alternatives": [
+        "lyceum"
+      ],
+      "searchTerms": [
+        "Lyceum"
+      ],
+      "upstreamUrl": "https://lyceum.technology/",
+      "primaryColour": "#000000",
+      "colourTheme": [
+        "#000000"
+      ],
+      "artworks": {
+        "text": {
+          "monochrome": "lyceum-text.svg"
+        }
+      }
     },
     "magic": {
       "name": "Magic",
@@ -6683,6 +7296,26 @@
         }
       }
     },
+    "merge": {
+      "name": "Merge",
+      "monochrome": "merge.svg",
+      "alternatives": [
+        "merge"
+      ],
+      "searchTerms": [
+        "Merge"
+      ],
+      "upstreamUrl": "https://www.merge.dev/",
+      "colourTheme": [],
+      "monochromeColours": {
+        "black": "#2C2A25"
+      },
+      "artworks": {
+        "text": {
+          "monochrome": "merge-text.svg"
+        }
+      }
+    },
     "meshy": {
       "name": "Meshy",
       "monochrome": "meshy.svg",
@@ -6837,6 +7470,27 @@
         }
       }
     },
+    "milvus": {
+      "name": "Milvus",
+      "monochrome": "milvus.svg",
+      "alternatives": [
+        "milvus"
+      ],
+      "searchTerms": [
+        "Milvus"
+      ],
+      "upstreamUrl": "https://milvus.io/",
+      "primaryColour": "#00B3FF",
+      "colourTheme": [
+        "#00B3FF"
+      ],
+      "color": "milvus-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "milvus-text.svg"
+        }
+      }
+    },
     "mimo": {
       "name": "Mimo",
       "monochrome": "mimo.svg",
@@ -6898,6 +7552,50 @@
         }
       }
     },
+    "mixlayer": {
+      "name": "Mixlayer",
+      "monochrome": "mixlayer.svg",
+      "alternatives": [
+        "mixlayer"
+      ],
+      "searchTerms": [
+        "Mixlayer"
+      ],
+      "upstreamUrl": "https://www.mixlayer.com/",
+      "colourTheme": [
+        "#FF2E7E",
+        "#FF6B5A",
+        "#FF9A4D",
+        "#FFD98A"
+      ],
+      "color": "mixlayer-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "mixlayer-text.svg"
+        }
+      }
+    },
+    "mlflow": {
+      "name": "MLflow",
+      "monochrome": "mlflow.svg",
+      "alternatives": [
+        "mlflow"
+      ],
+      "searchTerms": [
+        "MLflow"
+      ],
+      "upstreamUrl": "https://mlflow.org/",
+      "colourTheme": [
+        "#0194E2",
+        "#43C9ED"
+      ],
+      "color": "mlflow-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "mlflow-text.svg"
+        }
+      }
+    },
     "moark": {
       "name": "Moark",
       "monochrome": "moark.svg",
@@ -6913,6 +7611,33 @@
       "artworks": {
         "text": {
           "monochrome": "moark-text.svg"
+        }
+      }
+    },
+    "modal": {
+      "name": "Modal",
+      "monochrome": "modal.svg",
+      "alternatives": [
+        "modal"
+      ],
+      "searchTerms": [
+        "Modal"
+      ],
+      "upstreamUrl": "https://modal.com/",
+      "primaryColour": "#09AF58",
+      "colourTheme": [
+        "#09AF58",
+        "#62DE61",
+        "#80EE64",
+        "#BFF9B4"
+      ],
+      "monochromeColours": {
+        "black": "#0B0B0B"
+      },
+      "color": "modal-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "modal-text.svg"
         }
       }
     },
@@ -6985,6 +7710,26 @@
         }
       },
       "company": "Alibaba"
+    },
+    "modular": {
+      "name": "Modular",
+      "monochrome": "modular.svg",
+      "alternatives": [
+        "modular"
+      ],
+      "searchTerms": [
+        "Modular"
+      ],
+      "upstreamUrl": "https://www.modular.com/",
+      "primaryColour": "#000000",
+      "colourTheme": [
+        "#000000"
+      ],
+      "artworks": {
+        "text": {
+          "monochrome": "modular-text.svg"
+        }
+      }
     },
     "monica": {
       "name": "Monica",
@@ -7297,6 +8042,27 @@
       ],
       "color": "nanogpt-color.svg"
     },
+    "nearai": {
+      "name": "NEAR AI",
+      "monochrome": "nearai.svg",
+      "alternatives": [
+        "nearai"
+      ],
+      "searchTerms": [
+        "NEAR AI"
+      ],
+      "upstreamUrl": "https://near.ai/",
+      "primaryColour": "#0091FD",
+      "colourTheme": [
+        "#0091FD"
+      ],
+      "artworks": {
+        "text": {
+          "color": "nearai-text-color.svg",
+          "monochrome": "nearai-text.svg"
+        }
+      }
+    },
     "nebius": {
       "name": "Nebius",
       "monochrome": "nebius.svg",
@@ -7320,6 +8086,30 @@
         }
       },
       "company": "Nebius"
+    },
+    "neon": {
+      "name": "Neon",
+      "monochrome": "neon.svg",
+      "alternatives": [
+        "databricks",
+        "dbrx",
+        "neon"
+      ],
+      "searchTerms": [
+        "Neon"
+      ],
+      "upstreamUrl": "https://neon.com/",
+      "primaryColour": "#34D59A",
+      "colourTheme": [
+        "#34D59A"
+      ],
+      "color": "neon-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "neon-text.svg"
+        }
+      },
+      "company": "Databricks"
     },
     "neuralwatt": {
       "name": "Neuralwatt",
@@ -7950,6 +8740,27 @@
         }
       }
     },
+    "oracle": {
+      "name": "Oracle",
+      "monochrome": "oracle.svg",
+      "alternatives": [
+        "oracle"
+      ],
+      "searchTerms": [
+        "Oracle"
+      ],
+      "upstreamUrl": "https://www.oracle.com/cloud/",
+      "primaryColour": "#C74634",
+      "colourTheme": [
+        "#C74634"
+      ],
+      "color": "oracle-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "oracle-text.svg"
+        }
+      }
+    },
     "orcarouter": {
       "name": "OrcaRouter",
       "monochrome": "orcarouter.svg",
@@ -7967,6 +8778,58 @@
         "#0160E6"
       ],
       "color": "orcarouter-color.svg"
+    },
+    "ovhcloud": {
+      "name": "OVHcloud",
+      "monochrome": "ovhcloud.svg",
+      "alternatives": [
+        "ovhcloud"
+      ],
+      "searchTerms": [
+        "OVHcloud"
+      ],
+      "upstreamUrl": "https://www.ovhcloud.com/en/",
+      "colourTheme": [
+        "#000E9C"
+      ],
+      "primaryColours": {
+        "light": "#000E9C",
+        "dark": "#FFFFFF"
+      },
+      "colorThemes": {
+        "icon": {
+          "light": "ovhcloud-color.svg",
+          "dark": "ovhcloud-color-dark.svg"
+        }
+      },
+      "primaryColour": "#000E9C",
+      "color": "ovhcloud-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "ovhcloud-text.svg"
+        }
+      }
+    },
+    "paddlepaddle": {
+      "name": "PaddlePaddle",
+      "monochrome": "paddlepaddle.svg",
+      "alternatives": [
+        "paddlepaddle"
+      ],
+      "searchTerms": [
+        "PaddlePaddle"
+      ],
+      "upstreamUrl": "https://www.paddlepaddle.org.cn/en",
+      "primaryColour": "#2932E1",
+      "colourTheme": [
+        "#2932E1"
+      ],
+      "color": "paddlepaddle-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "paddlepaddle-text.svg"
+        }
+      }
     },
     "palm": {
       "name": "PaLM",
@@ -8405,6 +9268,69 @@
         }
       }
     },
+    "primeintellect": {
+      "name": "Prime Intellect",
+      "monochrome": "primeintellect.svg",
+      "alternatives": [
+        "primeintellect"
+      ],
+      "searchTerms": [
+        "Prime Intellect"
+      ],
+      "upstreamUrl": "https://www.primeintellect.ai/",
+      "primaryColour": "#000000",
+      "colourTheme": [
+        "#000000"
+      ],
+      "artworks": {
+        "text": {
+          "monochrome": "primeintellect-text.svg"
+        }
+      }
+    },
+    "privatemode": {
+      "name": "Privatemode",
+      "monochrome": "privatemode.svg",
+      "alternatives": [
+        "privatemode"
+      ],
+      "searchTerms": [
+        "Privatemode"
+      ],
+      "upstreamUrl": "https://www.privatemode.ai/",
+      "primaryColour": "#124A34",
+      "colourTheme": [
+        "#124A34",
+        "#0A271C"
+      ],
+      "color": "privatemode-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "privatemode-text.svg"
+        }
+      }
+    },
+    "proton": {
+      "name": "Proton",
+      "monochrome": "proton.svg",
+      "alternatives": [
+        "proton"
+      ],
+      "searchTerms": [
+        "Proton"
+      ],
+      "upstreamUrl": "https://proton.me/",
+      "primaryColour": "#6D4AFF",
+      "colourTheme": [
+        "#6D4AFF"
+      ],
+      "color": "proton-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "proton-text.svg"
+        }
+      }
+    },
     "prunaai": {
       "name": "PrunaAI",
       "monochrome": "prunaai.svg",
@@ -8456,6 +9382,52 @@
       "artworks": {
         "text": {
           "monochrome": "pydanticai-text.svg"
+        }
+      }
+    },
+    "pytorch": {
+      "name": "PyTorch",
+      "monochrome": "pytorch.svg",
+      "alternatives": [
+        "pytorch"
+      ],
+      "searchTerms": [
+        "PyTorch"
+      ],
+      "upstreamUrl": "https://pytorch.org/",
+      "primaryColour": "#EE4C2C",
+      "colourTheme": [
+        "#EE4C2C"
+      ],
+      "monochromeColours": {
+        "black": "#252525"
+      },
+      "color": "pytorch-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "pytorch-text.svg"
+        }
+      }
+    },
+    "qdrant": {
+      "name": "Qdrant",
+      "monochrome": "qdrant.svg",
+      "alternatives": [
+        "qdrant"
+      ],
+      "searchTerms": [
+        "Qdrant"
+      ],
+      "upstreamUrl": "https://qdrant.tech/",
+      "colourTheme": [
+        "#DC244C",
+        "#FF516B",
+        "#9E0D38"
+      ],
+      "color": "qdrant-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "qdrant-text.svg"
         }
       }
     },
@@ -8542,6 +9514,48 @@
         }
       },
       "company": "Alibaba"
+    },
+    "qualcomm": {
+      "name": "Qualcomm",
+      "monochrome": "qualcomm.svg",
+      "alternatives": [
+        "qualcomm"
+      ],
+      "searchTerms": [
+        "Qualcomm"
+      ],
+      "upstreamUrl": "https://www.qualcomm.com/",
+      "primaryColour": "#3253DC",
+      "colourTheme": [
+        "#3253DC"
+      ],
+      "color": "qualcomm-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "qualcomm-text.svg"
+        }
+      }
+    },
+    "qvac": {
+      "name": "QVAC",
+      "monochrome": "qvac.svg",
+      "alternatives": [
+        "qvac"
+      ],
+      "searchTerms": [
+        "QVAC"
+      ],
+      "upstreamUrl": "https://qvac.tether.io/",
+      "primaryColour": "#16E3C1",
+      "colourTheme": [
+        "#16E3C1"
+      ],
+      "color": "qvac-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "qvac-text.svg"
+        }
+      }
     },
     "qwen": {
       "name": "Qwen",
@@ -8653,6 +9667,26 @@
         }
       }
     },
+    "rapidmlx": {
+      "name": "Rapid-MLX",
+      "monochrome": "rapidmlx.svg",
+      "alternatives": [
+        "rapidmlx"
+      ],
+      "searchTerms": [
+        "Rapid-MLX"
+      ],
+      "upstreamUrl": "https://rapidmlx.com/",
+      "colourTheme": [],
+      "monochromeColours": {
+        "black": "#0A0A0A"
+      },
+      "artworks": {
+        "text": {
+          "monochrome": "rapidmlx-text.svg"
+        }
+      }
+    },
     "raycast": {
       "name": "Raycast",
       "monochrome": "raycast.svg",
@@ -8710,6 +9744,39 @@
       "artworks": {
         "text": {
           "monochrome": "reflection-text.svg"
+        }
+      }
+    },
+    "regolo": {
+      "name": "Regolo AI",
+      "monochrome": "regolo.svg",
+      "alternatives": [
+        "regolo"
+      ],
+      "searchTerms": [
+        "Regolo AI"
+      ],
+      "upstreamUrl": "https://regolo.ai/",
+      "colourTheme": [
+        "#58E388",
+        "#000000"
+      ],
+      "primaryColours": {
+        "light": "#58E388",
+        "dark": "#58E388"
+      },
+      "colorThemes": {
+        "icon": {
+          "light": "regolo-color.svg",
+          "dark": "regolo-color-dark.svg"
+        }
+      },
+      "primaryColour": "#58E388",
+      "color": "regolo-color.svg",
+      "artworks": {
+        "text": {
+          "color": "regolo-text-color.svg",
+          "monochrome": "regolo-text.svg"
         }
       }
     },
@@ -8807,6 +9874,47 @@
         }
       },
       "company": "Replit"
+    },
+    "requesty": {
+      "name": "Requesty",
+      "monochrome": "requesty.svg",
+      "alternatives": [
+        "requesty"
+      ],
+      "searchTerms": [
+        "Requesty"
+      ],
+      "upstreamUrl": "https://www.requesty.ai/",
+      "primaryColour": "#1677FF",
+      "colourTheme": [
+        "#1677FF"
+      ],
+      "color": "requesty-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "requesty-text.svg"
+        }
+      }
+    },
+    "respan": {
+      "name": "Respan",
+      "monochrome": "respan.svg",
+      "alternatives": [
+        "respan"
+      ],
+      "searchTerms": [
+        "Respan"
+      ],
+      "upstreamUrl": "https://www.respan.ai/",
+      "primaryColour": "#000000",
+      "colourTheme": [
+        "#000000"
+      ],
+      "artworks": {
+        "text": {
+          "monochrome": "respan-text.svg"
+        }
+      }
     },
     "respira": {
       "name": "Respira",
@@ -8983,6 +10091,29 @@
         }
       }
     },
+    "salad": {
+      "name": "Salad",
+      "monochrome": "salad.svg",
+      "alternatives": [
+        "salad"
+      ],
+      "searchTerms": [
+        "Salad"
+      ],
+      "upstreamUrl": "https://salad.com/",
+      "primaryColour": "#53A626",
+      "colourTheme": [
+        "#53A626",
+        "#B2D530",
+        "#1F4F22"
+      ],
+      "color": "salad-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "salad-text.svg"
+        }
+      }
+    },
     "sambanova": {
       "name": "SambaNova",
       "monochrome": "sambanova.svg",
@@ -9012,6 +10143,45 @@
         }
       }
     },
+    "sap": {
+      "name": "SAP",
+      "monochrome": "sap.svg",
+      "alternatives": [
+        "sap"
+      ],
+      "searchTerms": [
+        "SAP"
+      ],
+      "upstreamUrl": "https://www.sap.com/",
+      "colourTheme": [
+        "#00B1EB",
+        "#009AD9",
+        "#007FC4",
+        "#006EB8",
+        "#0069B4"
+      ],
+      "color": "sap-color.svg"
+    },
+    "sarvam": {
+      "name": "Sarvam AI",
+      "monochrome": "sarvam.svg",
+      "alternatives": [
+        "sarvam"
+      ],
+      "searchTerms": [
+        "Sarvam AI"
+      ],
+      "upstreamUrl": "https://www.sarvam.ai/",
+      "primaryColour": "#000000",
+      "colourTheme": [
+        "#000000"
+      ],
+      "artworks": {
+        "text": {
+          "monochrome": "sarvam-text.svg"
+        }
+      }
+    },
     "saygm": {
       "name": "SayGM",
       "monochrome": "saygm.svg",
@@ -9035,6 +10205,27 @@
       "artworks": {
         "text": {
           "monochrome": "saygm-text.svg"
+        }
+      }
+    },
+    "scaleway": {
+      "name": "Scaleway",
+      "monochrome": "scaleway.svg",
+      "alternatives": [
+        "scaleway"
+      ],
+      "searchTerms": [
+        "Scaleway"
+      ],
+      "upstreamUrl": "https://www.scaleway.com/en/",
+      "primaryColour": "#4F0699",
+      "colourTheme": [
+        "#4F0699"
+      ],
+      "color": "scaleway-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "scaleway-text.svg"
         }
       }
     },
@@ -9134,6 +10325,30 @@
         },
         "text": {
           "monochrome": "sensenova-text.svg"
+        }
+      }
+    },
+    "sidehop": {
+      "name": "Sidehop",
+      "monochrome": "sidehop.svg",
+      "alternatives": [
+        "sidehop"
+      ],
+      "searchTerms": [
+        "Sidehop"
+      ],
+      "upstreamUrl": "https://sidehop.com/",
+      "primaryColour": "#19E76E",
+      "colourTheme": [
+        "#19E76E"
+      ],
+      "monochromeColours": {
+        "black": "#111111"
+      },
+      "color": "sidehop-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "sidehop-text.svg"
         }
       }
     },
@@ -9463,6 +10678,37 @@
         }
       }
     },
+    "stackit": {
+      "name": "STACKIT",
+      "monochrome": "stackit.svg",
+      "alternatives": [
+        "stackit"
+      ],
+      "searchTerms": [
+        "STACKIT"
+      ],
+      "upstreamUrl": "https://stackit.com/en",
+      "primaryColour": "#0A1F2E",
+      "colourTheme": [
+        "#0A1F2E"
+      ],
+      "primaryColours": {
+        "light": "#0A1F2E",
+        "dark": "#FFFFFF"
+      },
+      "colorThemes": {
+        "icon": {
+          "light": "stackit-color.svg",
+          "dark": "stackit-color-dark.svg"
+        }
+      },
+      "color": "stackit-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "stackit-text.svg"
+        }
+      }
+    },
     "standardcompute": {
       "name": "Standard Compute",
       "monochrome": "standardcompute.svg",
@@ -9526,6 +10772,26 @@
       "colourTheme": [
         "#0F766E"
       ]
+    },
+    "stencil": {
+      "name": "Stencil",
+      "monochrome": "stencil.svg",
+      "alternatives": [
+        "stencil"
+      ],
+      "searchTerms": [
+        "Stencil"
+      ],
+      "upstreamUrl": "https://stencil.so/",
+      "primaryColour": "#000000",
+      "colourTheme": [
+        "#000000"
+      ],
+      "artworks": {
+        "text": {
+          "monochrome": "stencil-text.svg"
+        }
+      }
     },
     "stepfun": {
       "name": "Stepfun",
@@ -9621,6 +10887,27 @@
       "artworks": {
         "text": {
           "monochrome": "sub2api-text.svg"
+        }
+      }
+    },
+    "subconscious": {
+      "name": "Subconscious",
+      "monochrome": "subconscious.svg",
+      "alternatives": [
+        "subconscious"
+      ],
+      "searchTerms": [
+        "Subconscious"
+      ],
+      "upstreamUrl": "https://www.subconscious.dev/",
+      "primaryColour": "#FF5C28",
+      "colourTheme": [
+        "#FF5C28"
+      ],
+      "color": "subconscious-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "subconscious-text.svg"
         }
       }
     },
@@ -9885,6 +11172,30 @@
       },
       "company": "Tencent"
     },
+    "tenstorrent": {
+      "name": "Tenstorrent",
+      "monochrome": "tenstorrent.svg",
+      "alternatives": [
+        "tenstorrent"
+      ],
+      "searchTerms": [
+        "Tenstorrent"
+      ],
+      "upstreamUrl": "https://tenstorrent.com/",
+      "primaryColour": "#3EB7DE",
+      "colourTheme": [
+        "#3EB7DE"
+      ],
+      "monochromeColours": {
+        "black": "#202020"
+      },
+      "color": "tenstorrent-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "tenstorrent-text.svg"
+        }
+      }
+    },
     "thegrid": {
       "name": "The Grid AI",
       "monochrome": "thegrid.svg",
@@ -9950,6 +11261,37 @@
       "artworks": {
         "text": {
           "monochrome": "tii-text.svg"
+        }
+      }
+    },
+    "tinfoil": {
+      "name": "Tinfoil",
+      "monochrome": "tinfoil.svg",
+      "alternatives": [
+        "tinfoil"
+      ],
+      "searchTerms": [
+        "Tinfoil"
+      ],
+      "upstreamUrl": "https://tinfoil.sh/",
+      "primaryColour": "#004444",
+      "colourTheme": [
+        "#004444"
+      ],
+      "primaryColours": {
+        "light": "#004444",
+        "dark": "#FFFFFF"
+      },
+      "colorThemes": {
+        "icon": {
+          "light": "tinfoil-color.svg",
+          "dark": "tinfoil-color-dark.svg"
+        }
+      },
+      "color": "tinfoil-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "tinfoil-text.svg"
         }
       }
     },
@@ -10030,7 +11372,9 @@
         "doubao",
         "jimeng",
         "trae",
-        "volcengine"
+        "volcengine",
+        "byteplus",
+        "bytedance-seed"
       ],
       "fullName": "TRAE",
       "category": "application",
@@ -10175,6 +11519,28 @@
       "artworks": {
         "text": {
           "monochrome": "udio-text.svg"
+        }
+      }
+    },
+    "uncensoredlabs": {
+      "name": "UncensoredLabs",
+      "monochrome": "uncensoredlabs.svg",
+      "alternatives": [
+        "uncensoredlabs"
+      ],
+      "searchTerms": [
+        "UncensoredLabs"
+      ],
+      "upstreamUrl": "https://uncensoredlabs.dev/",
+      "colourTheme": [],
+      "monochromeColours": {
+        "black": "#080808",
+        "white": "#F0EFEB"
+      },
+      "color": "uncensoredlabs-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "uncensoredlabs-text.svg"
         }
       }
     },
@@ -10378,6 +11744,28 @@
       },
       "company": "Vercel"
     },
+    "verda": {
+      "name": "Verda",
+      "monochrome": "verda.svg",
+      "alternatives": [
+        "verda"
+      ],
+      "searchTerms": [
+        "Verda"
+      ],
+      "upstreamUrl": "https://verda.com/",
+      "primaryColour": "#3480FC",
+      "colourTheme": [
+        "#3480FC",
+        "#020C22"
+      ],
+      "color": "verda-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "verda-text.svg"
+        }
+      }
+    },
     "vertexai": {
       "name": "VertexAI",
       "monochrome": "vertexai.svg",
@@ -10498,7 +11886,9 @@
         "doubao",
         "jimeng",
         "trae",
-        "volcengine"
+        "volcengine",
+        "byteplus",
+        "bytedance-seed"
       ],
       "fullName": "Volcengine (\u706b\u5c71\u5f15\u64ce)",
       "category": "provider",
@@ -10563,6 +11953,30 @@
       "artworks": {
         "text": {
           "monochrome": "voyage-text.svg"
+        }
+      }
+    },
+    "vultr": {
+      "name": "Vultr",
+      "monochrome": "vultr.svg",
+      "alternatives": [
+        "vultr"
+      ],
+      "searchTerms": [
+        "Vultr"
+      ],
+      "upstreamUrl": "https://www.vultr.com/",
+      "primaryColour": "#007BFC",
+      "colourTheme": [
+        "#007BFC",
+        "#0066FF",
+        "#51B9FF",
+        "#142149"
+      ],
+      "color": "vultr-color.svg",
+      "artworks": {
+        "text": {
+          "monochrome": "vultr-text.svg"
         }
       }
     },

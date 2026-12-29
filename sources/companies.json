@@ -50,7 +50,7 @@
       }
     },
     "ByteDance": {
-      "icons": ["bytedance", "capcut", "coze", "doubao", "jimeng", "trae", "volcengine"]
+      "icons": ["bytedance", "capcut", "coze", "doubao", "jimeng", "trae", "volcengine", "byteplus", "bytedance-seed"]
     },
     "Cloudflare": {
       "icons": ["cloudflare", "workersai", "replicate"],
@@ -79,6 +79,12 @@
     "CrofAI": {
       "icons": ["crofai", "crof"]
     },
+    "Databricks": {
+      "icons": ["databricks", "dbrx", "neon"],
+      "sources": {
+        "neon": "https://neon.com/about-us"
+      }
+    },
     "Google": {
       "icons": ["google", "gemini", "geminicli", "vertexai", "googlecloud", "aistudio", "gemma", "colab", "notebooklm", "deepmind", "antigravity", "nanobanana", "palm"]
     },
@@ -92,7 +98,10 @@
       }
     },
     "IBM": {
-      "icons": ["ibm", "ibmbob"]
+      "icons": ["ibm", "ibmbob", "langflow"],
+      "sources": {
+        "langflow": "https://www.dbta.com/Editorial/News-Flashes/IBM-Officially-Closes-Acquisition-of-DataStax-169711.aspx"
+      }
     },
     "iFlytek": {
       "icons": ["iflytekcloud", "spark"]

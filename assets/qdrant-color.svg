@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-8.103 -2.713 85.536 85.536" fill="none">
+<title>Qdrant</title><g clip-path="url(#a0)">
+<path d="M34.642 0L0 20V60L34.642 80L47.632 72.5V57.5L34.642 65L12.992 52.5V27.5L34.642 15L56.292 27.5V77.5L69.284 70V20L34.642 0Z" fill="#dc244c" stroke="none" />
+<path d="M21.652 32.5V47.5L34.642 55L47.632 47.5V32.5L34.642 25L21.652 32.5Z" fill="#dc244c" stroke="none" />
+<path d="M47.632 57.5V72.5L34.642 80V65L47.632 57.5Z" fill="#9e0d38" stroke="none" />
+<path d="M69.284 20V70L56.292 77.5V27.5L69.284 20Z" fill="#9e0d38" stroke="none" />
+<path d="M69.284 20L56.292 27.5L34.642 15L12.992 27.5L0 20L34.642 0L69.284 20Z" fill="#ff516b" stroke="none" />
+<path d="M34.642 65V80L0 60V20L12.992 27.5V52.5L34.642 65Z" fill="#dc244c" stroke="none" />
+<path d="M47.632 32.5L34.642 40L21.652 32.5L34.642 25L47.632 32.5Z" fill="#ff516b" stroke="none" />
+<path d="M34.642 40V55L21.652 47.5V32.5L34.642 40Z" fill="#dc244c" stroke="none" />
+<path d="M47.632 32.5V47.5L34.642 55V40L47.632 32.5Z" fill="#9e0d38" stroke="none" />
+
+
+
+
+
+
+</g>
+<defs>
+<clipPath id="a0">
+<rect width="300" height="80" fill="white" />
+</clipPath>
+</defs>
+</svg>

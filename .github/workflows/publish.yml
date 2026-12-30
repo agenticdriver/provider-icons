@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   publish:
-    if: github.repository == 'agenticdriver/provider-icons' && github.ref == 'refs/heads/main'
+    if: github.repository == 'provider-icons/provider-icons' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:

@@ -72,11 +72,11 @@ An `Icon` also has `id`, `name`, `full_name`, `category`, `company`, `aliases`,
 (`light` and `dark`), `monochrome_colours` (`black` and `white`) and `upstream_url`.
 
 The rules match the
-[JavaScript library](https://github.com/agenticdriver/provider-icons/blob/main/docs/api.md),
+[JavaScript library](https://github.com/provider-icons/provider-icons/blob/main/docs/api.md),
 without its `combine` and `avatar` layouts.
 
 ## License
 
-[MIT](https://github.com/agenticdriver/provider-icons/blob/main/LICENSE), with artwork
-sources in [NOTICE](https://github.com/agenticdriver/provider-icons/blob/main/NOTICE).
+[MIT](https://github.com/provider-icons/provider-icons/blob/main/LICENSE), with artwork
+sources in [NOTICE](https://github.com/provider-icons/provider-icons/blob/main/NOTICE).
 Names and logos belong to their owners; inclusion does not imply endorsement.

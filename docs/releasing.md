@@ -8,12 +8,12 @@ Release from a clean, committed `main`. Version numbers come from `package.json`
 
 | Destination | Package or artifact | Publication |
 | --- | --- | --- |
-| npm | `@agenticdriver/provider-icons` | `publish.yml`, using npm trusted publishing |
+| npm | `provider-icons` | `publish.yml`, using npm trusted publishing |
 | jsDelivr / UNPKG | The public npm package and its SVG files | Automatic CDN mirrors; verify exact versioned URLs |
-| npm | `@agenticdriver/provider-icons-iconify` | `publish-packages.yml` |
+| npm | `@provider-icons/iconify` | `publish-packages.yml` |
 | PyPI | `provider-icons` | `publish-packages.yml` |
 | crates.io | `provider-icons` | `publish-packages.yml` |
-| GitHub Releases | `agenticdriver-provider-icons-VERSION.tgz` and `SHA256SUMS` | The same checked archive used for npm |
+| GitHub Releases | `provider-icons-VERSION.tgz` and `SHA256SUMS` | The same checked archive used for npm |
 
 pnpm, Yarn, Bun and Deno use npm, so they need no separate publisher. Native
 consumers use the SVG/JSON archive. JSR would duplicate this package's distribution;
@@ -32,7 +32,7 @@ for consumers without improving access to this public library.
    then run `npm run review:record`. Preparation fails without this
    ([details](../CONTRIBUTING.md#show-every-logo-change)).
 4. Commit the changes, reconcile with live `origin/main`, and push `main`.
-5. Ensure [Package checks](https://github.com/agenticdriver/provider-icons/actions/workflows/ci.yml) succeeds.
+5. Ensure [Package checks](https://github.com/provider-icons/provider-icons/actions/workflows/ci.yml) succeeds.
 
 For a local candidate, after committing:
 
@@ -55,11 +55,11 @@ Use the workflow's Node 24 and npm 11.20.0 when reproducing archive bytes locall
 
 ## Publish
 
-Dispatch [Publish package](https://github.com/agenticdriver/provider-icons/actions/workflows/publish.yml)
+Dispatch [Publish package](https://github.com/provider-icons/provider-icons/actions/workflows/publish.yml)
 from `main`, choosing `all`, `npm` or `github`:
 
 ```sh
-gh workflow run publish.yml --repo agenticdriver/provider-icons --ref main -f target=all
+gh workflow run publish.yml --repo provider-icons/provider-icons --ref main -f target=all
 ```
 
 The workflow runs on a GitHub-hosted Ubuntu runner, prepares and tests one archive,
@@ -91,10 +91,10 @@ publication uses `gh` authentication. Keep credentials out of source and artifac
 The Python, Rust and Iconify packages take their version and artwork from this
 repository, so a release needs no change in `packages/`. Their generated files stay
 in `work/packages/`. After publishing the main package, dispatch
-[Publish language packages](https://github.com/agenticdriver/provider-icons/actions/workflows/publish-packages.yml):
+[Publish language packages](https://github.com/provider-icons/provider-icons/actions/workflows/publish-packages.yml):
 
 ```sh
-gh workflow run publish-packages.yml --repo agenticdriver/provider-icons --ref main -f target=all
+gh workflow run publish-packages.yml --repo provider-icons/provider-icons --ref main -f target=all
 ```
 
 It runs the same checks as CI, then publishes to each registry through OIDC. A
@@ -113,11 +113,11 @@ npm requires the package to exist before configuring its trusted publisher.
 Configure this exact relationship after that first upload:
 
 ```sh
-npm trust github @agenticdriver/provider-icons \
-  --repository agenticdriver/provider-icons \
+npm trust github provider-icons \
+  --repository provider-icons/provider-icons \
   --file publish.yml \
   --allow-publish --yes
-npm trust list @agenticdriver/provider-icons
+npm trust list provider-icons
 ```
 
 No GitHub environment is part of this binding. The workflow grants `id-token:
@@ -137,7 +137,7 @@ provenance linking the published artifact to the repository and workflow.
 
 ```sh
 npm run release:verify
-npm view @agenticdriver/provider-icons dist-tags --json
+npm view provider-icons dist-tags --json
 ```
 
 Install the exact registry version into a fresh project and run a core lookup and

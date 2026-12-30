@@ -1,12 +1,12 @@
 {
-  "name": "@agenticdriver/provider-icons",
-  "version": "1.3.0",
+  "name": "provider-icons",
+  "version": "1.4.0-alpha.1",
   "description": "AI provider and product icons for React, JavaScript and native apps",
   "type": "module",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/agenticdriver/provider-icons.git"
+    "url": "https://github.com/provider-icons/provider-icons.git"
   },
   "exports": {
     ".": {
@@ -87,7 +87,7 @@
   },
   "publishConfig": {
     "access": "public",
-    "tag": "latest"
+    "tag": "alpha"
   },
   "sideEffects": false,
   "peerDependencies": {
@@ -109,7 +109,7 @@
   },
   "homepage": "https://agenticdriver.dev/icons",
   "bugs": {
-    "url": "https://github.com/agenticdriver/provider-icons/issues"
+    "url": "https://github.com/provider-icons/provider-icons/issues"
   },
   "keywords": [
     "icons",

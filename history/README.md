@@ -1,6 +1,6 @@
 # Logo history
 
-Logos that brands retired, kept in `@agenticdriver/provider-icons` under `history/`.
+Logos that brands retired, kept in `provider-icons` under `history/`.
 They never appear in lookups, search, components or the icon font, which always use each
 brand's current logo. An app that does not import them does not bundle them.
 
@@ -11,10 +11,10 @@ brand's current logo. An app that does not import them does not bundle them.
 - where each file came from (`sources`): the original source and commit, and the file's SHA-256 hash.
 
 ```js
-import history from '@agenticdriver/provider-icons/history.json' with { type: 'json' };
+import history from 'provider-icons/history.json' with { type: 'json' };
 
 const [previous] = history.icons.ideogram;
-const url = import.meta.resolve(`@agenticdriver/provider-icons/history/${previous.files.icon.monochrome}`);
+const url = import.meta.resolve(`provider-icons/history/${previous.files.icon.monochrome}`);
 ```
 
 Archived files keep their original bytes. Monochrome files use `currentColor`, and they pass the same SVG allowlist as the current logos: no scripts, external references or embedded images.

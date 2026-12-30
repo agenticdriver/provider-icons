@@ -2,7 +2,7 @@
 
 [Back to the README](../README.md) · [API reference](api.md)
 
-`@agenticdriver/provider-icons` is an ESM library containing JavaScript,
+`provider-icons` is an ESM library containing JavaScript,
 TypeScript declarations and SVG assets. It has no platform-specific binaries.
 Use a modern ESM-capable runtime or browser; the React entrypoint requires your
 application's React 18.3.1 or 19. React is an optional peer dependency. See the
@@ -14,19 +14,19 @@ Install it as a project dependency using one package manager:
 
 | Client | Install |
 | --- | --- |
-| npm | `npm install @agenticdriver/provider-icons` |
-| pnpm | `pnpm add @agenticdriver/provider-icons` |
-| Yarn | `yarn add @agenticdriver/provider-icons` |
-| Bun | `bun add @agenticdriver/provider-icons` |
-| Deno | `deno add npm:@agenticdriver/provider-icons` |
+| npm | `npm install provider-icons` |
+| pnpm | `pnpm add provider-icons` |
+| Yarn | `yarn add provider-icons` |
+| Bun | `bun add provider-icons` |
+| Deno | `deno add npm:provider-icons` |
 
 These clients consume the same npm package. Commit the generated lockfile.
-To pin a release explicitly, install `@agenticdriver/provider-icons@1.3.0`.
+To pin a release explicitly, install `provider-icons@1.4.0-alpha.1`.
 
 Check an npm installation:
 
 ```sh
-node --input-type=module -e "import { searchProviderIcons } from '@agenticdriver/provider-icons'; console.log(searchProviderIcons('千问')[0].id)"
+node --input-type=module -e "import { searchProviderIcons } from 'provider-icons'; console.log(searchProviderIcons('千问')[0].id)"
 ```
 
 Expected output: `qwen`. See the [React and JavaScript examples](../README.md).
@@ -34,7 +34,7 @@ Expected output: `qwen`. See the [React and JavaScript examples](../README.md).
 ### Update
 
 ```sh
-npm install @agenticdriver/provider-icons
+npm install provider-icons
 ```
 
 For another package manager, repeat its install command above. A CDN URL or
@@ -43,21 +43,21 @@ archive pinned to a version changes only when you deliberately update it.
 ### Remove
 
 ```sh
-npm uninstall @agenticdriver/provider-icons
+npm uninstall provider-icons
 ```
 
 The equivalent commands are `pnpm remove`, `yarn remove`, `bun remove`, and
-`deno remove npm:@agenticdriver/provider-icons`. Remove application imports too.
+`deno remove npm:provider-icons`. Remove application imports too.
 
 ## CDN
 
-[jsDelivr](https://www.jsdelivr.com/package/npm/@agenticdriver/provider-icons)
-and [UNPKG](https://unpkg.com/@agenticdriver/provider-icons@1.3.0/)
+[jsDelivr](https://www.jsdelivr.com/package/npm/provider-icons)
+and [UNPKG](https://unpkg.com/provider-icons@1.4.0-alpha.1/)
 serve the public npm package. Use a full version and filename for reproducible URLs.
 
 ```html
 <img
-  src="https://cdn.jsdelivr.net/npm/@agenticdriver/provider-icons@1.3.0/assets/claude-color.svg"
+  src="https://cdn.jsdelivr.net/npm/provider-icons@1.4.0-alpha.1/assets/claude-color.svg"
   width="32" height="32" alt="Claude"
 />
 ```
@@ -65,7 +65,7 @@ serve the public npm package. Use a full version and filename for reproducible U
 The equivalent UNPKG asset is:
 
 ```text
-https://unpkg.com/@agenticdriver/provider-icons@1.3.0/assets/claude-color.svg
+https://unpkg.com/provider-icons@1.4.0-alpha.1/assets/claude-color.svg
 ```
 
 For browser JavaScript without a bundler:
@@ -73,7 +73,7 @@ For browser JavaScript without a bundler:
 ```html
 <span id="provider-icon"></span>
 <script type="module">
-  import { mountProviderIcon } from 'https://cdn.jsdelivr.net/npm/@agenticdriver/provider-icons@1.3.0/dom.js';
+  import { mountProviderIcon } from 'https://cdn.jsdelivr.net/npm/provider-icons@1.4.0-alpha.1/dom.js';
   mountProviderIcon('#provider-icon', 'claude', { style: 'color', size: 32, label: 'Claude' });
 </script>
 ```
@@ -86,28 +86,28 @@ use inline SVG, a component, or a CSS mask when you need `currentColor`.
 
 | For | Install | Guide |
 | --- | --- | --- |
-| Python | `pip install provider-icons` | [README](https://github.com/agenticdriver/provider-icons/blob/main/packages/python/README.md) |
-| Rust | `cargo add provider-icons` | [README](https://github.com/agenticdriver/provider-icons/blob/main/packages/rust/README.md) |
-| Vue, Svelte, Tailwind CSS | `npm install @agenticdriver/provider-icons-iconify` | [README](https://github.com/agenticdriver/provider-icons/blob/main/packages/iconify/README.md) |
+| Python | `pip install provider-icons` | [README](https://github.com/provider-icons/provider-icons/blob/main/packages/python/README.md) |
+| Rust | `cargo add provider-icons` | [README](https://github.com/provider-icons/provider-icons/blob/main/packages/rust/README.md) |
+| Vue, Svelte, Tailwind CSS | `npm install @provider-icons/iconify` | [README](https://github.com/provider-icons/provider-icons/blob/main/packages/iconify/README.md) |
 
 They share this library's version, icon IDs and artwork.
 
 ## Archives and native apps
 
-[GitHub Releases](https://github.com/agenticdriver/provider-icons/releases) also
+[GitHub Releases](https://github.com/provider-icons/provider-icons/releases) also
 provide the same npm-format archive with `SHA256SUMS`. JavaScript projects can
 install a specific archive directly:
 
 ```sh
-npm install --save-exact https://github.com/agenticdriver/provider-icons/releases/download/v1.3.0/agenticdriver-provider-icons-1.3.0.tgz
+npm install --save-exact https://github.com/provider-icons/provider-icons/releases/download/v1.3.0/agenticdriver-provider-icons-1.3.0.tgz
 ```
 
 For Go, GTK and other native applications, bundle the manifest and assets. No
 language-specific wrapper is required. Download and check a release:
 
 ```sh
-curl -fLO https://github.com/agenticdriver/provider-icons/releases/download/v1.3.0/agenticdriver-provider-icons-1.3.0.tgz
-curl -fLO https://github.com/agenticdriver/provider-icons/releases/download/v1.3.0/SHA256SUMS
+curl -fLO https://github.com/provider-icons/provider-icons/releases/download/v1.3.0/agenticdriver-provider-icons-1.3.0.tgz
+curl -fLO https://github.com/provider-icons/provider-icons/releases/download/v1.3.0/SHA256SUMS
 sha256sum -c SHA256SUMS
 tar -xzf agenticdriver-provider-icons-1.3.0.tgz
 ```

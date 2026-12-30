@@ -1,17 +1,17 @@
 # Provider Icons for Iconify
 
-[Provider Icons](https://agenticdriver.dev/icons) in [Iconify](https://iconify.design/) format, for Vue, Svelte, Tailwind CSS and other Iconify tools. For React or plain JavaScript, use [`@agenticdriver/provider-icons`](https://www.npmjs.com/package/@agenticdriver/provider-icons).
+[Provider Icons](https://agenticdriver.dev/icons) in [Iconify](https://iconify.design/) format, for Vue, Svelte, Tailwind CSS and other Iconify tools. For React or plain JavaScript, use [`provider-icons`](https://www.npmjs.com/package/provider-icons).
 
 ```sh
-npm install @agenticdriver/provider-icons-iconify
+npm install @provider-icons/iconify
 ```
 
 ## Names
 
 | Set | Import from | Colour |
 | --- | --- | --- |
-| `provider-icons` | `@agenticdriver/provider-icons-iconify` | Follows the text colour |
-| `provider-icons-color` | `@agenticdriver/provider-icons-iconify/color` | The brand's own colours |
+| `provider-icons` | `@provider-icons/iconify` | Follows the text colour |
+| `provider-icons-color` | `@provider-icons/iconify/color` | The brand's own colours |
 
 Icon names are the [library's IDs and aliases](https://agenticdriver.dev/icons), with a suffix for other artwork:
 
@@ -23,7 +23,7 @@ Icon names are the [library's IDs and aliases](https://agenticdriver.dev/icons),
 | `-brand` | Logo with name | `provider-icons-color:ai21-brand` |
 | `-light`, `-dark` | Colour logo for a light or dark background | `provider-icons-color:openrouter-dark` |
 
-Each set holds only artwork the brand has: use `provider-icons` where there is no colour logo. Names follow the library's [1.x stability policy](https://github.com/agenticdriver/provider-icons/blob/main/docs/stability.md).
+Each set holds only artwork the brand has: use `provider-icons` where there is no colour logo. Names follow the library's [1.x stability policy](https://github.com/provider-icons/provider-icons/blob/main/docs/stability.md).
 
 ## Vue and Svelte
 
@@ -40,7 +40,7 @@ import vue from '@vitejs/plugin-vue';
 import Icons from 'unplugin-icons/vite';
 import {ExternalPackageIconLoader} from 'unplugin-icons/loaders';
 
-const name = '@agenticdriver/provider-icons-iconify';
+const name = '@provider-icons/iconify';
 
 export default defineConfig({
   plugins: [
@@ -87,7 +87,7 @@ Iconify's own components take a name, but bundle the whole set. `provider-icons`
 ```vue
 <script setup>
 import {Icon, addCollection} from '@iconify/vue/offline';
-import {icons} from '@agenticdriver/provider-icons-iconify';
+import {icons} from '@provider-icons/iconify';
 
 addCollection(icons);
 defineProps(['provider']);
@@ -101,7 +101,7 @@ defineProps(['provider']);
 ```svelte
 <script>
   import Icon, {addCollection} from '@iconify/svelte/dist/OfflineIcon.svelte';
-  import {icons} from '@agenticdriver/provider-icons-iconify';
+  import {icons} from '@provider-icons/iconify';
 
   addCollection(icons);
   let {provider} = $props();
@@ -120,8 +120,8 @@ npm install --save-dev @iconify/tailwind4
 @import "tailwindcss";
 @plugin "@iconify/tailwind4" {
   icon-sets:
-    from-json(provider-icons, "./node_modules/@agenticdriver/provider-icons-iconify/icons.json"),
-    from-json(provider-icons-color, "./node_modules/@agenticdriver/provider-icons-iconify/color/icons.json");
+    from-json(provider-icons, "./node_modules/@provider-icons/iconify/icons.json"),
+    from-json(provider-icons-color, "./node_modules/@provider-icons/iconify/color/icons.json");
 }
 ```
 

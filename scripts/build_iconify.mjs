@@ -10,7 +10,7 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const target = join(root, 'work/packages/iconify');
 const json = path => JSON.parse(readFileSync(join(root, path), 'utf8'));
 
-export const PACKAGE = '@agenticdriver/provider-icons-iconify';
+export const PACKAGE = '@provider-icons/iconify';
 export const PREFIX = 'provider-icons';
 export const COLOUR_PREFIX = `${PREFIX}-color`;
 const NAME = /^[a-z0-9]+(-[a-z0-9]+)*$/; // Iconify's matchIconName
@@ -95,8 +95,8 @@ export function buildSets(manifest, version) {
       info: {
         prefix: set.prefix, name: colour ? 'Provider Icons Color' : 'Provider Icons',
         total: Object.keys(set.icons).length, version,
-        author: {name: 'AgenticDriver', url: 'https://github.com/agenticdriver/provider-icons'},
-        license: {title: 'MIT', spdx: 'MIT', url: 'https://github.com/agenticdriver/provider-icons/blob/main/LICENSE'},
+        author: {name: 'AgenticDriver', url: 'https://github.com/provider-icons/provider-icons'},
+        license: {title: 'MIT', spdx: 'MIT', url: 'https://github.com/provider-icons/provider-icons/blob/main/LICENSE'},
         samples: ['claude', 'openai', 'gemini', 'qwen', 'mistral', 'deepseek'].filter(name => name in set.icons),
         category: 'Logos', palette: colour,
       },

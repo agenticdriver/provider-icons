@@ -10,7 +10,7 @@ import tarfile
 import urllib.parse
 import urllib.request
 
-REGISTRY = 'https://registry.npmjs.org/@agenticdriver%2Fprovider-icons/'
+REGISTRY = 'https://registry.npmjs.org/provider-icons/'
 
 
 def published_size(url):
@@ -67,7 +67,7 @@ def package_files(data, sha256, published=None):
     if published and (total, len(files)) != published:
         raise ValueError('Archive contents differ in size from the published release')
     metadata = json.loads(files.get('package.json', b'{}'))
-    if not isinstance(metadata, dict) or metadata.get('name') != '@agenticdriver/provider-icons':
+    if not isinstance(metadata, dict) or metadata.get('name') != 'provider-icons':
         raise ValueError('Unexpected package identity')
     return files
 

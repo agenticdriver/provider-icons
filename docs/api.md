@@ -7,7 +7,7 @@
 ```tsx
 'use client';
 
-import { Claude } from '@agenticdriver/provider-icons/react';
+import { Claude } from 'provider-icons/react';
 
 export default () => <Claude.Combine size={32} mode="color" />;
 ```
@@ -27,7 +27,7 @@ provider does not include all the other providers' SVGs. For dynamic selection:
 ```tsx
 'use client';
 
-import { ProviderIcon } from '@agenticdriver/provider-icons/react';
+import { ProviderIcon } from 'provider-icons/react';
 
 export default () => <ProviderIcon provider="ppio" artwork="combine" size={32} mode="color" />;
 ```
@@ -66,7 +66,7 @@ Claude.colourTheme;   // ['#D97757'] — also exposed as Claude.colorTheme
 Without React:
 
 ```js
-import { providerIconTheme } from '@agenticdriver/provider-icons';
+import { providerIconTheme } from 'provider-icons';
 const theme = providerIconTheme('claude');
 theme.primaryColour;
 theme.colourTheme;
@@ -82,10 +82,10 @@ The same metadata is included in `providerIcons` and the native JSON manifest.
 Update the verified snapshot with `npm run sync:colours` after an artwork-source
 update; generation rejects a mismatched revision or changed source digest.
 
-The [official-source colour audit](https://github.com/agenticdriver/provider-icons/tree/main/research/brand-colours) records
+The [official-source colour audit](https://github.com/provider-icons/provider-icons/tree/main/research/brand-colours) records
 brand guides, press kits, artwork colourways and unresolved entries across the
 catalogue. Main colours approved from it are in
-[`sources/brand-colours.json`](https://github.com/agenticdriver/provider-icons/blob/main/sources/brand-colours.json), with their proof.
+[`sources/brand-colours.json`](https://github.com/provider-icons/provider-icons/blob/main/sources/brand-colours.json), with their proof.
 
 ### Light and dark colour logos
 
@@ -110,7 +110,7 @@ the default colour logo is used. The files are listed by artwork under
 ## JavaScript
 
 ```js
-import { mountProviderIcon } from '@agenticdriver/provider-icons/dom';
+import { mountProviderIcon } from 'provider-icons/dom';
 
 mountProviderIcon('#provider-icon', 'ppio', { artwork: 'combine', style: 'color', size: 32 });
 ```
@@ -123,7 +123,7 @@ mounting it. Add `label` for an accessible image, or `className` to customise it
 ## SVG and native applications
 
 ```js
-import { providerIconSvg } from '@agenticdriver/provider-icons/svg';
+import { providerIconSvg } from 'provider-icons/svg';
 
 const svg = providerIconSvg('ppio', { artwork: 'combine', style: 'color', size: 32 });
 ```
@@ -135,14 +135,14 @@ manual hydration or deterministic exports. React components manage this for you.
 
 ## Logo history
 
-`@agenticdriver/provider-icons/history.json` lists the logos each icon had before a
-rebrand, newest first, and `@agenticdriver/provider-icons/history/*` serves the files. No
+`provider-icons/history.json` lists the logos each icon had before a
+rebrand, newest first, and `provider-icons/history/*` serves the files. No
 lookup, search, component or font uses them. See [the format](../history/README.md).
 
 ## Catalogue lookup
 
 ```js
-import {resolveProviderIcon} from '@agenticdriver/provider-icons';
+import {resolveProviderIcon} from 'provider-icons';
 resolveProviderIcon('codex', {style: 'color', variant: 'chatgpt'});
 // {id: 'openai', file: 'openai.svg', style: 'monochrome', ...}
 resolveProviderIcon('claude', {style: 'color', variant: 'claude-code'});
@@ -197,7 +197,7 @@ files: update the version/digest and run the vendor script, never edit copies.
 ## Search and categories
 
 ```js
-import { searchProviderIcons, providerIcons } from '@agenticdriver/provider-icons';
+import { searchProviderIcons, providerIcons } from 'provider-icons';
 
 searchProviderIcons('千问'); // Qwen, using the source's localized name
 searchProviderIcons('Nemotron'); // Nvidia

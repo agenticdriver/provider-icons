@@ -19,7 +19,7 @@ concurrency:
 
 jobs:
   check:
-    if: github.repository == 'agenticdriver/provider-icons' && github.ref == 'refs/heads/main'
+    if: github.repository == 'provider-icons/provider-icons' && github.ref == 'refs/heads/main'
     uses: ./.github/workflows/packages.yml
 
   pypi:

@@ -14,7 +14,7 @@ Version 1.0 starts the stable API. Releases follow [Semantic Versioning](https:/
 
 Within 1.x, existing icon IDs and aliases keep their identity. Existing React
 export names and layout members remain available, as do SVG filenames under
-`@agenticdriver/provider-icons/assets/`. An icon that a source stops publishing
+`provider-icons/assets/`. An icon that a source stops publishing
 remains in the catalogue so consumers can continue using it. When a brand
 rebrands, its new logo replaces the old one under the same ID and file names; the
 retired artwork moves to `history/`. A brand whose identity changes, such as a rename, can use a new ID.

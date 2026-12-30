@@ -2,8 +2,12 @@
 
 ## Unreleased
 
+- The package is now called `provider-icons`, and its repository is
+  `provider-icons/provider-icons`. To update, install `provider-icons`, change the
+  imports and CDN addresses from `@agenticdriver/provider-icons`, and remove the old
+  package, which gets no new versions.
 - Add packages for other languages and tools, with the same icons, IDs and version:
-  `provider-icons` for Python and for Rust, and `@agenticdriver/provider-icons-iconify`
+  `provider-icons` for Python and for Rust, and `@provider-icons/iconify`
   for Vue, Svelte, Tailwind CSS and other Iconify tools.
 - Link every company's icons to one another as `alternatives`, including closed
   purchases such as GitHub (Microsoft), Cursor (SpaceXAI) and Replicate

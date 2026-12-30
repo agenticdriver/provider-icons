@@ -39,7 +39,7 @@ out one colour, or an unsupported drop shadow removed. Renderers apply a brand's
 black or white only when an app asks for that ink. Each brand's kit page is
 listed in sources/official.json. That file holds the original downloads, so it is
 kept in the repository and left out of the npm package:
-https://github.com/agenticdriver/provider-icons/blob/main/sources/official.json
+https://github.com/provider-icons/provider-icons/blob/main/sources/official.json
 
 history/ holds logos retired after a rebrand. Each archived file
 keeps its original bytes; history/history.json records its retirement date,

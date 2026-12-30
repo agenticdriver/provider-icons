@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {releaseIdentity, registryMetadata, verifyMetadata, waitForRegistryMetadata} from '../scripts/release.mjs';
 
-const pkg = {name: '@agenticdriver/provider-icons', version: '0.1.0-alpha.7'};
+const pkg = {name: 'provider-icons', version: '0.1.0-alpha.7'};
 const commit = 'a'.repeat(40);
 
 test('release identity keeps alpha separate from stable and rejects invalid packages', () => {

@@ -38,7 +38,7 @@ monochrome file names are unchanged. OrcaRouter's fork (#397) has since been
 deleted upstream, so its pinned snapshot is retained and replayed offline.
 
 Ghast, HopBase and NagaAI have since rebranded. Their brand owners' own files,
-recorded in [`sources/official.json`](https://github.com/agenticdriver/provider-icons/blob/main/sources/official.json), replace the PR artwork for Ghast's and
+recorded in [`sources/official.json`](https://github.com/provider-icons/provider-icons/blob/main/sources/official.json), replace the PR artwork for Ghast's and
 NagaAI's icons, NagaAI's wordmark and HopBase's colour icon. The retired PR
 artwork is archived in `history/`. The PR snapshots still supply these icons'
 names and exports, and Ghast's wordmark and HopBase's monochrome icon and

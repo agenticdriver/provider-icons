@@ -1,7 +1,7 @@
 """AI provider and product icons as SVG. Works offline; artwork is read only when asked for.
 
 The lookup, fallback, search and SVG rules match the JavaScript library,
-``@agenticdriver/provider-icons``.
+``provider-icons``.
 """
 
 from __future__ import annotations

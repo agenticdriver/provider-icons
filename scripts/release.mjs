@@ -10,7 +10,7 @@ import {checkReviewed} from './review.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const directory = join(root, 'work/release');
-const repository = 'agenticdriver/provider-icons';
+const repository = 'provider-icons/provider-icons';
 const registry = 'https://registry.npmjs.org';
 const versionPattern = /^(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)(?:-alpha\.(0|[1-9]\d*))?$/;
 const json = path => JSON.parse(readFileSync(path, 'utf8'));
@@ -19,13 +19,13 @@ const capture = (command, args, cwd = root) => execFileSync(command, args, {cwd,
 const run = (command, args) => execFileSync(command, args, {cwd: root, stdio: 'inherit'});
 
 export function releaseIdentity(pkg, commit) {
-  assert.equal(pkg.name, '@agenticdriver/provider-icons');
+  assert.equal(pkg.name, 'provider-icons');
   assert.match(pkg.version, versionPattern, 'Use a stable or alpha.N version');
   assert.match(commit, /^[a-f0-9]{40}$/);
   assert.notEqual(pkg.private, true);
   return {name: pkg.name, version: pkg.version, commit, tag: `v${pkg.version}`,
     distTag: pkg.version.includes('-') ? 'alpha' : 'latest',
-    filename: `agenticdriver-provider-icons-${pkg.version}.tgz`};
+    filename: `provider-icons-${pkg.version}.tgz`};
 }
 
 export async function registryMetadata(candidate, request = fetch) {

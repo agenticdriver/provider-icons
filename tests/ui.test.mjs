@@ -195,10 +195,10 @@ test('named imports bundle only their selected artwork', async () => {
 
 test('copyable public API examples pass strict TypeScript', () => {
   const filename = path.join(root, 'work/example.tsx');
-  const source = `import {PPIO, Claude, OpenAI, Ideogram, ProviderIcon} from '@agenticdriver/provider-icons/react';
-import {mountProviderIcon, createProviderIcon} from '@agenticdriver/provider-icons/dom';
-import {providerIconSvg} from '@agenticdriver/provider-icons/svg';
-import {providerIconTheme, providerIcons, searchProviderIcons, resolveProviderIcon} from '@agenticdriver/provider-icons';
+  const source = `import {PPIO, Claude, OpenAI, Ideogram, ProviderIcon} from 'provider-icons/react';
+import {mountProviderIcon, createProviderIcon} from 'provider-icons/dom';
+import {providerIconSvg} from 'provider-icons/svg';
+import {providerIconTheme, providerIcons, searchProviderIcons, resolveProviderIcon} from 'provider-icons';
 export const Example = () => <><PPIO.Combine size={56} mode="color" /><Claude.Color size={24} /><OpenAI.Text /><ProviderIcon provider="ppio" artwork="combine" mode="color" /></>;
 mountProviderIcon('#icon', 'ppio', {artwork: 'combine', size: 56});
 const svg: SVGSVGElement | undefined = createProviderIcon('claude', {label: 'Claude'});

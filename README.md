@@ -4,9 +4,9 @@
 
 <p align="center">
   <a href="https://agenticdriver.dev/icons"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/gallery-browse-A3C85A.svg?variant=outline&amp;mode=dark"><img alt="Browse the icon gallery" src="https://shieldcn.dev/badge/gallery-browse-A3C85A.svg?variant=outline&amp;mode=light"></picture></a>
-  <a href="https://www.npmjs.com/package/@agenticdriver/provider-icons"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/npm/@agenticdriver/provider-icons.svg?logo=npm&amp;variant=outline&amp;mode=dark"><img alt="Latest npm version" src="https://shieldcn.dev/npm/@agenticdriver/provider-icons.svg?logo=npm&amp;variant=outline&amp;mode=light"></picture></a>
+  <a href="https://www.npmjs.com/package/provider-icons"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/npm/provider-icons.svg?logo=npm&amp;variant=outline&amp;mode=dark"><img alt="Latest npm version" src="https://shieldcn.dev/npm/provider-icons.svg?logo=npm&amp;variant=outline&amp;mode=light"></picture></a>
   <a href="docs/installation.md#cdn"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/badge/jsDelivr-CDN-E84D3D.svg?logo=jsdelivr&amp;variant=outline&amp;mode=dark"><img alt="Use icons from jsDelivr" src="https://shieldcn.dev/badge/jsDelivr-CDN-E84D3D.svg?logo=jsdelivr&amp;variant=outline&amp;mode=light"></picture></a>
-  <a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/agenticdriver/provider-icons/license.svg?variant=outline&amp;mode=dark"><img alt="MIT license" src="https://shieldcn.dev/github/agenticdriver/provider-icons/license.svg?variant=outline&amp;mode=light"></picture></a>
+  <a href="LICENSE"><picture><source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/github/provider-icons/provider-icons/license.svg?variant=outline&amp;mode=dark"><img alt="MIT license" src="https://shieldcn.dev/github/provider-icons/provider-icons/license.svg?variant=outline&amp;mode=light"></picture></a>
 </p>
 
 <p align="center"><a href="https://agenticdriver.dev/icons">Browse & download</a> · <a href="docs/api.md">API reference</a> · <a href="docs/installation.md">Installation</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
@@ -25,7 +25,7 @@ brand variants, and related product marks in one maintained catalogue.
 ## Install
 
 ```sh
-npm install @agenticdriver/provider-icons
+npm install provider-icons
 ```
 
 This installs the independent icon library. No AgenticDriver SDK is required.
@@ -42,7 +42,7 @@ See the [stability and support policy](docs/stability.md) and [release notes](CH
 ```tsx
 'use client';
 
-import { Claude } from '@agenticdriver/provider-icons/react';
+import { Claude } from 'provider-icons/react';
 
 export default function Example() {
   return <Claude.Combine size={32} mode="color" aria-label="Claude" />;
@@ -57,7 +57,7 @@ with `ink="black"` or `ink="white"`.
 ## JavaScript
 
 ```js
-import { mountProviderIcon } from '@agenticdriver/provider-icons/dom';
+import { mountProviderIcon } from 'provider-icons/dom';
 
 mountProviderIcon('#provider-icon', 'claude', {
   style: 'color', size: 32, label: 'Claude',
@@ -65,12 +65,12 @@ mountProviderIcon('#provider-icon', 'claude', {
 ```
 
 Add `<span id="provider-icon"></span>` to your page. For an SVG string, use
-`providerIconSvg` from `@agenticdriver/provider-icons/svg`.
+`providerIconSvg` from `provider-icons/svg`.
 
 ## Find the right mark
 
 ```js
-import { searchProviderIcons } from '@agenticdriver/provider-icons';
+import { searchProviderIcons } from 'provider-icons';
 
 searchProviderIcons('千问'); // Qwen
 searchProviderIcons('Nemotron'); // Nvidia
@@ -93,7 +93,7 @@ Agents can read the [usage guide](https://agenticdriver.dev/icons/skill.md) or
 | [Changelog](CHANGELOG.md) | Release notes and migration guidance |
 | [Contributing](CONTRIBUTING.md) | Development, source updates and verification |
 | [Releasing](docs/releasing.md) | Tested archives, npm trusted publishing and distribution |
-| [Request a change](https://github.com/agenticdriver/provider-icons/issues/new/choose) | Correct your brand's logo, colours or name, or have it removed |
+| [Request a change](https://github.com/provider-icons/provider-icons/issues/new/choose) | Correct your brand's logo, colours or name, or have it removed |
 | [Upstream contributions](docs/lobehub-pull-requests.md) | Reviewed LobeHub pull requests and artwork omissions |
 
 ## Credits and license
@@ -105,5 +105,5 @@ revisions and attribution in [NOTICE](NOTICE), [licenses](licenses/), and
 
 Names and logos belong to their respective owners. Inclusion does not imply
 endorsement or AgenticDriver model/provider support. The dated
-[brand-colour research](https://github.com/agenticdriver/provider-icons/tree/main/research/brand-colours)
+[brand-colour research](https://github.com/provider-icons/provider-icons/tree/main/research/brand-colours)
 is separate from the released colour metadata.

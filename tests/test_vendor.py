@@ -14,7 +14,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import vendor
 
 SCRIPT = Path(vendor.__file__)
-PACKAGE = json.dumps({'name': '@agenticdriver/provider-icons', 'version': '1.0.0'}).encode()
+PACKAGE = json.dumps({'name': 'provider-icons', 'version': '1.0.0'}).encode()
 
 
 def tarball(entries):
@@ -81,7 +81,7 @@ class VendorTests(unittest.TestCase):
     def test_downloads_are_bounded_by_the_size_npm_records_for_that_version(self):
         data = tarball([('package/package.json', PACKAGE), ('package/assets/icon.svg', b'<svg/>' * 200)])
         digest, size = hashlib.sha256(data).hexdigest(), len(PACKAGE) + 1200
-        url = 'https://github.com/x/releases/download/v1.0.0/agenticdriver-provider-icons-1.0.0.tgz'
+        url = 'https://github.com/x/releases/download/v1.0.0/provider-icons-1.0.0.tgz'
         def serve(dist, body=data):
             asked = []
             def urlopen(address, timeout):

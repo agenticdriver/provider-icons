@@ -15,9 +15,9 @@ try {
   run('npm', ['install', '--ignore-scripts', '--no-audit', '--no-fund', archive]);
   assert.ok(!existsSync(join(directory, 'node_modules/react')), 'Core install must not pull React');
   writeFileSync(join(directory, 'core.mjs'), `import assert from 'node:assert/strict';
-import {providerIconVersion, resolveProviderIcon, providerIconTheme, searchProviderIcons, providerIconCategories} from '@agenticdriver/provider-icons';
-import {providerIconSvg} from '@agenticdriver/provider-icons/svg';
-import {mountProviderIcon} from '@agenticdriver/provider-icons/dom';
+import {providerIconVersion, resolveProviderIcon, providerIconTheme, searchProviderIcons, providerIconCategories} from 'provider-icons';
+import {providerIconSvg} from 'provider-icons/svg';
+import {mountProviderIcon} from 'provider-icons/dom';
 assert.equal(providerIconVersion, ${JSON.stringify(version)});
 assert.equal(resolveProviderIcon('chatgpt').id, 'openai');
 assert.equal(providerIconTheme('claude').primaryColour, '#D97757');
@@ -33,7 +33,7 @@ console.log('PASS packed core, SVG and DOM exports without React');`);
   run(process.execPath, ['core.mjs']);
   const vendored = join(directory, 'vendored');
   const digest = createHash('sha256').update(readFileSync(archive)).digest('hex');
-  run('python3', ['-O', 'node_modules/@agenticdriver/provider-icons/scripts/vendor.py', archive,
+  run('python3', ['-O', 'node_modules/provider-icons/scripts/vendor.py', archive,
     '--sha256', digest, '--target', vendored]);
   const manifest = JSON.parse(readFileSync(join(vendored, 'manifest.json')));
   assert.equal(manifest.packageVersion, version);
@@ -49,10 +49,10 @@ console.log('PASS packed core, SVG and DOM exports without React');`);
   writeFileSync(join(directory, 'history.mjs'), `import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {readFileSync} from 'node:fs';
-import history from '@agenticdriver/provider-icons/history.json' with {type: 'json'};
+import history from 'provider-icons/history.json' with {type: 'json'};
 let count = 0;
 for (const record of Object.values(history.icons).flat()) for (const files of Object.values(record.files)) for (const file of Object.values(files)) {
-  const data = readFileSync(new URL(import.meta.resolve('@agenticdriver/provider-icons/history/' + file)));
+  const data = readFileSync(new URL(import.meta.resolve('provider-icons/history/' + file)));
   assert.equal(createHash('sha256').update(data).digest('hex'), record.sources[file.split('/').at(-1)].sha256, file);
   count++;
 }
@@ -64,7 +64,7 @@ console.log('PASS packed history: ' + count + ' retired logos match their record
     writeFileSync(join(directory, 'react.mjs'), `import assert from 'node:assert/strict';
 import {createElement} from 'react';
 import {renderToStaticMarkup} from 'react-dom/server';
-import {PPIO, Claude, Deyin, TypeSafeAI, FiveDive, ProviderIcon} from '@agenticdriver/provider-icons/react';
+import {PPIO, Claude, Deyin, TypeSafeAI, FiveDive, ProviderIcon} from 'provider-icons/react';
 const html = renderToStaticMarkup(createElement(PPIO.Combine, {size: 56, mode: 'color'}));
 assert.match(html, /width="182"/); assert.match(html, /height="56"/);
 assert.match(renderToStaticMarkup(createElement(Claude.Color)), /<svg/);

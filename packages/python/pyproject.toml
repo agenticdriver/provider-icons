@@ -32,9 +32,9 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://agenticdriver.dev/icons"
-Source = "https://github.com/agenticdriver/provider-icons"
-Changelog = "https://github.com/agenticdriver/provider-icons/blob/main/CHANGELOG.md"
-Issues = "https://github.com/agenticdriver/provider-icons/issues"
+Source = "https://github.com/provider-icons/provider-icons"
+Changelog = "https://github.com/provider-icons/provider-icons/blob/main/CHANGELOG.md"
+Issues = "https://github.com/provider-icons/provider-icons/issues"
 
 [tool.hatch.version]
 path = "src/provider_icons/_version.py"

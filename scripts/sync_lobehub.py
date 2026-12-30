@@ -21,7 +21,7 @@ VARIANTS = {'': ('icon', 'monochrome'), '-color': ('icon', 'color'),
 
 
 def download(url, limit=8_000_000):
-    request = urllib.request.Request(url, headers={'User-Agent': 'agenticdriver-provider-icons'})
+    request = urllib.request.Request(url, headers={'User-Agent': 'provider-icons'})
     with urllib.request.urlopen(request, timeout=60) as response:
         data = response.read(limit + 1)
     if len(data) > limit:

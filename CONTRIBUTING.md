@@ -222,7 +222,7 @@ only a hint for choosing between those, and the build rejects one used alone. Us
 found and the palette is read from the logo we ship; it can't set a main colour. White
 in LobeHub's definitions is its tile background, so the build never uses it as a main
 colour. An `exception` needs its reason in the file. The
-[colour-source audit](https://github.com/agenticdriver/provider-icons/tree/main/research/brand-colours)
+[colour-source audit](https://github.com/provider-icons/provider-icons/tree/main/research/brand-colours)
 behind it is research, and changes nothing until reviewed.
 
 Keep the README focused on discovery and a quick start. Put API details in
